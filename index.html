@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Composição da ALECE — comissões e deputados em exercício</title>
+<meta name="description" content="Cards simples com a composição das comissões técnicas e a lista de deputados em exercício da Assembleia Legislativa do Ceará, conferidos na fonte oficial.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Composição da ALECE</h1>
+  <p class="sub">Comissões técnicas e deputados em exercício da Assembleia Legislativa do Ceará, em cards simples para qualquer pessoa acompanhar.</p>
+  <p class="fonte" id="fonte">Carregando…</p>
+  <div class="busca">
+    <input id="busca" type="search" placeholder="Buscar comissão, deputado ou partido…" aria-label="Buscar">
+  </div>
+  <nav class="abas" role="tablist">
+    <button id="aba-comissoes" class="ativa" role="tab">Comissões</button>
+    <button id="aba-deputados" role="tab">Deputados em exercício</button>
+  </nav>
+</header>
+<main>
+  <section id="lista-comissoes" class="grade"></section>
+  <section id="lista-deputados" class="grade oculto"></section>
+  <p id="vazio" class="oculto">Nada encontrado com esse termo.</p>
+</main>
+<footer>
+  <p>Projeto independente de utilidade pública. Não é site oficial da Assembleia.
+  Os dados vêm da fonte oficial e podem estar desatualizados nela — cada conferência fica registrada no repositório.</p>
+  <p><a href="https://github.com/antonylima/composicao-alece">Código e histórico de mudanças no GitHub</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
