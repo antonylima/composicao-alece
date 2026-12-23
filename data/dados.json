@@ -1,0 +1,2140 @@
+{
+  "fonte": "Assembleia Legislativa do Ceará (al.ce.gov.br)",
+  "conferido_em": "2026-12-23T11:45:20-03:00",
+  "comissoes": [
+    {
+      "slug": "agropecuaria",
+      "nome": "Agropecuária",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/agropecuaria",
+      "presidente": {
+        "nome": "Missias Dias",
+        "partido": "PT"
+      },
+      "vice_presidente": {
+        "nome": "Agenor Neto",
+        "partido": "MDB"
+      },
+      "secretario": "Maria do Socorro Muniz do Nascimento",
+      "email": "ca@al.ce.gov.br",
+      "telefone": "(85) 3277-2766",
+      "reuniao_ordinaria": "Terças-feiras às 14h30min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Bruno Pedrosa",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Salmito",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ciencia-tecnologia-e-educacao-superior",
+      "nome": "Ciência, Tecnologia e Educação Superior",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/ciencia-tecnologia-e-educacao-superior",
+      "presidente": {
+        "nome": "Cláudio Pinho",
+        "partido": "PSDB"
+      },
+      "vice_presidente": {
+        "nome": "Lia Gomes",
+        "partido": "PSB"
+      },
+      "secretario": "Marineide Clementino Braga",
+      "email": "cctes@al.ce.gov.br",
+      "telefone": "(85) 3277-2691",
+      "reuniao_ordinaria": "Terças-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Cláudio Pinho",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Emilia Pessoa",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Lia Gomes",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "constituicao-justica-e-redacao",
+      "nome": "Constituição, Justiça e Redação",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/constituicao-justica-e-redacao",
+      "presidente": {
+        "nome": "Salmito",
+        "partido": "PSB"
+      },
+      "vice_presidente": {
+        "nome": "Missias Dias",
+        "partido": "PT"
+      },
+      "secretario": "Rodrigo Cosmo",
+      "email": "ccjr@al.ce.gov.br",
+      "telefone": "(85) 3277-2609",
+      "reuniao_ordinaria": "Terças-feiras às 14h30min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Salmito",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Antônio Granja",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Firmo Camurça",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Carmelo Bolsonaro",
+            "partido": "PL"
+          },
+          "suplente": {
+            "nome": "Dra. Silvana",
+            "partido": "PL"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "cultura-e-esportes",
+      "nome": "Cultura e Esportes",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/cultura-e-esportes",
+      "presidente": {
+        "nome": "Emilia Pessoa",
+        "partido": "PSDB"
+      },
+      "vice_presidente": {
+        "nome": "Bruno Pedrosa",
+        "partido": "PT"
+      },
+      "secretario": "Lidenira Cavalcante Mendonça Vieira",
+      "email": "cce@al.ce.gov.br",
+      "telefone": "(85) 3277-2769",
+      "reuniao_ordinaria": "Terças-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Emilia Pessoa",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Luana Régia",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Bruno Pedrosa",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Leonardo Pinheiro",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "da-infancia-e-adolescencia",
+      "nome": "Infância e Adolescência",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/da-infancia-e-adolescencia",
+      "presidente": {
+        "nome": "Luana Régia",
+        "partido": "PSD"
+      },
+      "vice_presidente": {
+        "nome": "Jô Farias",
+        "partido": "PT"
+      },
+      "secretario": "Viena Maria Figueiredo Ponce de Leão",
+      "email": "cia@al.ce.gov.br",
+      "telefone": "(85) 3277-2761",
+      "reuniao_ordinaria": "Terças-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Luana Régia",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Juliana Lucena",
+            "partido": "PDT"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Emilia Pessoa",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "defesa-do-consumidor",
+      "nome": "Defesa do Consumidor",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/defesa-do-consumidor",
+      "presidente": {
+        "nome": "Fernando Hugo",
+        "partido": "Republicanos"
+      },
+      "vice_presidente": {
+        "nome": "Guilherme Landim",
+        "partido": "PSB"
+      },
+      "secretario": "Vera Lúcia Monteiro Amora de Sousa",
+      "email": "cdc@al.ce.gov.br",
+      "telefone": "(85) 3277-2949",
+      "reuniao_ordinaria": "Terças-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Fernando Hugo",
+            "partido": "Republicanos"
+          },
+          "suplente": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Luana Régia",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          },
+          "suplente": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Lucinildo Frota",
+            "partido": "PL"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "defesa-e-direitos-da-mulher",
+      "nome": "Defesa e Direitos da Mulher",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/defesa-e-direitos-da-mulher",
+      "presidente": {
+        "nome": "Lia Gomes",
+        "partido": "PSB"
+      },
+      "vice_presidente": {
+        "nome": "Jô Farias",
+        "partido": "PT"
+      },
+      "secretario": "Isabela Veras Brito",
+      "email": "cddm@al.ce.gov.br",
+      "telefone": "(85) 3277",
+      "reuniao_ordinaria": "Terças-feiras às 15h30min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Lia Gomes",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Emilia Pessoa",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Juliana Lucena",
+            "partido": "PDT"
+          },
+          "suplente": {
+            "nome": "Marta Gonçalves",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Luana Régia",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Salmito",
+            "partido": "PSB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "defesa-social",
+      "nome": "Defesa Social",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/defesa-social",
+      "presidente": {
+        "nome": "Leonardo Pinheiro",
+        "partido": "PSB"
+      },
+      "vice_presidente": {
+        "nome": "Agenor Neto",
+        "partido": "MDB"
+      },
+      "secretario": "José Perboyre Cavalcante Pinheiro Júnior",
+      "email": "cds@al.ce.gov.br",
+      "telefone": "(85) 3277-2762",
+      "reuniao_ordinaria": "Terças-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Leonardo Pinheiro",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Luana Régia",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Marta Gonçalves",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Sargento Reginauro",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Heitor Férrer",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "desenvolvimento-regional-recursos-hidricos-minas-e-pesca",
+      "nome": "Desenvolvimento Regional, Recursos Hídricos, Minas e Pesca",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/desenvolvimento-regional-recursos-hidricos-minas-e-pesca",
+      "presidente": {
+        "nome": "Stuart Castro",
+        "partido": "Republicanos"
+      },
+      "vice_presidente": {
+        "nome": "Moisés Braz",
+        "partido": "PT"
+      },
+      "secretario": "Angela de Sousa Ximenes Carvalho",
+      "email": "cdrrhmp@al.ce.gov.br",
+      "telefone": "(85) 3277-2946",
+      "reuniao_ordinaria": "Terças-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Stuart Castro",
+            "partido": "Republicanos"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Bruno Pedrosa",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Leonardo Pinheiro",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "direitos-humanos-e-cidadania",
+      "nome": "Direitos Humanos e Cidadania",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/direitos-humanos-e-cidadania",
+      "presidente": {
+        "nome": "Renato Roseno",
+        "partido": "PSOL"
+      },
+      "vice_presidente": {
+        "nome": "Missias Dias",
+        "partido": "PT"
+      },
+      "secretario": "Paula Naira Caldas Filgueira",
+      "email": "cdhc@al.ce.gov.br",
+      "telefone": "(85) 3277",
+      "reuniao_ordinaria": "Terças-feiras, 14h15min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Renato Roseno",
+            "partido": "PSOL"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Lia Gomes",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Cláudio Pinho",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "educacao-basica",
+      "nome": "Educação Básica",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/educacao-basica",
+      "presidente": {
+        "nome": "Marcos Sobreira",
+        "partido": "PSB"
+      },
+      "vice_presidente": {
+        "nome": "Jô Farias",
+        "partido": "PT"
+      },
+      "secretario": "Geraldo Daniel Duarte Júnior",
+      "email": "ceb@al.ce.gov.br",
+      "telefone": "(85) 3277-2772",
+      "reuniao_ordinaria": "Terças-feiras às 14h40min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "David Durand",
+            "partido": "Republicanos"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Juliana Lucena",
+            "partido": "PDT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Salmito",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Emilia Pessoa",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fiscalizacao-e-controle",
+      "nome": "Fiscalização e Controle",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/fiscalizacao-e-controle",
+      "presidente": {
+        "nome": "Agenor Neto",
+        "partido": "MDB"
+      },
+      "vice_presidente": {
+        "nome": "Leonardo Pinheiro",
+        "partido": "PSB"
+      },
+      "secretario": "Ronney Chaves Pessoa",
+      "email": "cfc@al.ce.gov.br",
+      "telefone": "(85) 3277-2763",
+      "reuniao_ordinaria": "Terças-feiras às 15h15min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Leonardo Pinheiro",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Antônio Granja",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Sargento Reginauro",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Juliana Lucena",
+            "partido": "PDT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Sérgio Aguiar",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Salmito",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Cláudio Pinho",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "industria-desenvolvimento-economico-e-comercio",
+      "nome": "Indústria, Desenvolvimento Econômico e Comércio",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/industria-desenvolvimento-economico-e-comercio",
+      "presidente": {
+        "nome": "Firmo Camurça",
+        "partido": "PSD"
+      },
+      "vice_presidente": {
+        "nome": "Sérgio Aguiar",
+        "partido": "PSB"
+      },
+      "secretario": "José Eraldo Viana Lima",
+      "email": "cidec@al.ce.gov.br",
+      "telefone": "(85) 3277-2770",
+      "reuniao_ordinaria": "Quartas-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Firmo Camurça",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Luana Régia",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Sérgio Aguiar",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Salmito",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Bruno Pedrosa",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "David Durand",
+            "partido": "Republicanos"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "juventude",
+      "nome": "Juventude",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/juventude",
+      "presidente": {
+        "nome": "Antônio Henrique",
+        "partido": "PSDB"
+      },
+      "vice_presidente": {
+        "nome": "Davi de Raimundão",
+        "partido": "MDB"
+      },
+      "secretario": "Lilia Maria Gomes Barroso",
+      "email": "cjuv@al.ce.gov.br",
+      "telefone": "(85) 3277-2771",
+      "reuniao_ordinaria": "Terças-feiras às 14h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Emilia Pessoa",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Juliana Lucena",
+            "partido": "PDT"
+          },
+          "suplente": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Bruno Pedrosa",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "meio-ambiente-mudancas-climaticas-e-desenvolvimento-do-semiarido",
+      "nome": "Meio Ambiente, Mudanças Climáticas e Desenvolvimento do Semiárido",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/meio-ambiente-mudancas-climaticas-e-desenvolvimento-do-semiarido",
+      "presidente": {
+        "nome": "Bruno Pedrosa",
+        "partido": "PT"
+      },
+      "vice_presidente": {
+        "nome": "Stuart Castro",
+        "partido": "Republicanos"
+      },
+      "secretario": "Matheus Pinto Freitas",
+      "email": "cmads@al.ce.gov.br",
+      "telefone": "(85) 3277-2767",
+      "reuniao_ordinaria": "Terças-feiras às 14h30min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Bruno Pedrosa",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Stuart Castro",
+            "partido": "Republicanos"
+          },
+          "suplente": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Renato Roseno",
+            "partido": "PSOL"
+          },
+          "suplente": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Sérgio Aguiar",
+            "partido": "PSB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "orcamento-financas-e-tributacao",
+      "nome": "Orçamento, Finanças e Tributação",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/orcamento-financas-e-tributacao",
+      "presidente": {
+        "nome": "Sérgio Aguiar",
+        "partido": "PSB"
+      },
+      "vice_presidente": {
+        "nome": "Missias Dias",
+        "partido": "PT"
+      },
+      "secretario": "Matheus de Lavor Araújo",
+      "email": "coft@al.ce.gov.br",
+      "telefone": "(85) 3277-2505",
+      "reuniao_ordinaria": "Terças-feiras às 15h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Sérgio Aguiar",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Firmo Camurça",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Dra. Silvana",
+            "partido": "PL"
+          },
+          "suplente": {
+            "nome": "Alcides Fernandes",
+            "partido": "PL"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "previdencia-social-e-saude",
+      "nome": "Previdência Social e Saúde",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/previdencia-social-e-saude",
+      "presidente": {
+        "nome": "Alysson Aguiar",
+        "partido": "PCdoB"
+      },
+      "vice_presidente": {
+        "nome": "Guilherme Landim",
+        "partido": "PSB"
+      },
+      "secretario": "Flávio Vinícius Vasconcelos Silva",
+      "email": "cpss@al.ce.gov.br",
+      "telefone": "(85) 3277-2765",
+      "reuniao_ordinaria": "Quartas-feiras, às 14h30min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Heitor Férrer",
+            "partido": "PSDB"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Dra. Silvana",
+            "partido": "PL"
+          },
+          "suplente": {
+            "nome": "Alcides Fernandes",
+            "partido": "PL"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Lucílvio Girão",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Fernando Hugo",
+            "partido": "Republicanos"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Leonardo Pinheiro",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "protecao-social-e-combate-a-fome",
+      "nome": "Proteção Social e Combate à Fome",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/protecao-social-e-combate-a-fome",
+      "presidente": {
+        "nome": "Guilherme Landim",
+        "partido": "PSB"
+      },
+      "vice_presidente": {
+        "nome": "Missias Dias",
+        "partido": "PT"
+      },
+      "secretario": "Joseanny de Farias Pinheiro",
+      "email": "cpscf@al.ce.gov.br",
+      "telefone": "(85) 3277-2512",
+      "reuniao_ordinaria": "Terças-feiras às 15h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Jô Farias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Simão Pedro",
+            "partido": "PSD"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Renato Roseno",
+            "partido": "PSOL"
+          },
+          "suplente": {
+            "nome": "Luana Régia",
+            "partido": "PSD"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "trabalho-administracao-e-servico-publico",
+      "nome": "Trabalho, Administração e Serviço Publico",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/trabalho-administracao-e-servico-publico",
+      "presidente": {
+        "nome": "Júlio César Filho",
+        "partido": "PT"
+      },
+      "vice_presidente": {
+        "nome": "Guilherme Landim",
+        "partido": "PSB"
+      },
+      "secretario": "Rafael Andrighetti Rossi",
+      "email": "ctasp@al.ce.gov.br",
+      "telefone": "(85) 3277-2764",
+      "reuniao_ordinaria": "Terças-feiras às 14h45min",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Sérgio Aguiar",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Alysson Aguiar",
+            "partido": "PCdoB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Stuart Castro",
+            "partido": "Republicanos"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Antônio Granja",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Agenor Neto",
+            "partido": "MDB"
+          },
+          "suplente": {
+            "nome": "Davi de Raimundão",
+            "partido": "MDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Leonardo Pinheiro",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Lucílvio Girão",
+            "partido": "PSB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "turismo-e-servicos",
+      "nome": "Turismo e Serviços",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/turismo-e-servicos",
+      "presidente": {
+        "nome": "Marta Gonçalves",
+        "partido": "PSB"
+      },
+      "vice_presidente": {
+        "nome": "Júlio César Filho",
+        "partido": "PT"
+      },
+      "secretario": "Maria Albeni Aguiar",
+      "email": "cts@al.ce.gov.br",
+      "telefone": "(85) 3277-2816",
+      "reuniao_ordinaria": "Terças-feiras às 15h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Marta Gonçalves",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Marcos Sobreira",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Guilherme Landim",
+            "partido": "PSB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Lucinildo Frota",
+            "partido": "PL"
+          },
+          "suplente": {
+            "nome": "Antônio Henrique",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Sérgio Aguiar",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Salmito",
+            "partido": "PSB"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "viacao-transporte-desenvolvimento-urbano",
+      "nome": "Viação, Transporte e Desenvolvimento Urbano",
+      "url": "https://www.al.ce.gov.br/comissoes-permanentes/viacao-transporte-desenvolvimento-urbano",
+      "presidente": {
+        "nome": "Lucinildo Frota",
+        "partido": "PL"
+      },
+      "vice_presidente": {
+        "nome": "Bruno Pedrosa",
+        "partido": "PT"
+      },
+      "secretario": "Francisco Nailson Martins Rocha",
+      "email": "cvtdu@al.ce.gov.br",
+      "telefone": "(85) 3277-2768",
+      "reuniao_ordinaria": "Terças-feiras às 15h",
+      "membros": [
+        {
+          "cargo": "presidente",
+          "titular": {
+            "nome": "Lucinildo Frota",
+            "partido": "PL"
+          },
+          "suplente": {
+            "nome": "Queiroz Filho",
+            "partido": "PSDB"
+          }
+        },
+        {
+          "cargo": "vice_presidente",
+          "titular": {
+            "nome": "Bruno Pedrosa",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Missias Dias",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Moisés Braz",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Guilherme Sampaio",
+            "partido": "PT"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Júlio César Filho",
+            "partido": "PT"
+          },
+          "suplente": {
+            "nome": "Stuart Castro",
+            "partido": "Republicanos"
+          }
+        },
+        {
+          "cargo": "membros",
+          "titular": {
+            "nome": "Guilherme Bismarck",
+            "partido": "PSB"
+          },
+          "suplente": {
+            "nome": "Antônio Granja",
+            "partido": "PSB"
+          }
+        }
+      ]
+    }
+  ],
+  "deputados": [
+    {
+      "nome": "Agenor Neto",
+      "partido": "MDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/389109",
+      "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
+    },
+    {
+      "nome": "Alcides Fernandes",
+      "partido": "PL",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392721",
+      "url": "https://www.al.ce.gov.br/deputados/alcides-fernandes"
+    },
+    {
+      "nome": "Almir Bié",
+      "partido": "Progressistas",
+      "situacao": "suplente em exercício",
+      "foto": "https://www.al.ce.gov.br/image/390248",
+      "url": "https://www.al.ce.gov.br/deputados/almir-bie"
+    },
+    {
+      "nome": "Alysson Aguiar",
+      "partido": "PCdoB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/396876",
+      "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
+    },
+    {
+      "nome": "Antônio Granja",
+      "partido": "PSB",
+      "situacao": "suplente em exercício",
+      "foto": "https://www.al.ce.gov.br/image/390247",
+      "url": "https://www.al.ce.gov.br/deputados/antonio-granja"
+    },
+    {
+      "nome": "Antônio Henrique",
+      "partido": "PSDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384241",
+      "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
+    },
+    {
+      "nome": "Ap Luiz Henrique",
+      "partido": "MDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384242",
+      "url": "https://www.al.ce.gov.br/deputados/ap-luiz-henrique"
+    },
+    {
+      "nome": "Bruno Pedrosa",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384244",
+      "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
+    },
+    {
+      "nome": "Carmelo Bolsonaro",
+      "partido": "PL",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/386905",
+      "url": "https://www.al.ce.gov.br/deputados/carmelo-bolsonaro"
+    },
+    {
+      "nome": "Cláudio Pinho",
+      "partido": "PSDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392036",
+      "url": "https://www.al.ce.gov.br/deputados/claudio-pinho"
+    },
+    {
+      "nome": "Danniel Oliveira",
+      "partido": "MDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/396121",
+      "url": "https://www.al.ce.gov.br/deputados/danniel-oliveira"
+    },
+    {
+      "nome": "Davi de Raimundão",
+      "partido": "MDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/390252",
+      "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
+    },
+    {
+      "nome": "David Durand",
+      "partido": "Republicanos",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/395349",
+      "url": "https://www.al.ce.gov.br/deputados/david-durand"
+    },
+    {
+      "nome": "De Assis Diniz",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/396107",
+      "url": "https://www.al.ce.gov.br/deputados/de-assis-diniz"
+    },
+    {
+      "nome": "Dra. Silvana",
+      "partido": "PL",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392034",
+      "url": "https://www.al.ce.gov.br/deputados/dra-silvana"
+    },
+    {
+      "nome": "Emilia Pessoa",
+      "partido": "PSDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384298",
+      "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
+    },
+    {
+      "nome": "Felipe Mota",
+      "partido": "PSDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384302",
+      "url": "https://www.al.ce.gov.br/deputados/felipe-mota"
+    },
+    {
+      "nome": "Fernando Hugo",
+      "partido": "Republicanos",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384336",
+      "url": "https://www.al.ce.gov.br/deputados/fernando-hugo"
+    },
+    {
+      "nome": "Fernando Santana",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384427",
+      "url": "https://www.al.ce.gov.br/deputados/fernando-santana"
+    },
+    {
+      "nome": "Firmo Camurça",
+      "partido": "PSD",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384430",
+      "url": "https://www.al.ce.gov.br/deputados/firmo-camurca"
+    },
+    {
+      "nome": "Guilherme Bismarck",
+      "partido": "PSB",
+      "situacao": "suplente em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392218",
+      "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
+    },
+    {
+      "nome": "Guilherme Landim",
+      "partido": "PSB",
+      "situacao": "licenciado",
+      "foto": "https://www.al.ce.gov.br/image/384431",
+      "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
+    },
+    {
+      "nome": "Guilherme Sampaio",
+      "partido": "PT",
+      "situacao": "suplente em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384624",
+      "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
+    },
+    {
+      "nome": "Heitor Férrer",
+      "partido": "PSDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392033",
+      "url": "https://www.al.ce.gov.br/deputados/heitor-ferrer"
+    },
+    {
+      "nome": "Jeová Mota",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/396128",
+      "url": "https://www.al.ce.gov.br/deputados/jeova-mota"
+    },
+    {
+      "nome": "João Jaime",
+      "partido": "PV",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/387585",
+      "url": "https://www.al.ce.gov.br/deputados/joao-jaime"
+    },
+    {
+      "nome": "Juliana Lucena",
+      "partido": "PDT",
+      "situacao": "licenciado",
+      "foto": "https://www.al.ce.gov.br/image/384471",
+      "url": "https://www.al.ce.gov.br/deputados/juliana-lucena"
+    },
+    {
+      "nome": "Jô Farias",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/400053",
+      "url": "https://www.al.ce.gov.br/deputados/jo-farias"
+    },
+    {
+      "nome": "Júlio César Filho",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384472",
+      "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
+    },
+    {
+      "nome": "Larissa Gaspar",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/396108",
+      "url": "https://www.al.ce.gov.br/deputados/larissa-gaspar"
+    },
+    {
+      "nome": "Leonardo Pinheiro",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384476",
+      "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
+    },
+    {
+      "nome": "Lia Gomes",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384481",
+      "url": "https://www.al.ce.gov.br/deputados/lia-gomes"
+    },
+    {
+      "nome": "Luana Régia",
+      "partido": "PSD",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384489",
+      "url": "https://www.al.ce.gov.br/deputados/luana-regia"
+    },
+    {
+      "nome": "Lucinildo Frota",
+      "partido": "PL",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392037",
+      "url": "https://www.al.ce.gov.br/deputados/lucinildo-frota"
+    },
+    {
+      "nome": "Lucílvio Girão",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384496",
+      "url": "https://www.al.ce.gov.br/deputados/lucilvio-girao"
+    },
+    {
+      "nome": "Marcos Sobreira",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392216",
+      "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
+    },
+    {
+      "nome": "Marta Gonçalves",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384603",
+      "url": "https://www.al.ce.gov.br/deputados/marta-goncalves"
+    },
+    {
+      "nome": "Missias Dias",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384604",
+      "url": "https://www.al.ce.gov.br/deputados/missias-dias"
+    },
+    {
+      "nome": "Moisés Braz",
+      "partido": "PT",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384605",
+      "url": "https://www.al.ce.gov.br/deputados/moises-braz"
+    },
+    {
+      "nome": "Oriel Filho",
+      "partido": "PT",
+      "situacao": "licenciado",
+      "foto": "https://www.al.ce.gov.br/image/384606",
+      "url": "https://www.al.ce.gov.br/deputados/oriel-filho"
+    },
+    {
+      "nome": "Osmar Baquit",
+      "partido": "PSB",
+      "situacao": "licenciado",
+      "foto": "https://www.al.ce.gov.br/image/384609",
+      "url": "https://www.al.ce.gov.br/deputados/osmar-baquit"
+    },
+    {
+      "nome": "Queiroz Filho",
+      "partido": "PSDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384610",
+      "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
+    },
+    {
+      "nome": "Renato Roseno",
+      "partido": "PSOL",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/391876",
+      "url": "https://www.al.ce.gov.br/deputados/renato-roseno"
+    },
+    {
+      "nome": "Romeu Aldigueri",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/427713",
+      "url": "https://www.al.ce.gov.br/deputados/romeu-aldigueri"
+    },
+    {
+      "nome": "Salmito",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/384614",
+      "url": "https://www.al.ce.gov.br/deputados/salmito"
+    },
+    {
+      "nome": "Sargento Reginauro",
+      "partido": "PSDB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392032",
+      "url": "https://www.al.ce.gov.br/deputados/sargento-reginauro"
+    },
+    {
+      "nome": "Simão Pedro",
+      "partido": "PSD",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/389111",
+      "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
+    },
+    {
+      "nome": "Stuart Castro",
+      "partido": "Republicanos",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/389107",
+      "url": "https://www.al.ce.gov.br/deputados/stuart-castro"
+    },
+    {
+      "nome": "Sérgio Aguiar",
+      "partido": "PSB",
+      "situacao": "em exercício",
+      "foto": "https://www.al.ce.gov.br/image/392217",
+      "url": "https://www.al.ce.gov.br/deputados/sergio-aguiar"
+    },
+    {
+      "nome": "Tin Gomes",
+      "partido": "PSB",
+      "situacao": "suplente em exercício",
+      "foto": "https://www.al.ce.gov.br/image/390244",
+      "url": "https://www.al.ce.gov.br/deputados/tin-gomes"
+    },
+    {
+      "nome": "Zezinho Albuquerque",
+      "partido": "Progressistas",
+      "situacao": "licenciado",
+      "foto": "https://www.al.ce.gov.br/image/400629",
+      "url": "https://www.al.ce.gov.br/deputados/zezinho-albuquerque"
+    }
+  ],
+  "hash": "e000308c548686a5e8e24557a4f90ff9586ca53050e90281babdf645cbb84ef8"
+}
