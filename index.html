@@ -9,41 +9,34 @@
 </head>
 <body>
 <header>
-  <h1>Composição da ALECE</h1>
-  <p class="sub">Quem está <strong>de fato</strong> em cada comissão: titular, licenciado e provisório, cruzando a composição das comissões com a lista de deputados. Tudo numa tela só.</p>
-  <p class="fonte" id="fonte">Carregando…</p>
-  <div class="busca">
+  <div class="miolo">
+    <h1>Composição da ALECE</h1>
+    <p class="sub">Quem está <strong>de fato</strong> em cada comissão da Assembleia Legislativa do Ceará — titular, licenciado e provisório, numa tela só.</p>
+    <p class="resumo" id="resumo">Carregando…</p>
     <input id="busca" type="search" placeholder="Buscar comissão, deputado ou partido…" aria-label="Buscar">
+    <nav class="abas" role="tablist" aria-label="Comissões ou deputados">
+      <button id="aba-comissoes" class="ativa" role="tab">Comissões</button>
+      <button id="aba-deputados" role="tab">Deputados</button>
+    </nav>
   </div>
-  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por situação">
-    <button data-filtro="todas" class="ativa">Tudo</button>
-    <button data-filtro="provisorio">Com provisórios</button>
-    <button data-filtro="titular_licenciado">Titular licenciado</button>
-    <button data-filtro="suplente_exercicio">Suplentes em exercício</button>
-    <button data-filtro="licenciado">Licenciados</button>
-  </div>
-  <nav class="abas" role="tablist">
-    <button id="aba-comissoes" class="ativa" role="tab">Comissões</button>
-    <button id="aba-deputados" role="tab">Deputados</button>
-  </nav>
 </header>
 
 <section class="painel oculto" id="painel" aria-live="polite"></section>
 
 <main>
-  <section id="lista-comissoes" class="grade"></section>
-  <section id="lista-deputados" class="grade oculto"></section>
-  <p id="vazio" class="oculto">Nada encontrado com esse filtro.</p>
+  <section id="lista-comissoes"></section>
+  <section id="lista-deputados" class="oculto"></section>
+  <p id="vazio" class="oculto">Nada encontrado para essa busca.</p>
 
   <section class="legenda">
-    <h2>Como ler os selos</h2>
+    <h2>Como ler</h2>
     <ul>
-      <li><span class="selo ok">titular em exercício</span> é o dono da cadeira e está no mandato.</li>
-      <li><span class="selo licenciado">titular licenciado</span> o dono da cadeira está afastado; o suplente da comissão assume <strong>provisoriamente</strong>.</li>
-      <li><span class="selo provisorio">provisório</span> a pessoa é suplente em exercício na Assembleia: ocupa a cadeira enquanto durar a substituição, não é o titular do mandato.</li>
-      <li><span class="selo licenciado">suplente licenciado</span> quem deveria substituir também está afastado.</li>
+      <li><span class="selo licenciado">Licenciado</span> o deputado está afastado do mandato. Na comissão, quem assume a cadeira dele é o suplente, provisoriamente.</li>
+      <li><span class="selo provisorio">Assume provisoriamente</span> é o suplente da comissão ocupando a cadeira do titular licenciado.</li>
+      <li><span class="selo provisorio">Suplente em exercício</span> não é o titular do mandato: ocupa a cadeira enquanto durar a substituição na Assembleia.</li>
     </ul>
     <p id="limites"></p>
+    <p class="fonte" id="fonte"></p>
   </section>
 </main>
 <footer>

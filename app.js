@@ -9,113 +9,119 @@ const esc = (s) =>
 
 let dados = null;
 let aba = "comissoes";
-let filtro = "todas";
 const abertas = new Set();
 
 const rotuloCargo = (cargo) =>
   cargo === "presidente" ? "Presidente"
   : cargo === "vice_presidente" ? "Vice-presidente" : "Membro";
 
-function selo(pessoa) {
-  if (pessoa.situacao_deputado === "licenciado")
-    return `<span class="selo licenciado">licenciado</span>`;
-  if (pessoa.provisorio)
-    return `<span class="selo provisorio">provisório · suplente em exercício</span>`;
-  if (pessoa.assume_provisoriamente)
-    return `<span class="selo provisorio">assume provisoriamente</span>`;
+/* Selo direto, só quando há algo fora do normal. */
+function selo(p) {
+  if (p.situacao_deputado === "licenciado")
+    return `<span class="selo licenciado">Licenciado</span>`;
+  if (p.assume_provisoriamente)
+    return `<span class="selo provisorio">Assume provisoriamente</span>`;
+  if (p.provisorio)
+    return `<span class="selo provisorio">Suplente em exercício</span>`;
   return "";
 }
 
+const nomePartido = (p) =>
+  `${esc(p.nome)}${p.partido ? ` <span class="partido">(${esc(p.partido)})</span>` : ""}`;
+
+/* Linha de uma pessoa: papel, nome clicável e selo de situação. */
 function pessoaHTML(p, papel) {
-  const classe = p.situacao_deputado === "licenciado" ? " pessoa-licenciada"
-    : (p.provisorio || p.assume_provisoriamente) ? " pessoa-provisoria" : "";
-  return `<button type="button" class="pessoa${classe}" data-deputado="${esc(p.nome)}"
-    title="Ver em quais comissões ${esc(p.nome)} está">
+  return `<div class="pessoa">
     <span class="papel">${papel}</span>
-    <span class="nome">${esc(p.nome)}${p.partido ? ` <span class="partido">(${esc(p.partido)})</span>` : ""}</span>
+    <button type="button" class="nome" data-deputado="${esc(p.nome)}"
+      title="Ver em quais comissões ${esc(p.nome)} está">${nomePartido(p)}</button>
     ${selo(p)}
-  </button>`;
+  </div>`;
+}
+
+/* Presidente/vice no rosto do card, com a situação real. */
+function chefiaHTML(m) {
+  if (!m) return "";
+  let html = pessoaHTML(m.titular, rotuloCargo(m.cargo));
+  if (m.titular.situacao_deputado === "licenciado")
+    html += pessoaHTML(m.suplente, "No lugar dele");
+  return html;
+}
+
+function fraseResumo(c) {
+  const r = c.resumo;
+  const partes = [`${r.cadeiras} cadeiras`];
+  if (r.titular_licenciado)
+    partes.push(`${r.titular_licenciado} com titular licenciado`);
+  if (r.provisorios)
+    partes.push(`${r.provisorios} provisório${r.provisorios > 1 ? "s" : ""}`);
+  if (!r.titular_licenciado && !r.provisorios)
+    partes.push("sem provisórios");
+  return partes.join(" · ");
 }
 
 function cadeiraHTML(m) {
-  const alerta = m.estado_cadeira !== "titular em exercício";
-  return `<li class="cadeira${alerta ? " cadeira-alerta" : ""}">
-    <div class="cadeira-cargo">${rotuloCargo(m.cargo)}</div>
+  const destaque = m.estado_cadeira !== "titular em exercício";
+  return `<li class="cadeira${destaque ? " destaque" : ""}">
+    ${m.cargo !== "membros" ? `<div class="cadeira-cargo">${rotuloCargo(m.cargo)}</div>` : ""}
     ${pessoaHTML(m.titular, "Titular")}
     ${pessoaHTML(m.suplente, "Suplente")}
     ${m.nota ? `<p class="nota">${esc(m.nota)}</p>` : ""}
   </li>`;
 }
 
-function comissaoPassa(c) {
-  if (filtro === "todas") return true;
-  if (filtro === "provisorio")
-    return c.alertas.some((a) => a.tipo === "provisorio" || a.tipo === "titular_licenciado");
-  if (filtro === "titular_licenciado")
-    return c.alertas.some((a) => a.tipo === "titular_licenciado");
-  if (filtro === "suplente_exercicio")
-    return c.membros.some((m) => m.titular.provisorio || m.suplente.provisorio);
-  if (filtro === "licenciado")
-    return c.resumo.licenciados > 0;
-  return true;
-}
-
-function deputadoPassa(d) {
-  if (filtro === "todas") return true;
-  if (filtro === "provisorio" || filtro === "suplente_exercicio")
-    return d.situacao === "suplente em exercício";
-  if (filtro === "licenciado" || filtro === "titular_licenciado")
-    return d.situacao === "licenciado";
-  return true;
-}
-
 function cardComissao(c) {
-  const r = c.resumo;
-  const selos = [
-    r.titular_licenciado ? `<span class="selo licenciado">${r.titular_licenciado} titular licenciado</span>` : "",
-    r.provisorios ? `<span class="selo provisorio">${r.provisorios} provisório(s)</span>` : "",
-    !r.titular_licenciado && !r.provisorios ? `<span class="selo ok">sem provisórios</span>` : "",
-  ].join(" ");
-  const alertas = c.alertas.map((a) =>
-    `<li class="alerta alerta-${esc(a.tipo)}">${esc(a.nota)}</li>`).join("");
   const aberta = abertas.has(c.slug);
+  const presidente = c.membros.find((m) => m.cargo === "presidente");
+  const vice = c.membros.find((m) => m.cargo === "vice_presidente");
   const meta = [
     c.reuniao_ordinaria ? `Reunião ordinária: ${esc(c.reuniao_ordinaria)}` : "",
     c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : "",
     c.telefone ? esc(c.telefone) : "",
-    c.secretario ? `Secretário(a): ${esc(c.secretario)}` : "",
   ].filter(Boolean).join(" · ");
   return `<article class="card" data-slug="${esc(c.slug)}">
-    <button type="button" class="card-cabeca" data-comissao="${esc(c.slug)}"
-      aria-expanded="${aberta}" title="Ver a composição real">
-      <span class="card-titulo">${esc(c.nome)}</span>
-      <span class="card-selos">${selos}</span>
-      <span class="card-resumo">Presidente: ${esc(c.presidente.nome)}${c.presidente.partido ? ` (${esc(c.presidente.partido)})` : ""}
-        · ${r.cadeiras} cadeiras · ${aberta ? "fechar ▴" : "composição real ▾"}</span>
+    <h2>${esc(c.nome)}</h2>
+    <div class="chefia">${chefiaHTML(presidente)}${chefiaHTML(vice)}</div>
+    <p class="card-resumo">${fraseResumo(c)}</p>
+    <button type="button" class="ver-todos" data-comissao="${esc(c.slug)}" aria-expanded="${aberta}">
+      ${aberta ? "Fechar composição ▴" : "Ver composição completa ▾"}
     </button>
-    ${alertas ? `<ul class="alertas">${alertas}</ul>` : ""}
     <div class="detalhe${aberta ? "" : " oculto"}">
-      ${meta ? `<p class="meta">${meta}</p>` : ""}
       <ul class="cadeiras">${c.membros.map(cadeiraHTML).join("")}</ul>
+      ${meta ? `<p class="meta">${meta}</p>` : ""}
       <p class="meta"><a href="${esc(c.url)}" target="_blank" rel="noopener">Página oficial da comissão</a></p>
     </div>
   </article>`;
 }
 
+function seloSituacao(d) {
+  if (d.situacao === "licenciado")
+    return `<span class="selo licenciado">Licenciado</span>`;
+  if (d.situacao.startsWith("suplente"))
+    return `<span class="selo provisorio">Suplente em exercício</span>`;
+  return `<span class="selo ok">Em exercício</span>`;
+}
+
+function fraseDeputado(d) {
+  const lista = d.comissoes || [];
+  if (!lista.length) return "Não consta em nenhuma comissão permanente.";
+  const titulares = lista.filter((c) => c.papel === "titular").length;
+  const suplentes = lista.length - titulares;
+  const partes = [`${lista.length} comiss${lista.length > 1 ? "ões" : "ão"}`];
+  if (titulares) partes.push(`${titulares} como titular`);
+  if (suplentes) partes.push(`${suplentes} como suplente`);
+  return partes.join(" · ");
+}
+
 function cardDeputado(d) {
-  const classe = d.situacao === "licenciado" ? "licenciado"
-    : d.situacao.startsWith("suplente") ? "provisorio" : "ok";
-  const n = (d.comissoes || []).length;
   return `<article class="card deputado">
-    <button type="button" class="deputado-botao" data-deputado="${esc(d.nome)}"
-      title="Ver em quais comissões ${esc(d.nome)} está">
-      <img src="${esc(d.foto)}" alt="Foto de ${esc(d.nome)}" loading="lazy">
-      <span>
-        <span class="card-titulo">${esc(d.nome)}</span>
-        <span class="meta">${esc(d.partido || "")} · ${n} comissão(ões)</span>
-        <span class="selo ${classe}">${esc(d.situacao)}</span>
-      </span>
-    </button>
+    <img src="${esc(d.foto)}" alt="Foto de ${esc(d.nome)}" loading="lazy">
+    <div class="deputado-info">
+      <button type="button" class="nome deputado-nome" data-deputado="${esc(d.nome)}"
+        title="Ver em quais comissões ${esc(d.nome)} está">${nomePartido(d)}</button>
+      <p class="card-resumo">${fraseDeputado(d)}</p>
+    </div>
+    ${seloSituacao(d)}
   </article>`;
 }
 
@@ -124,18 +130,20 @@ function mostrarDeputado(nome) {
   if (!d) return;
   const linhas = (d.comissoes || []).map((c) => `<li>
       <button type="button" class="link-comissao" data-comissao="${esc(c.slug)}">${esc(c.comissao)}</button>
-      — ${esc(rotuloCargo(c.cargo).toLowerCase())}, ${esc(c.condicao)}
-      <span class="meta">(${esc(c.estado_cadeira)})</span></li>`).join("");
+      <span class="meta">${esc(rotuloCargo(c.cargo))} · ${c.papel === "titular" ? "titular" : "suplente"}${c.condicao.includes("licenciado") ? " · licenciado" : c.condicao.includes("provisório") ? " · provisório" : ""}</span>
+    </li>`).join("");
   const painel = document.getElementById("painel");
   painel.innerHTML = `<button type="button" class="fechar" data-fechar>✕ fechar</button>
     <div class="painel-deputado">
       <img src="${esc(d.foto)}" alt="Foto de ${esc(d.nome)}">
-      <div><h2>${esc(d.nome)} <span class="partido">(${esc(d.partido || "")})</span></h2>
-      <span class="selo ${d.situacao === "licenciado" ? "licenciado" : d.situacao.startsWith("suplente") ? "provisorio" : "ok"}">${esc(d.situacao)}</span>
-      <p class="meta"><a href="${esc(d.url)}" target="_blank" rel="noopener">Página oficial do deputado</a></p></div>
+      <div>
+        <h2>${nomePartido(d)}</h2>
+        ${seloSituacao(d)}
+        <p class="meta">${fraseDeputado(d)} · <a href="${esc(d.url)}" target="_blank" rel="noopener">Página oficial</a></p>
+      </div>
     </div>
-    <h3>Comissões (${(d.comissoes || []).length})</h3>
-    ${linhas ? `<ul class="painel-lista">${linhas}</ul>` : "<p>Não consta em nenhuma comissão permanente na fonte oficial.</p>"}`;
+    ${linhas ? `<ul class="painel-lista">${linhas}</ul>`
+             : "<p>Não consta em nenhuma comissão permanente na fonte oficial.</p>"}`;
   painel.classList.remove("oculto");
   painel.scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -153,15 +161,13 @@ function render() {
   const termo = normalizar(document.getElementById("busca").value.trim());
   document.getElementById("aba-comissoes").classList.toggle("ativa", aba === "comissoes");
   document.getElementById("aba-deputados").classList.toggle("ativa", aba === "deputados");
-  document.querySelectorAll("#filtros button").forEach((b) =>
-    b.classList.toggle("ativa", b.dataset.filtro === filtro));
 
-  const comissoes = dados.comissoes.filter((c) => comissaoPassa(c) && (!termo ||
+  const comissoes = dados.comissoes.filter((c) => !termo ||
     normalizar(c.nome + " " + c.membros.map((m) =>
       m.titular.nome + " " + m.suplente.nome + " " +
-      (m.titular.partido || "") + " " + (m.suplente.partido || "")).join(" ")).includes(termo)));
-  const deputados = dados.deputados.filter((d) => deputadoPassa(d) && (!termo ||
-    normalizar(d.nome + " " + (d.partido || "") + " " + d.situacao).includes(termo)));
+      (m.titular.partido || "") + " " + (m.suplente.partido || "")).join(" ")).includes(termo));
+  const deputados = dados.deputados.filter((d) => !termo ||
+    normalizar(d.nome + " " + (d.partido || "") + " " + d.situacao).includes(termo));
 
   document.getElementById("lista-comissoes").innerHTML = comissoes.map(cardComissao).join("");
   document.getElementById("lista-deputados").innerHTML = deputados.map(cardDeputado).join("");
@@ -175,27 +181,24 @@ fetch("data/dados.json")
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((d) => {
     dados = d;
-    const quando = new Date(d.conferido_em).toLocaleString("pt-BR");
     const r = d.resumo || {};
-    document.getElementById("fonte").textContent =
-      `Fonte: ${d.fonte} · conferido em ${quando} · ${d.comissoes.length} comissões · ` +
-      `${d.deputados.length} deputados · ${r.cadeiras_titular_licenciado ?? 0} cadeiras com titular licenciado · ` +
+    document.getElementById("resumo").textContent =
+      `${d.comissoes.length} comissões · ${d.deputados.length} deputados · ` +
+      `${r.cadeiras_titular_licenciado ?? 0} cadeiras com titular licenciado · ` +
       `${r.pessoas_provisorias_em_comissoes ?? 0} provisórios em comissões`;
+    document.getElementById("fonte").textContent =
+      `Fonte: ${d.fonte} · conferido em ${new Date(d.conferido_em).toLocaleString("pt-BR")}`;
     document.getElementById("limites").textContent = (d.limites || []).join(" ");
     render();
   })
   .catch(() => {
-    document.getElementById("fonte").textContent =
+    document.getElementById("resumo").textContent =
       "Não foi possível carregar os dados agora. Tente recarregar a página.";
   });
 
 document.getElementById("busca").addEventListener("input", render);
 document.getElementById("aba-comissoes").addEventListener("click", () => { aba = "comissoes"; render(); });
 document.getElementById("aba-deputados").addEventListener("click", () => { aba = "deputados"; render(); });
-document.getElementById("filtros").addEventListener("click", (e) => {
-  const b = e.target.closest("[data-filtro]");
-  if (b) { filtro = b.dataset.filtro; render(); }
-});
 document.body.addEventListener("click", (e) => {
   if (e.target.closest("[data-fechar]")) {
     document.getElementById("painel").classList.add("oculto");
