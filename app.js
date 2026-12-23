@@ -29,12 +29,20 @@ function selo(p) {
 const nomePartido = (p) =>
   `${esc(p.nome)}${p.partido ? ` <span class="partido">(${esc(p.partido)})</span>` : ""}`;
 
-/* Linha de uma pessoa: papel, nome clicável e selo de situação. */
+/* Link oficial discreto: presente, sem competir com a informação. */
+const linkOficial = (url, rotulo) => url
+  ? `<a class="link-oficial" href="${esc(url)}" target="_blank" rel="noopener"
+       title="${esc(rotulo)} no site da ALECE" aria-label="${esc(rotulo)} no site da ALECE">↗</a>`
+  : "";
+
+/* Linha de uma pessoa: papel, nome clicável, link oficial discreto e selo. */
 function pessoaHTML(p, papel) {
   return `<div class="pessoa">
     <span class="papel">${papel}</span>
-    <button type="button" class="nome" data-deputado="${esc(p.nome)}"
-      title="Ver em quais comissões ${esc(p.nome)} está">${nomePartido(p)}</button>
+    <span class="nome-linha">
+      <button type="button" class="nome" data-deputado="${esc(p.nome)}"
+        title="Situação e substituições de ${esc(p.nome)}">${nomePartido(p)}</button>${linkOficial(p.url, `Página de ${p.nome}`)}
+    </span>
     ${selo(p)}
   </div>`;
 }
@@ -80,7 +88,7 @@ function cardComissao(c) {
     c.telefone ? esc(c.telefone) : "",
   ].filter(Boolean).join(" · ");
   return `<article class="card" data-slug="${esc(c.slug)}">
-    <h2>${esc(c.nome)}</h2>
+    <h2>${esc(c.nome)}${linkOficial(c.url, `Página da comissão ${c.nome}`)}</h2>
     <div class="chefia">${chefiaHTML(presidente)}${chefiaHTML(vice)}</div>
     <p class="card-resumo">${fraseResumo(c)}</p>
     <button type="button" class="ver-todos" data-comissao="${esc(c.slug)}" aria-expanded="${aberta}">
@@ -89,7 +97,6 @@ function cardComissao(c) {
     <div class="detalhe${aberta ? "" : " oculto"}">
       <ul class="cadeiras">${c.membros.map(cadeiraHTML).join("")}</ul>
       ${meta ? `<p class="meta">${meta}</p>` : ""}
-      <p class="meta"><a href="${esc(c.url)}" target="_blank" rel="noopener">Página oficial da comissão</a></p>
     </div>
   </article>`;
 }
@@ -117,12 +124,74 @@ function cardDeputado(d) {
   return `<article class="card deputado">
     <img src="${esc(d.foto)}" alt="Foto de ${esc(d.nome)}" loading="lazy">
     <div class="deputado-info">
-      <button type="button" class="nome deputado-nome" data-deputado="${esc(d.nome)}"
-        title="Ver em quais comissões ${esc(d.nome)} está">${nomePartido(d)}</button>
+      <span class="nome-linha">
+        <button type="button" class="nome deputado-nome" data-deputado="${esc(d.nome)}"
+          title="Situação e substituições de ${esc(d.nome)}">${nomePartido(d)}</button>${linkOficial(d.url, `Página de ${d.nome}`)}
+      </span>
       <p class="card-resumo">${fraseDeputado(d)}</p>
     </div>
     ${seloSituacao(d)}
   </article>`;
+}
+
+/* Substituições identificáveis pelo pareamento oficial da comissão
+   cruzado com a situação na lista de deputados. A fonte não declara
+   quem cada suplente em exercício substitui na Assembleia — esse
+   vínculo não é afirmado. */
+function substituicoes(nome) {
+  const assume = [];      // cadeiras de titular licenciado que ele ocupa
+  const substituido = []; // cadeiras dele, licenciado, ocupadas pelo suplente
+  for (const c of dados.comissoes) {
+    for (const m of c.membros) {
+      if (m.titular.situacao_deputado !== "licenciado") continue;
+      const item = { comissao: c.nome, slug: c.slug, cargo: m.cargo };
+      if (m.suplente.nome === nome) assume.push({ ...item, outro: m.titular });
+      if (m.titular.nome === nome) substituido.push({ ...item, outro: m.suplente });
+    }
+  }
+  return { assume, substituido };
+}
+
+const nomeClicavel = (p) =>
+  `<button type="button" class="nome nome-inline" data-deputado="${esc(p.nome)}"
+     title="Situação e substituições de ${esc(p.nome)}">${nomePartido(p)}</button>${linkOficial(p.url, `Página de ${p.nome}`)}`;
+
+function substituicoesHTML(d) {
+  const { assume, substituido } = substituicoes(d.nome);
+  const blocos = [];
+  if (substituido.length) {
+    blocos.push(`<div class="substituicao licenciado">
+      <h3>Licenciado — quem assume as cadeiras</h3>
+      <ul>${substituido.map((s) => `<li>Na comissão
+        <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
+        (${esc(rotuloCargo(s.cargo).toLowerCase())}), quem assume provisoriamente é ${nomeClicavel(s.outro)}.</li>`).join("")}
+      </ul></div>`);
+  }
+  if (assume.length) {
+    blocos.push(`<div class="substituicao provisorio">
+      <h3>Assume provisoriamente</h3>
+      <ul>${assume.map((s) => `<li>Na comissão
+        <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
+        (${esc(rotuloCargo(s.cargo).toLowerCase())}), ocupa a cadeira de ${nomeClicavel(s.outro)}, que está licenciado.</li>`).join("")}
+      </ul></div>`);
+  }
+  if (d.situacao.startsWith("suplente")) {
+    blocos.push(`<div class="substituicao provisorio">
+      <h3>Suplente em exercício na Assembleia</h3>
+      <p>Ocupa uma cadeira de deputado enquanto durar a substituição.
+      A fonte oficial não diz quem está sendo substituído no mandato — esse vínculo não é afirmado aqui.</p>
+    </div>`);
+  }
+  if (d.situacao === "licenciado" && !substituido.length) {
+    blocos.push(`<div class="substituicao licenciado">
+      <h3>Licenciado</h3>
+      <p>Está afastado do mandato e não consta como titular de nenhuma comissão permanente na fonte oficial.</p>
+    </div>`);
+  }
+  if (!blocos.length) return "";
+  return blocos.join("") +
+    `<p class="meta nota-fonte">Leitura do pareamento oficial titular/suplente de cada comissão
+     cruzado com a situação na lista de deputados; o ato formal de substituição sai no DOALECE.</p>`;
 }
 
 function mostrarDeputado(nome) {
@@ -137,18 +206,19 @@ function mostrarDeputado(nome) {
     <div class="painel-deputado">
       <img src="${esc(d.foto)}" alt="Foto de ${esc(d.nome)}">
       <div>
-        <h2>${nomePartido(d)}</h2>
+        <h2>${nomePartido(d)}${linkOficial(d.url, `Página de ${d.nome}`)}</h2>
         ${seloSituacao(d)}
-        <p class="meta">${fraseDeputado(d)} · <a href="${esc(d.url)}" target="_blank" rel="noopener">Página oficial</a></p>
+        <p class="meta">${fraseDeputado(d)}</p>
       </div>
     </div>
-    ${linhas ? `<ul class="painel-lista">${linhas}</ul>`
-             : "<p>Não consta em nenhuma comissão permanente na fonte oficial.</p>"}`;
+    ${substituicoesHTML(d)}
+    ${linhas ? `<h3 class="painel-subtitulo">Comissões</h3><ul class="painel-lista">${linhas}</ul>` : ""}`;
   painel.classList.remove("oculto");
-  painel.scrollIntoView({ behavior: "smooth", block: "start" });
+  painel.scrollTop = 0;
 }
 
 function abrirComissao(slug) {
+  document.getElementById("painel").classList.add("oculto");
   abertas.add(slug);
   aba = "comissoes";
   render();
@@ -196,6 +266,9 @@ fetch("data/dados.json")
       "Não foi possível carregar os dados agora. Tente recarregar a página.";
   });
 
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") document.getElementById("painel").classList.add("oculto");
+});
 document.getElementById("busca").addEventListener("input", render);
 document.getElementById("aba-comissoes").addEventListener("click", () => { aba = "comissoes"; render(); });
 document.getElementById("aba-deputados").addEventListener("click", () => { aba = "deputados"; render(); });
