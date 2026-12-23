@@ -20,6 +20,7 @@ import html as html_mod
 import json
 import re
 import sys
+import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -170,6 +171,160 @@ def coletar_deputados() -> list[dict]:
     return sorted(deputados, key=lambda d: d["nome"])
 
 
+def chave_nome(nome: str) -> str:
+    sem_acento = unicodedata.normalize("NFD", nome).encode("ascii", "ignore").decode()
+    return re.sub(r"\s+", " ", sem_acento.lower().strip())
+
+
+def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
+    """Cruza a situação do deputado com cada cadeira de comissão.
+
+    Situação real de cada cadeira, só com o que a fonte sustenta:
+    - titular licenciado: a cadeira está com o titular afastado; o
+      suplente pareado na composição oficial é quem assume
+      provisoriamente na comissão.
+    - pessoa que é "suplente em exercício" na lista de deputados e
+      aparece como titular (ou suplente) de comissão: está na comissão
+      provisoriamente, porque o próprio mandato está provisório.
+    - suplente licenciado: a suplência da cadeira está vaga na prática.
+
+    Limite da fonte: a ALECE não publica, nas páginas coletadas, quem
+    cada suplente em exercício substitui na Assembleia. Nenhum vínculo
+    desse tipo é inventado aqui.
+    """
+    por_nome = {chave_nome(d["nome"]): d for d in deputados}
+    sem_cadastro = []
+    for d in deputados:
+        d["comissoes"] = []
+
+    def enriquecer(pessoa: dict, papel: str) -> dict:
+        dep = por_nome.get(chave_nome(pessoa["nome"]))
+        if dep is None:
+            sem_cadastro.append(pessoa["nome"])
+            pessoa.update(
+                situacao_deputado="não consta na lista de deputados",
+                condicao=f"{papel} sem cadastro na lista de deputados",
+                provisorio=False,
+                foto=None,
+                url=None,
+            )
+            return pessoa
+        situacao = dep["situacao"]
+        provisorio = situacao == "suplente em exercício"
+        if situacao == "licenciado":
+            condicao = f"{papel} licenciado"
+        elif provisorio:
+            condicao = f"{papel} provisório (suplente em exercício)"
+        else:
+            condicao = f"{papel} em exercício"
+        pessoa.update(
+            situacao_deputado=situacao,
+            condicao=condicao,
+            provisorio=provisorio,
+            foto=dep["foto"],
+            url=dep["url"],
+        )
+        return pessoa
+
+    resumo = {
+        "cadeiras": 0,
+        "cadeiras_titular_licenciado": 0,
+        "cadeiras_com_provisorio": 0,
+        "cadeiras_suplente_licenciado": 0,
+        "pessoas_provisorias_em_comissoes": 0,
+        "licenciados_em_comissoes": 0,
+    }
+    for comissao in comissoes:
+        alertas = []
+        for membro in comissao["membros"]:
+            titular = enriquecer(membro["titular"], "titular")
+            suplente = enriquecer(membro["suplente"], "suplente")
+            resumo["cadeiras"] += 1
+            # Quem ocupa de fato a cadeira hoje, segundo a fonte.
+            if titular["situacao_deputado"] == "licenciado":
+                resumo["cadeiras_titular_licenciado"] += 1
+                if suplente["situacao_deputado"] == "licenciado":
+                    estado = "titular e suplente licenciados"
+                    ocupante = None
+                    nota = ("Titular e suplente licenciados: a fonte não "
+                            "mostra quem ocupa a cadeira.")
+                else:
+                    estado = "titular licenciado, suplente assume provisoriamente"
+                    ocupante = suplente["nome"]
+                    suplente["assume_provisoriamente"] = True
+                    nota = (f"{titular['nome']} está de licença; "
+                            f"{suplente['nome']}, suplente da comissão, "
+                            "assume a cadeira provisoriamente.")
+                alertas.append({"tipo": "titular_licenciado", "nota": nota})
+            elif titular["provisorio"]:
+                estado = "titular provisório (suplente em exercício)"
+                ocupante = titular["nome"]
+                nota = (f"{titular['nome']} ocupa a cadeira como titular, "
+                        "mas é suplente em exercício na Assembleia: "
+                        "está na comissão provisoriamente.")
+                alertas.append({"tipo": "provisorio", "nota": nota})
+            else:
+                estado = "titular em exercício"
+                ocupante = titular["nome"]
+                nota = None
+            if suplente["situacao_deputado"] == "licenciado" and \
+                    titular["situacao_deputado"] != "licenciado":
+                resumo["cadeiras_suplente_licenciado"] += 1
+                alertas.append({
+                    "tipo": "suplente_licenciado",
+                    "nota": (f"{suplente['nome']}, suplente da cadeira, "
+                             "está de licença."),
+                })
+            if suplente["provisorio"] and not suplente.get("assume_provisoriamente"):
+                alertas.append({
+                    "tipo": "provisorio",
+                    "nota": (f"{suplente['nome']} é suplente da cadeira e "
+                             "suplente em exercício na Assembleia: "
+                             "provisório também na comissão."),
+                })
+            membro["estado_cadeira"] = estado
+            membro["ocupante_atual"] = ocupante
+            membro["nota"] = nota
+            if titular["provisorio"] or suplente["provisorio"] or \
+                    titular["situacao_deputado"] == "licenciado":
+                resumo["cadeiras_com_provisorio"] += 1
+            for papel, pessoa in (("titular", titular), ("suplente", suplente)):
+                dep = por_nome.get(chave_nome(pessoa["nome"]))
+                if dep is not None:
+                    dep["comissoes"].append({
+                        "comissao": comissao["nome"],
+                        "slug": comissao["slug"],
+                        "cargo": membro["cargo"],
+                        "papel": papel,
+                        "condicao": pessoa["condicao"],
+                        "estado_cadeira": estado,
+                    })
+        comissao["alertas"] = alertas
+        comissao["resumo"] = {
+            "cadeiras": len(comissao["membros"]),
+            "titular_licenciado": sum(
+                1 for m in comissao["membros"]
+                if m["titular"]["situacao_deputado"] == "licenciado"),
+            "provisorios": sum(
+                1 for m in comissao["membros"]
+                for p in (m["titular"], m["suplente"]) if p["provisorio"]),
+            "licenciados": sum(
+                1 for m in comissao["membros"]
+                for p in (m["titular"], m["suplente"])
+                if p["situacao_deputado"] == "licenciado"),
+        }
+    provisorios = {chave_nome(m[p]["nome"]) for c in comissoes
+                   for m in c["membros"] for p in ("titular", "suplente")
+                   if m[p]["provisorio"]}
+    licenciados = {chave_nome(m[p]["nome"]) for c in comissoes
+                   for m in c["membros"] for p in ("titular", "suplente")
+                   if m[p]["situacao_deputado"] == "licenciado"}
+    resumo["pessoas_provisorias_em_comissoes"] = len(provisorios)
+    resumo["licenciados_em_comissoes"] = len(licenciados)
+    resumo["membros_sem_cadastro"] = sorted(set(sem_cadastro))
+    return resumo
+
+
 def hash_conteudo(dados: dict) -> str:
     copia = {k: v for k, v in dados.items() if k not in ("conferido_em", "hash")}
     bruto = json.dumps(copia, ensure_ascii=False, sort_keys=True)
@@ -210,6 +365,19 @@ def diff_legivel(anterior: dict, novo: dict) -> list[str]:
     for nome in sorted(set(da) & set(db)):
         if da[nome] != db[nome]:
             linhas.append(f"{nome}: situação mudou de {da[nome]} para {db[nome]}")
+    ra, rb = anterior.get("resumo"), novo.get("resumo")
+    if rb and ra != rb:
+        if not ra:
+            linhas.append(
+                "Cruzamento deputados x comissões incluído: "
+                f"{rb['cadeiras']} cadeiras, "
+                f"{rb['cadeiras_titular_licenciado']} com titular licenciado, "
+                f"{rb['pessoas_provisorias_em_comissoes']} provisórios em comissões.")
+        else:
+            for campo in ("cadeiras_titular_licenciado", "cadeiras_com_provisorio",
+                          "pessoas_provisorias_em_comissoes", "licenciados_em_comissoes"):
+                if ra.get(campo) != rb.get(campo):
+                    linhas.append(f"Resumo {campo}: {ra.get(campo)} -> {rb.get(campo)}")
     return linhas
 
 
@@ -217,12 +385,25 @@ def main() -> int:
     somente_conferir = "--check" in sys.argv
     comissoes = [coletar_comissao(c) for c in descobrir_comissoes()]
     deputados = coletar_deputados()
+    resumo = cruzar(comissoes, deputados)
     agora = datetime.now(timezone(timedelta(hours=-3))).isoformat(timespec="seconds")
     novo = {
         "fonte": "Assembleia Legislativa do Ceará (al.ce.gov.br)",
         "conferido_em": agora,
         "comissoes": comissoes,
         "deputados": deputados,
+        "resumo": resumo,
+        "limites": [
+            "A fonte oficial não diz, nas páginas coletadas, quem cada "
+            "suplente em exercício substitui na Assembleia; nenhum "
+            "vínculo desse tipo é afirmado aqui.",
+            "Titular licenciado com suplente assumindo provisoriamente "
+            "é leitura do pareamento oficial titular/suplente cruzado "
+            "com a situação na lista de deputados; o ato formal sai no "
+            "DOALECE.",
+            "Afastamentos e substituições só aparecem depois que a "
+            "própria Assembleia atualiza as páginas oficiais.",
+        ],
     }
     novo["hash"] = hash_conteudo(novo)
 
@@ -241,6 +422,9 @@ def main() -> int:
         return 0
 
     mudancas = diff_legivel(anterior, novo) if anterior else ["Primeira coleta."]
+    if not mudancas:
+        mudancas = ["Conteúdo normalizado mudou sem linha específica de "
+                    "diff (ex.: texto das notas do cruzamento)."]
     print(f"Divergência detectada ({len(mudancas)} linha(s)):")
     for linha in mudancas:
         print(f"  - {linha}")

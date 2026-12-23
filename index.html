@@ -3,27 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Composição da ALECE — comissões e deputados em exercício</title>
-<meta name="description" content="Cards simples com a composição das comissões técnicas e a lista de deputados em exercício da Assembleia Legislativa do Ceará, conferidos na fonte oficial.">
+<title>Composição da ALECE — quem está de fato em cada comissão</title>
+<meta name="description" content="Comissões técnicas e deputados da Assembleia Legislativa do Ceará numa tela só, com a situação real de cada cadeira: titular, licenciado e provisório, conferidos na fonte oficial.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <h1>Composição da ALECE</h1>
-  <p class="sub">Comissões técnicas e deputados em exercício da Assembleia Legislativa do Ceará, em cards simples para qualquer pessoa acompanhar.</p>
+  <p class="sub">Quem está <strong>de fato</strong> em cada comissão: titular, licenciado e provisório, cruzando a composição das comissões com a lista de deputados. Tudo numa tela só.</p>
   <p class="fonte" id="fonte">Carregando…</p>
   <div class="busca">
     <input id="busca" type="search" placeholder="Buscar comissão, deputado ou partido…" aria-label="Buscar">
   </div>
+  <div class="filtros" id="filtros" role="group" aria-label="Filtrar por situação">
+    <button data-filtro="todas" class="ativa">Tudo</button>
+    <button data-filtro="provisorio">Com provisórios</button>
+    <button data-filtro="titular_licenciado">Titular licenciado</button>
+    <button data-filtro="suplente_exercicio">Suplentes em exercício</button>
+    <button data-filtro="licenciado">Licenciados</button>
+  </div>
   <nav class="abas" role="tablist">
     <button id="aba-comissoes" class="ativa" role="tab">Comissões</button>
-    <button id="aba-deputados" role="tab">Deputados em exercício</button>
+    <button id="aba-deputados" role="tab">Deputados</button>
   </nav>
 </header>
+
+<section class="painel oculto" id="painel" aria-live="polite"></section>
+
 <main>
   <section id="lista-comissoes" class="grade"></section>
   <section id="lista-deputados" class="grade oculto"></section>
-  <p id="vazio" class="oculto">Nada encontrado com esse termo.</p>
+  <p id="vazio" class="oculto">Nada encontrado com esse filtro.</p>
+
+  <section class="legenda">
+    <h2>Como ler os selos</h2>
+    <ul>
+      <li><span class="selo ok">titular em exercício</span> é o dono da cadeira e está no mandato.</li>
+      <li><span class="selo licenciado">titular licenciado</span> o dono da cadeira está afastado; o suplente da comissão assume <strong>provisoriamente</strong>.</li>
+      <li><span class="selo provisorio">provisório</span> a pessoa é suplente em exercício na Assembleia: ocupa a cadeira enquanto durar a substituição, não é o titular do mandato.</li>
+      <li><span class="selo licenciado">suplente licenciado</span> quem deveria substituir também está afastado.</li>
+    </ul>
+    <p id="limites"></p>
+  </section>
 </main>
 <footer>
   <p>Projeto independente de utilidade pública. Não é site oficial da Assembleia.
