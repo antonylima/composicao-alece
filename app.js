@@ -217,6 +217,58 @@ function mostrarDeputado(nome) {
   painel.scrollTop = 0;
 }
 
+/* Áreas próprias: licenciados (quem assume cada um) e provisórios.
+   Só entra quem atende à condição; vínculo só onde o pareamento
+   oficial da comissão + situação sustenta. */
+function renderAreas() {
+  const licenciados = dados.deputados.filter((d) => d.situacao === "licenciado");
+  document.getElementById("lista-licenciados").innerHTML = licenciados.map((d) => {
+    const { substituido } = substituicoes(d.nome);
+    const corpo = substituido.length
+      ? `<ul>${substituido.map((s) => `<li>Na comissão
+          <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
+          (${esc(rotuloCargo(s.cargo).toLowerCase())}), assume provisoriamente ${nomeClicavel(s.outro)}.</li>`).join("")}
+        </ul>`
+      : `<p class="meta">Não consta como titular de nenhuma comissão permanente na fonte oficial.
+         A fonte não diz quem ocupa a cadeira do mandato durante a licença.</p>`;
+    return `<article class="area-item licenciado">
+      <div class="area-nome">${nomeClicavel(d)} ${seloSituacao(d)}</div>${corpo}
+    </article>`;
+  }).join("") || `<p class="meta">Nenhum deputado licenciado na fonte oficial.</p>`;
+
+  const assumindo = new Map();
+  for (const c of dados.comissoes) {
+    for (const m of c.membros) {
+      if (m.titular.situacao_deputado !== "licenciado") continue;
+      if (!assumindo.has(m.suplente.nome)) assumindo.set(m.suplente.nome, { pessoa: m.suplente, cadeiras: [] });
+      assumindo.get(m.suplente.nome).cadeiras.push(
+        { comissao: c.nome, slug: c.slug, cargo: m.cargo, outro: m.titular });
+    }
+  }
+  const nasComissoes = [...assumindo.values()].map(({ pessoa, cadeiras }) =>
+    `<article class="area-item provisorio">
+      <div class="area-nome">${nomeClicavel(pessoa)} <span class="selo provisorio">Assume provisoriamente</span></div>
+      <ul>${cadeiras.map((s) => `<li>Na comissão
+        <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
+        (${esc(rotuloCargo(s.cargo).toLowerCase())}), no lugar de ${nomeClicavel(s.outro)}, em licença.</li>`).join("")}
+      </ul>
+    </article>`).join("");
+
+  const suplentes = dados.deputados.filter((d) => d.situacao.startsWith("suplente"));
+  const naAssembleia = suplentes.map((d) =>
+    `<article class="area-item provisorio">
+      <div class="area-nome">${nomeClicavel(d)} ${seloSituacao(d)}</div>
+      <p class="meta">${fraseDeputado(d)} Ocupa uma cadeira de deputado enquanto durar a substituição;
+      a fonte oficial não diz quem está sendo substituído no mandato.</p>
+    </article>`).join("");
+
+  document.getElementById("lista-provisorios").innerHTML =
+    `<h3 class="area-grupo">Nas comissões, no lugar do titular licenciado</h3>
+     ${nasComissoes || `<p class="meta">Ninguém assumindo cadeira de comissão provisoriamente.</p>`}
+     <h3 class="area-grupo">Suplentes em exercício na Assembleia</h3>
+     ${naAssembleia || `<p class="meta">Nenhum suplente em exercício na fonte oficial.</p>`}`;
+}
+
 function abrirComissao(slug) {
   document.getElementById("painel").classList.add("oculto");
   abertas.add(slug);
@@ -259,6 +311,7 @@ fetch("data/dados.json")
     document.getElementById("fonte").textContent =
       `Fonte: ${d.fonte} · conferido em ${new Date(d.conferido_em).toLocaleString("pt-BR")}`;
     document.getElementById("limites").textContent = (d.limites || []).join(" ");
+    renderAreas();
     render();
   })
   .catch(() => {
