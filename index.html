@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Composição da ALECE — quem está de fato em cada comissão</title>
-<meta name="description" content="Comissões técnicas e deputados da Assembleia Legislativa do Ceará numa tela só, com a situação real de cada cadeira: titular, licenciado e quem está assumindo, conferidos na fonte oficial.">
+<meta name="description" content="Comissões técnicas e deputados da Assembleia Legislativa do Ceará numa tela só, com a situação real de cada cadeira: titular, licenciado e o suplente assumindo, conferidos na fonte oficial.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23063f2e'/%3E%3Cpath d='M14 44h36M18 44V28m9 16V28m10 16V28m9 16V28M12 24l20-11 20 11z' stroke='%23e8c766' stroke-width='4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +14,7 @@
   <div class="miolo">
     <p class="selo-topo">Assembleia Legislativa do Ceará · Utilidade pública</p>
     <h1>Composição da ALECE</h1>
-    <p class="sub">Quem está <strong>de fato</strong> em cada comissão — titular, licenciado e quem está assumindo, numa tela só, conferido na fonte oficial.</p>
+    <p class="sub">Quem está <strong>de fato</strong> em cada comissão — titular, licenciado e o suplente assumindo, numa tela só, conferido na fonte oficial.</p>
 
     <div class="numeros" id="numeros" aria-label="Números-chave">
       <div class="numero"><strong id="n-comissoes">—</strong><span>comissões permanentes</span></div>
@@ -36,7 +36,7 @@
       <button id="aba-comissoes" class="ativa" role="tab">Comissões</button>
       <button id="aba-deputados" role="tab">Deputados</button>
     </nav>
-    <p class="atalhos"><a href="#licenciados">Licenciados</a><a href="#provisorios">Assumindo</a></p>
+    <p class="atalhos"><a href="#mesa">Mesa Diretora</a><a href="#presidentes">Presidentes</a><a href="#orgaos">Órgãos</a><a href="#licenciados">Licenciados</a><a href="#assumindo">Suplentes assumindo</a><a href="#bancadas">Bancadas</a></p>
   </div>
 </div>
 
@@ -49,6 +49,32 @@
   <section id="lista-deputados" class="oculto"></section>
   <p id="vazio" class="oculto">Nada encontrado para essa busca.</p>
 
+
+  <section class="area" id="mesa">
+    <div class="area-cabeca">
+      <h2>Mesa Diretora <span class="contagem" id="mesa-bienio"></span></h2>
+      <p class="area-sub">Quem comanda a Assembleia: presidência, vice-presidências, secretarias e suplências da Mesa.</p>
+    </div>
+    <div id="lista-mesa" class="mesa-grade"></div>
+    <p class="meta" id="mesa-fonte"></p>
+  </section>
+
+  <section class="area" id="presidentes">
+    <div class="area-cabeca">
+      <h2>Presidentes das comissões <span class="contagem" id="conta-presidentes"></span></h2>
+      <p class="area-sub">Quem preside cada comissão permanente — e, se o presidente estiver licenciado, qual suplente está assumindo.</p>
+    </div>
+    <div id="lista-presidentes" class="area-grade"></div>
+  </section>
+
+  <section class="area" id="orgaos">
+    <div class="area-cabeca">
+      <h2>Órgãos da Casa</h2>
+      <p class="area-sub">Corregedoria, Ouvidoria, Conselho de Ética e Prerrogativas: quem responde por cada um.</p>
+    </div>
+    <div id="lista-orgaos" class="area-grade"></div>
+  </section>
+
   <section class="area" id="licenciados">
     <div class="area-cabeca">
       <h2>Deputados licenciados <span class="contagem" id="conta-licenciados"></span></h2>
@@ -57,12 +83,21 @@
     <div id="lista-licenciados" class="area-grade"></div>
   </section>
 
-  <section class="area" id="provisorios">
+  <section class="area" id="assumindo">
     <div class="area-cabeca">
-      <h2>Suplentes assumindo <span class="contagem" id="conta-provisorios"></span></h2>
+      <h2>Suplentes assumindo <span class="contagem" id="conta-assumindo"></span></h2>
       <p class="area-sub">Quem está ocupando cadeira no lugar de outro, nas comissões e na Assembleia.</p>
     </div>
-    <div id="lista-provisorios"></div>
+    <div id="lista-assumindo"></div>
+  </section>
+
+
+  <section class="area" id="bancadas">
+    <div class="area-cabeca">
+      <h2>Bancadas por partido</h2>
+      <p class="area-sub">Quantos deputados cada partido tem na lista oficial, com licenciados e suplentes em exercício marcados.</p>
+    </div>
+    <div id="lista-bancadas" class="area-grade"></div>
   </section>
 
   <section class="legenda">
@@ -71,8 +106,8 @@
     <ul>
       <li><span class="selo ok">Em exercício</span> o deputado está no exercício normal do mandato.</li>
       <li><span class="selo licenciado">Licenciado</span> o deputado está afastado do mandato. Na comissão, quem assume a cadeira dele é o suplente.</li>
-      <li><span class="selo provisorio">Suplente assumindo</span> é o suplente da comissão ocupando a cadeira do titular licenciado.</li>
-      <li><span class="selo provisorio">Suplente em exercício</span> não é o titular do mandato: ocupa a cadeira enquanto durar a substituição na Assembleia.</li>
+      <li><span class="selo assumindo">Suplente assumindo</span> é o suplente da comissão ocupando a cadeira do titular licenciado.</li>
+      <li><span class="selo assumindo">Suplente em exercício</span> não é o titular do mandato: ocupa a cadeira enquanto durar a substituição na Assembleia.</li>
     </ul>
     <p id="limites"></p>
     <p class="fonte" id="fonte"></p>

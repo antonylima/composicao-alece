@@ -1,6 +1,6 @@
 {
   "fonte": "Assembleia Legislativa do Ceará (al.ce.gov.br)",
-  "conferido_em": "2026-12-23T12:45:37-03:00",
+  "conferido_em": "2026-12-23T22:51:39-03:00",
   "comissoes": [
     {
       "slug": "agropecuaria",
@@ -26,7 +26,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -35,7 +35,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384244",
             "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
           },
@@ -50,7 +50,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -59,7 +59,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -74,7 +74,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -83,7 +83,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -98,7 +98,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384614",
             "url": "https://www.al.ce.gov.br/deputados/salmito"
           },
@@ -106,8 +106,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -122,7 +122,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -131,7 +131,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -142,14 +142,14 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 0
       }
     },
@@ -177,7 +177,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392036",
             "url": "https://www.al.ce.gov.br/deputados/claudio-pinho"
           },
@@ -186,7 +186,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384298",
             "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
           },
@@ -201,7 +201,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384481",
             "url": "https://www.al.ce.gov.br/deputados/lia-gomes"
           },
@@ -210,7 +210,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -224,8 +224,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -234,13 +234,13 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -249,7 +249,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -258,7 +258,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -273,7 +273,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -282,7 +282,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -293,14 +293,14 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 0
       }
     },
@@ -328,7 +328,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384614",
             "url": "https://www.al.ce.gov.br/deputados/salmito"
           },
@@ -337,7 +337,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -352,7 +352,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -361,7 +361,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -375,8 +375,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -385,13 +385,13 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -400,7 +400,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -409,7 +409,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -423,8 +423,8 @@
             "nome": "Antônio Granja",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/390247",
             "url": "https://www.al.ce.gov.br/deputados/antonio-granja"
           },
@@ -433,13 +433,13 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "suplente licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Antônio Granja",
-          "nota": "Antônio Granja ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Antônio Granja ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -448,7 +448,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -457,7 +457,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384430",
             "url": "https://www.al.ce.gov.br/deputados/firmo-camurca"
           },
@@ -472,7 +472,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -481,7 +481,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -496,7 +496,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -505,7 +505,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -520,7 +520,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/386905",
             "url": "https://www.al.ce.gov.br/deputados/carmelo-bolsonaro"
           },
@@ -529,7 +529,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392034",
             "url": "https://www.al.ce.gov.br/deputados/dra-silvana"
           },
@@ -540,12 +540,12 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Antônio Granja ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Antônio Granja ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "tipo": "suplente_licenciado",
@@ -555,7 +555,7 @@
       "resumo": {
         "cadeiras": 9,
         "titular_licenciado": 0,
-        "provisorios": 2,
+        "suplentes_assumindo": 2,
         "licenciados": 1
       }
     },
@@ -583,7 +583,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384298",
             "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
           },
@@ -592,7 +592,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384489",
             "url": "https://www.al.ce.gov.br/deputados/luana-regia"
           },
@@ -607,7 +607,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384244",
             "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
           },
@@ -616,7 +616,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -631,7 +631,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -640,7 +640,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384476",
             "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
           },
@@ -654,8 +654,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -664,13 +664,13 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -678,8 +678,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -688,29 +688,29 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Bismarck",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 2,
+        "suplentes_assumindo": 2,
         "licenciados": 0
       }
     },
@@ -738,7 +738,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384489",
             "url": "https://www.al.ce.gov.br/deputados/luana-regia"
           },
@@ -747,7 +747,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -762,7 +762,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -770,8 +770,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -786,7 +786,7 @@
             "partido": "PDT",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384471",
             "url": "https://www.al.ce.gov.br/deputados/juliana-lucena"
           },
@@ -795,12 +795,12 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Júlio César Filho",
           "nota": "Juliana Lucena está de licença; Júlio César Filho, suplente da comissão, assume a cadeira."
         },
@@ -811,7 +811,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -820,7 +820,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -835,7 +835,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384298",
             "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
           },
@@ -844,7 +844,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -855,8 +855,8 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         },
         {
           "tipo": "titular_licenciado",
@@ -866,7 +866,7 @@
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 1,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 1
       }
     },
@@ -894,7 +894,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384336",
             "url": "https://www.al.ce.gov.br/deputados/fernando-hugo"
           },
@@ -903,7 +903,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -918,7 +918,7 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
@@ -927,12 +927,12 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384489",
             "url": "https://www.al.ce.gov.br/deputados/luana-regia",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Luana Régia",
           "nota": "Guilherme Landim está de licença; Luana Régia, suplente da comissão, assume a cadeira."
         },
@@ -943,7 +943,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -952,7 +952,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -967,7 +967,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -976,7 +976,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -991,7 +991,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -999,8 +999,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -1015,7 +1015,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -1023,8 +1023,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -1039,7 +1039,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392037",
             "url": "https://www.al.ce.gov.br/deputados/lucinildo-frota"
           },
@@ -1048,7 +1048,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -1063,18 +1063,18 @@
           "nota": "Guilherme Landim está de licença; Luana Régia, suplente da comissão, assume a cadeira."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 7,
         "titular_licenciado": 1,
-        "provisorios": 2,
+        "suplentes_assumindo": 2,
         "licenciados": 1
       }
     },
@@ -1102,7 +1102,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384481",
             "url": "https://www.al.ce.gov.br/deputados/lia-gomes"
           },
@@ -1111,7 +1111,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -1126,7 +1126,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -1135,7 +1135,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -1150,7 +1150,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384298",
             "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
           },
@@ -1159,7 +1159,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -1174,7 +1174,7 @@
             "partido": "PDT",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384471",
             "url": "https://www.al.ce.gov.br/deputados/juliana-lucena"
           },
@@ -1183,12 +1183,12 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384603",
             "url": "https://www.al.ce.gov.br/deputados/marta-goncalves",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Marta Gonçalves",
           "nota": "Juliana Lucena está de licença; Marta Gonçalves, suplente da comissão, assume a cadeira."
         },
@@ -1199,7 +1199,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384489",
             "url": "https://www.al.ce.gov.br/deputados/luana-regia"
           },
@@ -1208,7 +1208,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384614",
             "url": "https://www.al.ce.gov.br/deputados/salmito"
           },
@@ -1226,7 +1226,7 @@
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 1,
-        "provisorios": 0,
+        "suplentes_assumindo": 0,
         "licenciados": 1
       }
     },
@@ -1254,7 +1254,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384476",
             "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
           },
@@ -1263,7 +1263,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -1278,7 +1278,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -1287,7 +1287,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -1302,7 +1302,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -1310,8 +1310,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -1326,7 +1326,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384489",
             "url": "https://www.al.ce.gov.br/deputados/luana-regia"
           },
@@ -1335,7 +1335,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384603",
             "url": "https://www.al.ce.gov.br/deputados/marta-goncalves"
           },
@@ -1350,7 +1350,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392032",
             "url": "https://www.al.ce.gov.br/deputados/sargento-reginauro"
           },
@@ -1359,7 +1359,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392033",
             "url": "https://www.al.ce.gov.br/deputados/heitor-ferrer"
           },
@@ -1370,14 +1370,14 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 0
       }
     },
@@ -1405,7 +1405,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389107",
             "url": "https://www.al.ce.gov.br/deputados/stuart-castro"
           },
@@ -1414,7 +1414,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -1429,7 +1429,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -1438,7 +1438,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -1453,7 +1453,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384244",
             "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
           },
@@ -1461,8 +1461,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -1477,7 +1477,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384476",
             "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
           },
@@ -1486,7 +1486,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -1501,7 +1501,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -1510,7 +1510,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -1521,14 +1521,14 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 0
       }
     },
@@ -1556,7 +1556,7 @@
             "partido": "PSOL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/391876",
             "url": "https://www.al.ce.gov.br/deputados/renato-roseno"
           },
@@ -1565,7 +1565,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -1580,7 +1580,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -1589,7 +1589,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -1603,8 +1603,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -1613,13 +1613,13 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -1628,7 +1628,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384481",
             "url": "https://www.al.ce.gov.br/deputados/lia-gomes"
           },
@@ -1636,8 +1636,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -1652,7 +1652,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392036",
             "url": "https://www.al.ce.gov.br/deputados/claudio-pinho"
           },
@@ -1661,7 +1661,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -1672,18 +1672,18 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 2,
+        "suplentes_assumindo": 2,
         "licenciados": 0
       }
     },
@@ -1711,7 +1711,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -1720,7 +1720,7 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "suplente licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
@@ -1735,7 +1735,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -1744,7 +1744,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -1758,8 +1758,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -1768,13 +1768,13 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -1783,7 +1783,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -1792,7 +1792,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -1807,7 +1807,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/395349",
             "url": "https://www.al.ce.gov.br/deputados/david-durand"
           },
@@ -1816,7 +1816,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -1831,7 +1831,7 @@
             "partido": "PDT",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384471",
             "url": "https://www.al.ce.gov.br/deputados/juliana-lucena"
           },
@@ -1840,12 +1840,12 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Moisés Braz",
           "nota": "Juliana Lucena está de licença; Moisés Braz, suplente da comissão, assume a cadeira."
         },
@@ -1856,7 +1856,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384614",
             "url": "https://www.al.ce.gov.br/deputados/salmito"
           },
@@ -1865,7 +1865,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384298",
             "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
           },
@@ -1880,8 +1880,8 @@
           "nota": "Guilherme Landim, suplente da cadeira, está de licença."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "tipo": "titular_licenciado",
@@ -1891,7 +1891,7 @@
       "resumo": {
         "cadeiras": 7,
         "titular_licenciado": 1,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 2
       }
     },
@@ -1919,7 +1919,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -1928,7 +1928,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -1943,7 +1943,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384476",
             "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
           },
@@ -1951,8 +1951,8 @@
             "nome": "Antônio Granja",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/390247",
             "url": "https://www.al.ce.gov.br/deputados/antonio-granja"
           },
@@ -1967,7 +1967,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -1976,7 +1976,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -1991,7 +1991,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392032",
             "url": "https://www.al.ce.gov.br/deputados/sargento-reginauro"
           },
@@ -2000,7 +2000,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -2014,8 +2014,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -2024,13 +2024,13 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -2039,7 +2039,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -2048,7 +2048,7 @@
             "partido": "PDT",
             "situacao_deputado": "licenciado",
             "condicao": "suplente licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384471",
             "url": "https://www.al.ce.gov.br/deputados/juliana-lucena"
           },
@@ -2062,8 +2062,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -2072,13 +2072,13 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Bismarck",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -2087,7 +2087,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392217",
             "url": "https://www.al.ce.gov.br/deputados/sergio-aguiar"
           },
@@ -2096,7 +2096,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384614",
             "url": "https://www.al.ce.gov.br/deputados/salmito"
           },
@@ -2111,7 +2111,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392036",
             "url": "https://www.al.ce.gov.br/deputados/claudio-pinho"
           },
@@ -2120,7 +2120,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -2131,26 +2131,26 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Antônio Granja é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Antônio Granja é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "tipo": "suplente_licenciado",
           "nota": "Juliana Lucena, suplente da cadeira, está de licença."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 9,
         "titular_licenciado": 0,
-        "provisorios": 3,
+        "suplentes_assumindo": 3,
         "licenciados": 1
       }
     },
@@ -2178,7 +2178,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384430",
             "url": "https://www.al.ce.gov.br/deputados/firmo-camurca"
           },
@@ -2187,7 +2187,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384489",
             "url": "https://www.al.ce.gov.br/deputados/luana-regia"
           },
@@ -2202,7 +2202,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392217",
             "url": "https://www.al.ce.gov.br/deputados/sergio-aguiar"
           },
@@ -2210,8 +2210,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -2226,7 +2226,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384614",
             "url": "https://www.al.ce.gov.br/deputados/salmito"
           },
@@ -2235,7 +2235,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -2250,7 +2250,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384244",
             "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
           },
@@ -2259,7 +2259,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -2274,7 +2274,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/395349",
             "url": "https://www.al.ce.gov.br/deputados/david-durand"
           },
@@ -2283,7 +2283,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -2294,14 +2294,14 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 0
       }
     },
@@ -2329,7 +2329,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -2338,7 +2338,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384298",
             "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
           },
@@ -2353,7 +2353,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -2362,7 +2362,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -2377,7 +2377,7 @@
             "partido": "PDT",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384471",
             "url": "https://www.al.ce.gov.br/deputados/juliana-lucena"
           },
@@ -2386,12 +2386,12 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Jô Farias",
           "nota": "Juliana Lucena está de licença; Jô Farias, suplente da comissão, assume a cadeira."
         },
@@ -2401,8 +2401,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -2411,13 +2411,13 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Bismarck",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -2426,7 +2426,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384244",
             "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
           },
@@ -2435,7 +2435,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -2450,14 +2450,14 @@
           "nota": "Juliana Lucena está de licença; Jô Farias, suplente da comissão, assume a cadeira."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 1,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 1
       }
     },
@@ -2485,7 +2485,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384244",
             "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
           },
@@ -2494,7 +2494,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -2509,7 +2509,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389107",
             "url": "https://www.al.ce.gov.br/deputados/stuart-castro"
           },
@@ -2517,8 +2517,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -2533,7 +2533,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -2542,7 +2542,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -2557,7 +2557,7 @@
             "partido": "PSOL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/391876",
             "url": "https://www.al.ce.gov.br/deputados/renato-roseno"
           },
@@ -2566,7 +2566,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -2580,8 +2580,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -2590,29 +2590,29 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392217",
             "url": "https://www.al.ce.gov.br/deputados/sergio-aguiar"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Bismarck",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 2,
+        "suplentes_assumindo": 2,
         "licenciados": 0
       }
     },
@@ -2640,7 +2640,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392217",
             "url": "https://www.al.ce.gov.br/deputados/sergio-aguiar"
           },
@@ -2649,7 +2649,7 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "suplente licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
@@ -2664,7 +2664,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -2673,7 +2673,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -2687,8 +2687,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -2697,13 +2697,13 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -2712,7 +2712,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -2721,7 +2721,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -2736,7 +2736,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384430",
             "url": "https://www.al.ce.gov.br/deputados/firmo-camurca"
           },
@@ -2745,7 +2745,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -2760,7 +2760,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -2768,8 +2768,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -2784,7 +2784,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -2793,7 +2793,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -2808,7 +2808,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -2817,7 +2817,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -2832,7 +2832,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392034",
             "url": "https://www.al.ce.gov.br/deputados/dra-silvana"
           },
@@ -2841,7 +2841,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392721",
             "url": "https://www.al.ce.gov.br/deputados/alcides-fernandes"
           },
@@ -2856,18 +2856,18 @@
           "nota": "Guilherme Landim, suplente da cadeira, está de licença."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 9,
         "titular_licenciado": 0,
-        "provisorios": 2,
+        "suplentes_assumindo": 2,
         "licenciados": 1
       }
     },
@@ -2895,7 +2895,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -2904,7 +2904,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -2919,7 +2919,7 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
@@ -2928,12 +2928,12 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Marcos Sobreira",
           "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
         },
@@ -2944,7 +2944,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392033",
             "url": "https://www.al.ce.gov.br/deputados/heitor-ferrer"
           },
@@ -2953,7 +2953,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -2968,7 +2968,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392034",
             "url": "https://www.al.ce.gov.br/deputados/dra-silvana"
           },
@@ -2977,7 +2977,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392721",
             "url": "https://www.al.ce.gov.br/deputados/alcides-fernandes"
           },
@@ -2991,8 +2991,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -3001,13 +3001,13 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -3016,7 +3016,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384496",
             "url": "https://www.al.ce.gov.br/deputados/lucilvio-girao"
           },
@@ -3025,7 +3025,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384336",
             "url": "https://www.al.ce.gov.br/deputados/fernando-hugo"
           },
@@ -3040,7 +3040,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384476",
             "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
           },
@@ -3049,7 +3049,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -3064,14 +3064,14 @@
           "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 7,
         "titular_licenciado": 1,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 1
       }
     },
@@ -3099,7 +3099,7 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
@@ -3108,12 +3108,12 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Marcos Sobreira",
           "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
         },
@@ -3124,7 +3124,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -3133,7 +3133,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -3148,7 +3148,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/400053",
             "url": "https://www.al.ce.gov.br/deputados/jo-farias"
           },
@@ -3156,8 +3156,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -3172,7 +3172,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389111",
             "url": "https://www.al.ce.gov.br/deputados/simao-pedro"
           },
@@ -3181,7 +3181,7 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
@@ -3196,7 +3196,7 @@
             "partido": "PSOL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/391876",
             "url": "https://www.al.ce.gov.br/deputados/renato-roseno"
           },
@@ -3205,7 +3205,7 @@
             "partido": "PSD",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384489",
             "url": "https://www.al.ce.gov.br/deputados/luana-regia"
           },
@@ -3220,14 +3220,14 @@
           "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 1,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 1
       }
     },
@@ -3255,7 +3255,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -3264,7 +3264,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -3279,7 +3279,7 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "titular licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
@@ -3288,12 +3288,12 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392217",
             "url": "https://www.al.ce.gov.br/deputados/sergio-aguiar",
-            "assume_provisoriamente": true
+            "suplente_assumindo": true
           },
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente",
+          "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Sérgio Aguiar",
           "nota": "Guilherme Landim está de licença; Sérgio Aguiar, suplente da comissão, assume a cadeira."
         },
@@ -3303,8 +3303,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -3313,13 +3313,13 @@
             "partido": "PCdoB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/396876",
             "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Sampaio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -3328,7 +3328,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -3337,7 +3337,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389107",
             "url": "https://www.al.ce.gov.br/deputados/stuart-castro"
           },
@@ -3352,7 +3352,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -3360,8 +3360,8 @@
             "nome": "Antônio Granja",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/390247",
             "url": "https://www.al.ce.gov.br/deputados/antonio-granja"
           },
@@ -3376,7 +3376,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389109",
             "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
           },
@@ -3385,7 +3385,7 @@
             "partido": "MDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/390252",
             "url": "https://www.al.ce.gov.br/deputados/davi-de-raimundao"
           },
@@ -3400,7 +3400,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384476",
             "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
           },
@@ -3409,7 +3409,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384496",
             "url": "https://www.al.ce.gov.br/deputados/lucilvio-girao"
           },
@@ -3424,18 +3424,18 @@
           "nota": "Guilherme Landim está de licença; Sérgio Aguiar, suplente da comissão, assume a cadeira."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Antônio Granja é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Antônio Granja é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 7,
         "titular_licenciado": 1,
-        "provisorios": 2,
+        "suplentes_assumindo": 2,
         "licenciados": 1
       }
     },
@@ -3463,7 +3463,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384603",
             "url": "https://www.al.ce.gov.br/deputados/marta-goncalves"
           },
@@ -3472,7 +3472,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392216",
             "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
           },
@@ -3487,7 +3487,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -3496,7 +3496,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -3510,8 +3510,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -3520,13 +3520,13 @@
             "partido": "PSB",
             "situacao_deputado": "licenciado",
             "condicao": "suplente licenciado",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384431",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-landim"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Bismarck",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "cargo": "membros",
@@ -3535,7 +3535,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392037",
             "url": "https://www.al.ce.gov.br/deputados/lucinildo-frota"
           },
@@ -3544,7 +3544,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384241",
             "url": "https://www.al.ce.gov.br/deputados/antonio-henrique"
           },
@@ -3559,7 +3559,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392217",
             "url": "https://www.al.ce.gov.br/deputados/sergio-aguiar"
           },
@@ -3568,7 +3568,7 @@
             "partido": "PSB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384614",
             "url": "https://www.al.ce.gov.br/deputados/salmito"
           },
@@ -3579,8 +3579,8 @@
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
           "tipo": "suplente_licenciado",
@@ -3590,7 +3590,7 @@
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 1,
+        "suplentes_assumindo": 1,
         "licenciados": 1
       }
     },
@@ -3618,7 +3618,7 @@
             "partido": "PL",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/392037",
             "url": "https://www.al.ce.gov.br/deputados/lucinildo-frota"
           },
@@ -3627,7 +3627,7 @@
             "partido": "PSDB",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384610",
             "url": "https://www.al.ce.gov.br/deputados/queiroz-filho"
           },
@@ -3642,7 +3642,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384244",
             "url": "https://www.al.ce.gov.br/deputados/bruno-pedrosa"
           },
@@ -3651,7 +3651,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384604",
             "url": "https://www.al.ce.gov.br/deputados/missias-dias"
           },
@@ -3666,7 +3666,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384605",
             "url": "https://www.al.ce.gov.br/deputados/moises-braz"
           },
@@ -3674,8 +3674,8 @@
             "nome": "Guilherme Sampaio",
             "partido": "PT",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/384624",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-sampaio"
           },
@@ -3690,7 +3690,7 @@
             "partido": "PT",
             "situacao_deputado": "em exercício",
             "condicao": "titular em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/384472",
             "url": "https://www.al.ce.gov.br/deputados/julio-cesar-filho"
           },
@@ -3699,7 +3699,7 @@
             "partido": "Republicanos",
             "situacao_deputado": "em exercício",
             "condicao": "suplente em exercício",
-            "provisorio": false,
+            "suplente_em_exercicio": false,
             "foto": "https://www.al.ce.gov.br/image/389107",
             "url": "https://www.al.ce.gov.br/deputados/stuart-castro"
           },
@@ -3713,8 +3713,8 @@
             "nome": "Guilherme Bismarck",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "titular provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "titular — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/392218",
             "url": "https://www.al.ce.gov.br/deputados/guilherme-bismarck"
           },
@@ -3722,34 +3722,34 @@
             "nome": "Antônio Granja",
             "partido": "PSB",
             "situacao_deputado": "suplente em exercício",
-            "condicao": "suplente provisório (suplente em exercício)",
-            "provisorio": true,
+            "condicao": "suplente — suplente assumindo (suplente em exercício)",
+            "suplente_em_exercicio": true,
             "foto": "https://www.al.ce.gov.br/image/390247",
             "url": "https://www.al.ce.gov.br/deputados/antonio-granja"
           },
-          "estado_cadeira": "titular provisório (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)",
           "ocupante_atual": "Guilherme Bismarck",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         }
       ],
       "alertas": [
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Sampaio é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está assumindo na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Guilherme Bismarck ocupa a cadeira como titular, mas é suplente em exercício na Assembleia: está como suplente assumindo na comissão."
         },
         {
-          "tipo": "provisorio",
-          "nota": "Antônio Granja é suplente da cadeira e suplente em exercício na Assembleia: assumindo também na comissão."
+          "tipo": "suplente_assumindo",
+          "nota": "Antônio Granja é suplente da cadeira e suplente em exercício na Assembleia: suplente assumindo também na comissão."
         }
       ],
       "resumo": {
         "cadeiras": 5,
         "titular_licenciado": 0,
-        "provisorios": 3,
+        "suplentes_assumindo": 3,
         "licenciados": 0
       }
     }
@@ -3922,7 +3922,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Fiscalização e Controle",
@@ -3930,7 +3930,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Indústria, Desenvolvimento Econômico e Comércio",
@@ -3946,7 +3946,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Previdência Social e Saúde",
@@ -3970,7 +3970,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         }
       ]
     },
@@ -3986,15 +3986,15 @@
           "slug": "constituicao-justica-e-redacao",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Fiscalização e Controle",
           "slug": "fiscalizacao-e-controle",
           "cargo": "vice_presidente",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4002,7 +4002,7 @@
           "slug": "trabalho-administracao-e-servico-publico",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4010,8 +4010,8 @@
           "slug": "viacao-transporte-desenvolvimento-urbano",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         }
       ]
     },
@@ -4517,7 +4517,7 @@
           "slug": "agropecuaria",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4525,15 +4525,15 @@
           "slug": "cultura-e-esportes",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Defesa do Consumidor",
           "slug": "defesa-do-consumidor",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4541,7 +4541,7 @@
           "slug": "direitos-humanos-e-cidadania",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4549,15 +4549,15 @@
           "slug": "fiscalizacao-e-controle",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Indústria, Desenvolvimento Econômico e Comércio",
           "slug": "industria-desenvolvimento-economico-e-comercio",
           "cargo": "vice_presidente",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4565,23 +4565,23 @@
           "slug": "juventude",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Meio Ambiente, Mudanças Climáticas e Desenvolvimento do Semiárido",
           "slug": "meio-ambiente-mudancas-climaticas-e-desenvolvimento-do-semiarido",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Orçamento, Finanças e Tributação",
           "slug": "orcamento-financas-e-tributacao",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4589,16 +4589,16 @@
           "slug": "turismo-e-servicos",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Viação, Transporte e Desenvolvimento Urbano",
           "slug": "viacao-transporte-desenvolvimento-urbano",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         }
       ]
     },
@@ -4615,7 +4615,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente licenciado",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Defesa do Consumidor",
@@ -4623,7 +4623,7 @@
           "cargo": "vice_presidente",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Educação Básica",
@@ -4647,7 +4647,7 @@
           "cargo": "vice_presidente",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Proteção Social e Combate à Fome",
@@ -4655,7 +4655,7 @@
           "cargo": "presidente",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Trabalho, Administração e Serviço Publico",
@@ -4663,7 +4663,7 @@
           "cargo": "vice_presidente",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Turismo e Serviços",
@@ -4671,7 +4671,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente licenciado",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         }
       ]
     },
@@ -4687,31 +4687,31 @@
           "slug": "ciencia-tecnologia-e-educacao-superior",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Constituição, Justiça e Redação",
           "slug": "constituicao-justica-e-redacao",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Cultura e Esportes",
           "slug": "cultura-e-esportes",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Infância e Adolescência",
           "slug": "da-infancia-e-adolescencia",
           "cargo": "vice_presidente",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4719,7 +4719,7 @@
           "slug": "defesa-do-consumidor",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4727,7 +4727,7 @@
           "slug": "defesa-social",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4735,7 +4735,7 @@
           "slug": "desenvolvimento-regional-recursos-hidricos-minas-e-pesca",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4743,31 +4743,31 @@
           "slug": "direitos-humanos-e-cidadania",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Educação Básica",
           "slug": "educacao-basica",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Fiscalização e Controle",
           "slug": "fiscalizacao-e-controle",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Meio Ambiente, Mudanças Climáticas e Desenvolvimento do Semiárido",
           "slug": "meio-ambiente-mudancas-climaticas-e-desenvolvimento-do-semiarido",
           "cargo": "vice_presidente",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4775,23 +4775,23 @@
           "slug": "orcamento-financas-e-tributacao",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Previdência Social e Saúde",
           "slug": "previdencia-social-e-saude",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Proteção Social e Combate à Fome",
           "slug": "protecao-social-e-combate-a-fome",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         },
         {
@@ -4799,15 +4799,15 @@
           "slug": "trabalho-administracao-e-servico-publico",
           "cargo": "membros",
           "papel": "titular",
-          "condicao": "titular provisório (suplente em exercício)",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "condicao": "titular — suplente assumindo (suplente em exercício)",
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Viação, Transporte e Desenvolvimento Urbano",
           "slug": "viacao-transporte-desenvolvimento-urbano",
           "cargo": "membros",
           "papel": "suplente",
-          "condicao": "suplente provisório (suplente em exercício)",
+          "condicao": "suplente — suplente assumindo (suplente em exercício)",
           "estado_cadeira": "titular em exercício"
         }
       ]
@@ -4866,7 +4866,7 @@
           "cargo": "membros",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Defesa e Direitos da Mulher",
@@ -4874,7 +4874,7 @@
           "cargo": "membros",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Educação Básica",
@@ -4882,7 +4882,7 @@
           "cargo": "membros",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Fiscalização e Controle",
@@ -4898,7 +4898,7 @@
           "cargo": "membros",
           "papel": "titular",
           "condicao": "titular licenciado",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         }
       ]
     },
@@ -4915,7 +4915,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Constituição, Justiça e Redação",
@@ -4923,7 +4923,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Infância e Adolescência",
@@ -4971,7 +4971,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Orçamento, Finanças e Tributação",
@@ -5020,7 +5020,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Defesa do Consumidor",
@@ -5044,7 +5044,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Educação Básica",
@@ -5239,7 +5239,7 @@
           "cargo": "vice_presidente",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Defesa e Direitos da Mulher",
@@ -5362,7 +5362,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Defesa do Consumidor",
@@ -5394,7 +5394,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Indústria, Desenvolvimento Econômico e Comércio",
@@ -5410,7 +5410,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Orçamento, Finanças e Tributação",
@@ -5426,7 +5426,7 @@
           "cargo": "vice_presidente",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Proteção Social e Combate à Fome",
@@ -5434,7 +5434,7 @@
           "cargo": "presidente",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Trabalho, Administração e Serviço Publico",
@@ -5467,7 +5467,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Defesa Social",
@@ -5669,7 +5669,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Infância e Adolescência",
@@ -5717,7 +5717,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Fiscalização e Controle",
@@ -5741,7 +5741,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Proteção Social e Combate à Fome",
@@ -6156,7 +6156,7 @@
           "cargo": "membros",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular provisório (suplente em exercício)"
+          "estado_cadeira": "titular — suplente assumindo (suplente em exercício)"
         },
         {
           "comissao": "Orçamento, Finanças e Tributação",
@@ -6172,7 +6172,7 @@
           "cargo": "vice_presidente",
           "papel": "suplente",
           "condicao": "suplente em exercício",
-          "estado_cadeira": "titular licenciado, suplente assume provisoriamente"
+          "estado_cadeira": "titular licenciado, suplente assumindo"
         },
         {
           "comissao": "Turismo e Serviços",
@@ -6201,12 +6201,224 @@
       "comissoes": []
     }
   ],
+  "mesa_diretora": {
+    "bienio": "2025-2026",
+    "fonte_url": "https://www.al.ce.gov.br/noticias/48437-presidente-da-alece-enfatiza-compromisso-democratico-em-posse-da-nova-mesa-diretora",
+    "membros": [
+      {
+        "cargo": "Presidente da Assembleia",
+        "nome": "Romeu Aldigueri",
+        "partido": "PSB",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/427713",
+        "url": "https://www.al.ce.gov.br/deputados/romeu-aldigueri"
+      },
+      {
+        "cargo": "1º vice-presidente",
+        "nome": "Danniel Oliveira",
+        "partido": "MDB",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/396121",
+        "url": "https://www.al.ce.gov.br/deputados/danniel-oliveira"
+      },
+      {
+        "cargo": "2ª vice-presidente",
+        "nome": "Larissa Gaspar",
+        "partido": "PT",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/396108",
+        "url": "https://www.al.ce.gov.br/deputados/larissa-gaspar"
+      },
+      {
+        "cargo": "1º secretário",
+        "nome": "De Assis Diniz",
+        "partido": "PT",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/396107",
+        "url": "https://www.al.ce.gov.br/deputados/de-assis-diniz"
+      },
+      {
+        "cargo": "2º secretário",
+        "nome": "Jeová Mota",
+        "partido": "PSB",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/396128",
+        "url": "https://www.al.ce.gov.br/deputados/jeova-mota"
+      },
+      {
+        "cargo": "3º secretário",
+        "nome": "Felipe Mota",
+        "partido": "PSDB",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/384302",
+        "url": "https://www.al.ce.gov.br/deputados/felipe-mota"
+      },
+      {
+        "cargo": "4º secretário",
+        "nome": "João Jaime",
+        "partido": "PV",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/387585",
+        "url": "https://www.al.ce.gov.br/deputados/joao-jaime"
+      },
+      {
+        "cargo": "1ª suplente da Mesa",
+        "nome": "Luana Régia",
+        "partido": "PSD",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/384489",
+        "url": "https://www.al.ce.gov.br/deputados/luana-regia"
+      },
+      {
+        "cargo": "2ª suplente da Mesa",
+        "nome": "Emilia Pessoa",
+        "partido": "PSDB",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/384298",
+        "url": "https://www.al.ce.gov.br/deputados/emilia-pessoa"
+      },
+      {
+        "cargo": "3º suplente da Mesa",
+        "nome": "David Durand",
+        "partido": "Republicanos",
+        "situacao": "em exercício",
+        "foto": "https://www.al.ce.gov.br/image/395349",
+        "url": "https://www.al.ce.gov.br/deputados/david-durand"
+      }
+    ]
+  },
+  "orgaos": [
+    {
+      "nome": "Corregedoria",
+      "descricao": "Acompanha o desempenho administrativo da Casa, a ordem e a disciplina.",
+      "fonte_url": "https://www.al.ce.gov.br/index.php/paginas/194-corregedoria",
+      "membros": [
+        {
+          "cargo": "Corregedor",
+          "nome": "Lucílvio Girão",
+          "partido": "PSB",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/384496",
+          "url": "https://www.al.ce.gov.br/deputados/lucilvio-girao"
+        },
+        {
+          "cargo": "Corregedor substituto",
+          "nome": "De Assis Diniz",
+          "partido": "PT",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/396107",
+          "url": "https://www.al.ce.gov.br/deputados/de-assis-diniz"
+        }
+      ]
+    },
+    {
+      "nome": "Ouvidoria Parlamentar",
+      "descricao": "Canal do cidadão com a Assembleia: recebe manifestações e fiscaliza procedimentos.",
+      "fonte_url": "https://www.al.ce.gov.br/noticias/47118-ouvidoria-parlamentar-fortalece-interlocucao-da-alece-com-cidadao",
+      "membros": [
+        {
+          "cargo": "Ouvidor parlamentar",
+          "nome": "Leonardo Pinheiro",
+          "partido": "PSB",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/384476",
+          "url": "https://www.al.ce.gov.br/deputados/leonardo-pinheiro"
+        },
+        {
+          "cargo": "Ouvidora substituta",
+          "nome": "Jô Farias",
+          "partido": "PT",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/400053",
+          "url": "https://www.al.ce.gov.br/deputados/jo-farias"
+        }
+      ]
+    },
+    {
+      "nome": "Conselho de Ética Parlamentar",
+      "descricao": "Aprecia representações e denúncias contra parlamentares.",
+      "fonte_url": "https://portaldoservidor.al.ce.gov.br/noticias/composicao-dos-orgaos-da-alece-e-anunciada",
+      "membros": [
+        {
+          "cargo": "Presidente",
+          "nome": "Fernando Hugo",
+          "partido": "Republicanos",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/384336",
+          "url": "https://www.al.ce.gov.br/deputados/fernando-hugo"
+        },
+        {
+          "cargo": "Vice-presidente",
+          "nome": "Alysson Aguiar",
+          "partido": "PCdoB",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/396876",
+          "url": "https://www.al.ce.gov.br/deputados/alysson-aguiar"
+        },
+        {
+          "cargo": "Ouvidor do Conselho",
+          "nome": "Marcos Sobreira",
+          "partido": "PSB",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/392216",
+          "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
+        }
+      ]
+    },
+    {
+      "nome": "Secretaria de Defesa das Prerrogativas Parlamentares",
+      "descricao": "Defende as prerrogativas do mandato parlamentar.",
+      "fonte_url": "https://portaldoservidor.al.ce.gov.br/noticias/composicao-dos-orgaos-da-alece-e-anunciada",
+      "membros": [
+        {
+          "cargo": "Secretário",
+          "nome": "Ap Luiz Henrique",
+          "partido": "MDB",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/384242",
+          "url": "https://www.al.ce.gov.br/deputados/ap-luiz-henrique"
+        },
+        {
+          "cargo": "Secretário adjunto",
+          "nome": "Marcos Sobreira",
+          "partido": "PSB",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/392216",
+          "url": "https://www.al.ce.gov.br/deputados/marcos-sobreira"
+        },
+        {
+          "cargo": "Secretário adjunto",
+          "nome": "Firmo Camurça",
+          "partido": "PSD",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/384430",
+          "url": "https://www.al.ce.gov.br/deputados/firmo-camurca"
+        },
+        {
+          "cargo": "Secretário adjunto",
+          "nome": "Agenor Neto",
+          "partido": "MDB",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/389109",
+          "url": "https://www.al.ce.gov.br/deputados/agenor-neto"
+        },
+        {
+          "cargo": "Secretária adjunta",
+          "nome": "Dra. Silvana",
+          "partido": "PL",
+          "situacao": "em exercício",
+          "foto": "https://www.al.ce.gov.br/image/392034",
+          "url": "https://www.al.ce.gov.br/deputados/dra-silvana"
+        }
+      ]
+    }
+  ],
   "resumo": {
     "cadeiras": 125,
     "cadeiras_titular_licenciado": 8,
-    "cadeiras_com_provisorio": 38,
+    "cadeiras_com_suplente_assumindo": 38,
     "cadeiras_suplente_licenciado": 5,
-    "pessoas_provisorias_em_comissoes": 3,
+    "pessoas_suplentes_em_exercicio_em_comissoes": 3,
     "licenciados_em_comissoes": 2,
     "membros_sem_cadastro": []
   },
@@ -6215,5 +6427,5 @@
     "Titular licenciado com suplente assumindo é leitura do pareamento oficial titular/suplente cruzado com a situação na lista de deputados; o ato formal sai no DOALECE.",
     "Afastamentos e substituições só aparecem depois que a própria Assembleia atualiza as páginas oficiais."
   ],
-  "hash": "5bc74cb7b804689e5b6da890ed0c786c41a9082cc02f6f09f3bcbdd21cad15e2"
+  "hash": "5fb27340b33c4a3f9e31667c381c6eba5a596e893d8df4e0cf80c60577e7ae2c"
 }

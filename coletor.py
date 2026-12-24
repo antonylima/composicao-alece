@@ -181,11 +181,10 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
 
     Situação real de cada cadeira, só com o que a fonte sustenta:
     - titular licenciado: a cadeira está com o titular afastado; o
-      suplente pareado na composição oficial é quem assume
-      provisoriamente na comissão.
+      suplente pareado na composição oficial é quem assume a cadeira na comissão — suplente assumindo.
     - pessoa que é "suplente em exercício" na lista de deputados e
       aparece como titular (ou suplente) de comissão: está na comissão
-      provisoriamente, porque o próprio mandato está provisório.
+      como suplente assumindo, porque é suplente em exercício na Assembleia.
     - suplente licenciado: a suplência da cadeira está vaga na prática.
 
     Limite da fonte: a ALECE não publica, nas páginas coletadas, quem
@@ -204,23 +203,23 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
             pessoa.update(
                 situacao_deputado="não consta na lista de deputados",
                 condicao=f"{papel} sem cadastro na lista de deputados",
-                provisorio=False,
+                suplente_em_exercicio=False,
                 foto=None,
                 url=None,
             )
             return pessoa
         situacao = dep["situacao"]
-        provisorio = situacao == "suplente em exercício"
+        suplente_em_exercicio = situacao == "suplente em exercício"
         if situacao == "licenciado":
             condicao = f"{papel} licenciado"
-        elif provisorio:
-            condicao = f"{papel} provisório (suplente em exercício)"
+        elif suplente_em_exercicio:
+            condicao = f"{papel} — suplente assumindo (suplente em exercício)"
         else:
             condicao = f"{papel} em exercício"
         pessoa.update(
             situacao_deputado=situacao,
             condicao=condicao,
-            provisorio=provisorio,
+            suplente_em_exercicio=suplente_em_exercicio,
             foto=dep["foto"],
             url=dep["url"],
         )
@@ -229,9 +228,9 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
     resumo = {
         "cadeiras": 0,
         "cadeiras_titular_licenciado": 0,
-        "cadeiras_com_provisorio": 0,
+        "cadeiras_com_suplente_assumindo": 0,
         "cadeiras_suplente_licenciado": 0,
-        "pessoas_provisorias_em_comissoes": 0,
+        "pessoas_suplentes_em_exercicio_em_comissoes": 0,
         "licenciados_em_comissoes": 0,
     }
     for comissao in comissoes:
@@ -249,20 +248,20 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
                     nota = ("Titular e suplente licenciados: a fonte não "
                             "mostra quem ocupa a cadeira.")
                 else:
-                    estado = "titular licenciado, suplente assume provisoriamente"
+                    estado = "titular licenciado, suplente assumindo"
                     ocupante = suplente["nome"]
-                    suplente["assume_provisoriamente"] = True
+                    suplente["suplente_assumindo"] = True
                     nota = (f"{titular['nome']} está de licença; "
                             f"{suplente['nome']}, suplente da comissão, "
                             "assume a cadeira.")
                 alertas.append({"tipo": "titular_licenciado", "nota": nota})
-            elif titular["provisorio"]:
-                estado = "titular provisório (suplente em exercício)"
+            elif titular["suplente_em_exercicio"]:
+                estado = "titular — suplente assumindo (suplente em exercício)"
                 ocupante = titular["nome"]
                 nota = (f"{titular['nome']} ocupa a cadeira como titular, "
                         "mas é suplente em exercício na Assembleia: "
-                        "está assumindo na comissão.")
-                alertas.append({"tipo": "provisorio", "nota": nota})
+                        "está como suplente assumindo na comissão.")
+                alertas.append({"tipo": "suplente_assumindo", "nota": nota})
             else:
                 estado = "titular em exercício"
                 ocupante = titular["nome"]
@@ -275,19 +274,19 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
                     "nota": (f"{suplente['nome']}, suplente da cadeira, "
                              "está de licença."),
                 })
-            if suplente["provisorio"] and not suplente.get("assume_provisoriamente"):
+            if suplente["suplente_em_exercicio"] and not suplente.get("suplente_assumindo"):
                 alertas.append({
-                    "tipo": "provisorio",
+                    "tipo": "suplente_assumindo",
                     "nota": (f"{suplente['nome']} é suplente da cadeira e "
                              "suplente em exercício na Assembleia: "
-                             "assumindo também na comissão."),
+                             "suplente assumindo também na comissão."),
                 })
             membro["estado_cadeira"] = estado
             membro["ocupante_atual"] = ocupante
             membro["nota"] = nota
-            if titular["provisorio"] or suplente["provisorio"] or \
+            if titular["suplente_em_exercicio"] or suplente["suplente_em_exercicio"] or \
                     titular["situacao_deputado"] == "licenciado":
-                resumo["cadeiras_com_provisorio"] += 1
+                resumo["cadeiras_com_suplente_assumindo"] += 1
             for papel, pessoa in (("titular", titular), ("suplente", suplente)):
                 dep = por_nome.get(chave_nome(pessoa["nome"]))
                 if dep is not None:
@@ -305,24 +304,103 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
             "titular_licenciado": sum(
                 1 for m in comissao["membros"]
                 if m["titular"]["situacao_deputado"] == "licenciado"),
-            "provisorios": sum(
+            "suplentes_assumindo": sum(
                 1 for m in comissao["membros"]
-                for p in (m["titular"], m["suplente"]) if p["provisorio"]),
+                for p in (m["titular"], m["suplente"]) if p["suplente_em_exercicio"]),
             "licenciados": sum(
                 1 for m in comissao["membros"]
                 for p in (m["titular"], m["suplente"])
                 if p["situacao_deputado"] == "licenciado"),
         }
-    provisorios = {chave_nome(m[p]["nome"]) for c in comissoes
+    suplentes_exercicio = {chave_nome(m[p]["nome"]) for c in comissoes
                    for m in c["membros"] for p in ("titular", "suplente")
-                   if m[p]["provisorio"]}
+                   if m[p]["suplente_em_exercicio"]}
     licenciados = {chave_nome(m[p]["nome"]) for c in comissoes
                    for m in c["membros"] for p in ("titular", "suplente")
                    if m[p]["situacao_deputado"] == "licenciado"}
-    resumo["pessoas_provisorias_em_comissoes"] = len(provisorios)
+    resumo["pessoas_suplentes_em_exercicio_em_comissoes"] = len(suplentes_exercicio)
     resumo["licenciados_em_comissoes"] = len(licenciados)
     resumo["membros_sem_cadastro"] = sorted(set(sem_cadastro))
     return resumo
+
+
+# Mesa Diretora e órgãos da Casa: a ALECE não publica uma página de
+# composição viva desses grupos; os cargos vêm das notícias oficiais de
+# posse/anúncio (fonte_url em cada grupo) e a cada coleta são cruzados
+# com a lista atual de deputados (foto, partido e situação de hoje).
+# Se um nome sair da lista de deputados, a coleta falha alto.
+MESA_DIRETORA = {
+    "bienio": "2025-2026",
+    "fonte_url": "https://www.al.ce.gov.br/noticias/48437-presidente-da-alece-enfatiza-compromisso-democratico-em-posse-da-nova-mesa-diretora",
+    "membros": [
+        ("Presidente da Assembleia", "Romeu Aldigueri"),
+        ("1º vice-presidente", "Danniel Oliveira"),
+        ("2ª vice-presidente", "Larissa Gaspar"),
+        ("1º secretário", "De Assis Diniz"),
+        ("2º secretário", "Jeová Mota"),
+        ("3º secretário", "Felipe Mota"),
+        ("4º secretário", "João Jaime"),
+        ("1ª suplente da Mesa", "Luana Régia"),
+        ("2ª suplente da Mesa", "Emilia Pessoa"),
+        ("3º suplente da Mesa", "David Durand"),
+    ],
+}
+
+ORGAOS = [
+    {
+        "nome": "Corregedoria",
+        "descricao": "Acompanha o desempenho administrativo da Casa, a ordem e a disciplina.",
+        "fonte_url": "https://www.al.ce.gov.br/index.php/paginas/194-corregedoria",
+        "membros": [("Corregedor", "Lucílvio Girão"),
+                    ("Corregedor substituto", "De Assis Diniz")],
+    },
+    {
+        "nome": "Ouvidoria Parlamentar",
+        "descricao": "Canal do cidadão com a Assembleia: recebe manifestações e fiscaliza procedimentos.",
+        "fonte_url": "https://www.al.ce.gov.br/noticias/47118-ouvidoria-parlamentar-fortalece-interlocucao-da-alece-com-cidadao",
+        "membros": [("Ouvidor parlamentar", "Leonardo Pinheiro"),
+                    ("Ouvidora substituta", "Jô Farias")],
+    },
+    {
+        "nome": "Conselho de Ética Parlamentar",
+        "descricao": "Aprecia representações e denúncias contra parlamentares.",
+        "fonte_url": "https://portaldoservidor.al.ce.gov.br/noticias/composicao-dos-orgaos-da-alece-e-anunciada",
+        "membros": [("Presidente", "Fernando Hugo"),
+                    ("Vice-presidente", "Alysson Aguiar"),
+                    ("Ouvidor do Conselho", "Marcos Sobreira")],
+    },
+    {
+        "nome": "Secretaria de Defesa das Prerrogativas Parlamentares",
+        "descricao": "Defende as prerrogativas do mandato parlamentar.",
+        "fonte_url": "https://portaldoservidor.al.ce.gov.br/noticias/composicao-dos-orgaos-da-alece-e-anunciada",
+        "membros": [("Secretário", "Ap Luiz Henrique"),
+                    ("Secretário adjunto", "Marcos Sobreira"),
+                    ("Secretário adjunto", "Firmo Camurça"),
+                    ("Secretário adjunto", "Agenor Neto"),
+                    ("Secretária adjunta", "Dra. Silvana")],
+    },
+]
+
+
+def montar_grupos(deputados: list[dict]) -> tuple[dict, list[dict]]:
+    """Enriquece Mesa e órgãos com foto/partido/situação atuais."""
+    por_nome = {chave_nome(d["nome"]): d for d in deputados}
+
+    def membro(cargo: str, nome: str) -> dict:
+        dep = por_nome.get(chave_nome(nome))
+        if dep is None:
+            raise SystemExit(
+                f"FALHA: {nome} ({cargo}) não consta na lista atual de "
+                "deputados. Mesa/órgão pode ter mudado; nada gravado."
+            )
+        return {"cargo": cargo, "nome": dep["nome"], "partido": dep["partido"],
+                "situacao": dep["situacao"], "foto": dep["foto"], "url": dep["url"]}
+
+    mesa = {**MESA_DIRETORA,
+            "membros": [membro(c, n) for c, n in MESA_DIRETORA["membros"]]}
+    orgaos = [{**o, "membros": [membro(c, n) for c, n in o["membros"]]}
+              for o in ORGAOS]
+    return mesa, orgaos
 
 
 def hash_conteudo(dados: dict) -> str:
@@ -365,6 +443,18 @@ def diff_legivel(anterior: dict, novo: dict) -> list[str]:
     for nome in sorted(set(da) & set(db)):
         if da[nome] != db[nome]:
             linhas.append(f"{nome}: situação mudou de {da[nome]} para {db[nome]}")
+    def indice_grupo(d, chave):
+        g = d.get(chave)
+        if isinstance(g, dict):
+            return {m["cargo"]: m["nome"] for m in g.get("membros", [])}
+        return {}
+    ma, mb = indice_grupo(anterior, "mesa_diretora"), indice_grupo(novo, "mesa_diretora")
+    if ma and ma != mb:
+        for cargo in sorted(set(ma) | set(mb)):
+            if ma.get(cargo) != mb.get(cargo):
+                linhas.append(f"Mesa Diretora, {cargo}: saiu {ma.get(cargo)}, entrou {mb.get(cargo)}")
+    elif mb and not ma:
+        linhas.append("Mesa Diretora incluída no acompanhamento.")
     ra, rb = anterior.get("resumo"), novo.get("resumo")
     if rb and ra != rb:
         if not ra:
@@ -372,10 +462,10 @@ def diff_legivel(anterior: dict, novo: dict) -> list[str]:
                 "Cruzamento deputados x comissões incluído: "
                 f"{rb['cadeiras']} cadeiras, "
                 f"{rb['cadeiras_titular_licenciado']} com titular licenciado, "
-                f"{rb['pessoas_provisorias_em_comissoes']} provisórios em comissões.")
+                f"{rb['pessoas_suplentes_em_exercicio_em_comissoes']} suplentes em exercício em comissões.")
         else:
-            for campo in ("cadeiras_titular_licenciado", "cadeiras_com_provisorio",
-                          "pessoas_provisorias_em_comissoes", "licenciados_em_comissoes"):
+            for campo in ("cadeiras_titular_licenciado", "cadeiras_com_suplente_assumindo",
+                          "pessoas_suplentes_em_exercicio_em_comissoes", "licenciados_em_comissoes"):
                 if ra.get(campo) != rb.get(campo):
                     linhas.append(f"Resumo {campo}: {ra.get(campo)} -> {rb.get(campo)}")
     return linhas
@@ -386,12 +476,15 @@ def main() -> int:
     comissoes = [coletar_comissao(c) for c in descobrir_comissoes()]
     deputados = coletar_deputados()
     resumo = cruzar(comissoes, deputados)
+    mesa_diretora, orgaos = montar_grupos(deputados)
     agora = datetime.now(timezone(timedelta(hours=-3))).isoformat(timespec="seconds")
     novo = {
         "fonte": "Assembleia Legislativa do Ceará (al.ce.gov.br)",
         "conferido_em": agora,
         "comissoes": comissoes,
         "deputados": deputados,
+        "mesa_diretora": mesa_diretora,
+        "orgaos": orgaos,
         "resumo": resumo,
         "limites": [
             "A fonte oficial não diz, nas páginas coletadas, quem cada "

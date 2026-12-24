@@ -19,10 +19,10 @@ const rotuloCargo = (cargo) =>
 function selo(p) {
   if (p.situacao_deputado === "licenciado")
     return `<span class="selo licenciado">Licenciado</span>`;
-  if (p.assume_provisoriamente)
-    return `<span class="selo provisorio">Suplente assumindo</span>`;
-  if (p.provisorio)
-    return `<span class="selo provisorio">Suplente em exercício</span>`;
+  if (p.suplente_assumindo)
+    return `<span class="selo assumindo">Suplente assumindo</span>`;
+  if (p.suplente_em_exercicio)
+    return `<span class="selo assumindo">Suplente em exercício</span>`;
   return "";
 }
 
@@ -61,10 +61,10 @@ function fraseResumo(c) {
   const partes = [`${r.cadeiras} cadeiras`];
   if (r.titular_licenciado)
     partes.push(`${r.titular_licenciado} com titular licenciado`);
-  if (r.provisorios)
-    partes.push(`${r.provisorios} assumindo`);
-  if (!r.titular_licenciado && !r.provisorios)
-    partes.push("sem ninguém assumindo");
+  if (r.suplentes_assumindo)
+    partes.push(`${r.suplentes_assumindo} suplente${r.suplentes_assumindo>1?"s":""} assumindo`);
+  if (!r.titular_licenciado && !r.suplentes_assumindo)
+    partes.push("sem suplente assumindo");
   return partes.join(" · ");
 }
 
@@ -105,7 +105,7 @@ function seloSituacao(d) {
   if (d.situacao === "licenciado")
     return `<span class="selo licenciado">Licenciado</span>`;
   if (d.situacao.startsWith("suplente"))
-    return `<span class="selo provisorio">Suplente em exercício</span>`;
+    return `<span class="selo assumindo">Suplente em exercício</span>`;
   return `<span class="selo ok">Em exercício</span>`;
 }
 
@@ -168,7 +168,7 @@ function substituicoesHTML(d) {
       </ul></div>`);
   }
   if (assume.length) {
-    blocos.push(`<div class="substituicao provisorio">
+    blocos.push(`<div class="substituicao assumindo">
       <h3>Suplente assumindo</h3>
       <ul>${assume.map((s) => `<li>Na comissão
         <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
@@ -176,7 +176,7 @@ function substituicoesHTML(d) {
       </ul></div>`);
   }
   if (d.situacao.startsWith("suplente")) {
-    blocos.push(`<div class="substituicao provisorio">
+    blocos.push(`<div class="substituicao assumindo">
       <h3>Suplente em exercício na Assembleia</h3>
       <p>Ocupa uma cadeira de deputado enquanto durar a substituição.
       A fonte oficial não diz quem está sendo substituído no mandato — esse vínculo não é afirmado aqui.</p>
@@ -199,7 +199,7 @@ function mostrarDeputado(nome) {
   if (!d) return;
   const linhas = (d.comissoes || []).map((c) => `<li>
       <button type="button" class="link-comissao" data-comissao="${esc(c.slug)}">${esc(c.comissao)}</button>
-      <span class="meta">${esc(rotuloCargo(c.cargo))} · ${c.papel === "titular" ? "titular" : "suplente"}${c.condicao.includes("licenciado") ? " · licenciado" : c.condicao.includes("provisório") ? " · assumindo" : ""}</span>
+      <span class="meta">${esc(rotuloCargo(c.cargo))} · ${c.papel === "titular" ? "titular" : "suplente"}${c.condicao.includes("licenciado") ? " · licenciado" : c.condicao.includes("suplente assumindo") ? " · suplente assumindo" : ""}</span>
     </li>`).join("");
   const painel = document.getElementById("painel");
   painel.innerHTML = `<button type="button" class="fechar" data-fechar>✕ fechar</button>
@@ -217,7 +217,7 @@ function mostrarDeputado(nome) {
   painel.scrollTop = 0;
 }
 
-/* Áreas próprias: licenciados (quem assume cada um) e provisórios.
+/* Áreas próprias: licenciados e suplentes assumindo.
    Só entra quem atende à condição; vínculo só onde o pareamento
    oficial da comissão + situação sustenta. */
 function renderAreas() {
@@ -246,8 +246,8 @@ function renderAreas() {
     }
   }
   const nasComissoes = [...assumindo.values()].map(({ pessoa, cadeiras }) =>
-    `<article class="area-item provisorio">
-      <div class="area-nome">${nomeClicavel(pessoa)} <span class="selo provisorio">Suplente assumindo</span></div>
+    `<article class="area-item assumindo">
+      <div class="area-nome">${nomeClicavel(pessoa)} <span class="selo assumindo">Suplente assumindo</span></div>
       <ul>${cadeiras.map((s) => `<li>Na comissão
         <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
         (${esc(rotuloCargo(s.cargo).toLowerCase())}), no lugar de ${nomeClicavel(s.outro)}, em licença.</li>`).join("")}
@@ -256,19 +256,88 @@ function renderAreas() {
 
   const suplentes = dados.deputados.filter((d) => d.situacao.startsWith("suplente"));
   const naAssembleia = suplentes.map((d) =>
-    `<article class="area-item provisorio">
+    `<article class="area-item assumindo">
       <div class="area-nome">${nomeClicavel(d)} ${seloSituacao(d)}</div>
       <p class="meta">${fraseDeputado(d)} Ocupa uma cadeira de deputado enquanto durar a substituição;
       a fonte oficial não diz quem está sendo substituído no mandato.</p>
     </article>`).join("");
 
-  document.getElementById("lista-provisorios").innerHTML =
+  document.getElementById("lista-assumindo").innerHTML =
     `<h3 class="area-grupo">Nas comissões, no lugar do titular licenciado</h3>
-     <div class="area-grade">${nasComissoes || `<p class="meta">Ninguém assumindo cadeira de comissão.</p>`}</div>
+     <div class="area-grade">${nasComissoes || `<p class="meta">Nenhum suplente assumindo cadeira de comissão.</p>`}</div>
      <h3 class="area-grupo">Suplentes em exercício na Assembleia</h3>
      <div class="area-grade">${naAssembleia || `<p class="meta">Nenhum suplente em exercício na fonte oficial.</p>`}</div>`;
   document.getElementById("conta-licenciados").textContent = licenciados.length;
-  document.getElementById("conta-provisorios").textContent = assumindo.size + suplentes.length;
+  document.getElementById("conta-assumindo").textContent = assumindo.size + suplentes.length;
+}
+
+
+/* ---------- Quem é quem: Mesa, presidentes, órgãos, bancadas ---------- */
+function pessoaGrupoHTML(m) {
+  const d = dados.deputados.find((x) => x.nome === m.nome) || m;
+  return `<article class="grupo-pessoa">
+    ${m.foto ? `<img src="${esc(m.foto)}" alt="Foto de ${esc(m.nome)}" loading="lazy">` : ""}
+    <div>
+      <span class="grupo-cargo">${esc(m.cargo)}</span>
+      <span class="nome-linha">${nomeClicavel(m)}</span>
+      ${seloSituacao(d)}
+    </div>
+  </article>`;
+}
+
+function renderGrupos() {
+  const mesa = dados.mesa_diretora;
+  if (mesa) {
+    document.getElementById("mesa-bienio").textContent = `Biênio ${mesa.bienio}`;
+    document.getElementById("lista-mesa").innerHTML =
+      mesa.membros.map(pessoaGrupoHTML).join("");
+    document.getElementById("mesa-fonte").innerHTML =
+      `Cargos da notícia oficial de posse; foto, partido e situação cruzados com a lista atual de deputados. ` +
+      `<a href="${esc(mesa.fonte_url)}" target="_blank" rel="noopener">Fonte oficial ↗</a>`;
+  }
+
+  document.getElementById("lista-presidentes").innerHTML = dados.comissoes.map((c) => {
+    const pres = c.membros.find((m) => m.cargo === "presidente");
+    const vice = c.membros.find((m) => m.cargo === "vice_presidente");
+    const linha = (m, rotulo) => m ? `<div class="pres-linha">
+        <span class="papel">${rotulo}</span>
+        <span class="nome-linha">${nomeClicavel(m.titular)}</span>${selo(m.titular)}
+        ${m.titular.situacao_deputado === "licenciado"
+          ? `<span class="pres-assumindo">suplente assumindo: ${nomeClicavel(m.suplente)}</span>` : ""}
+      </div>` : "";
+    return `<article class="area-item presidente-item">
+      <div class="area-nome"><button type="button" class="link-comissao" data-comissao="${esc(c.slug)}">${esc(c.nome)}</button>${linkOficial(c.url, `Página da comissão ${c.nome}`)}</div>
+      ${linha(pres, "Presidente")}${linha(vice, "Vice-presidente")}
+    </article>`;
+  }).join("");
+  document.getElementById("conta-presidentes").textContent = dados.comissoes.length;
+
+  document.getElementById("lista-orgaos").innerHTML = (dados.orgaos || []).map((o) =>
+    `<article class="area-item orgao-item">
+      <div class="area-nome">${esc(o.nome)}</div>
+      <p class="meta">${esc(o.descricao)}</p>
+      ${o.membros.map((m) => `<div class="pres-linha">
+        <span class="papel">${esc(m.cargo)}</span>
+        <span class="nome-linha">${nomeClicavel(m)}</span>${seloSituacao(dados.deputados.find((x) => x.nome === m.nome) || m)}
+      </div>`).join("")}
+      <p class="meta"><a href="${esc(o.fonte_url)}" target="_blank" rel="noopener">Fonte oficial ↗</a></p>
+    </article>`).join("");
+
+  const porPartido = new Map();
+  for (const d of dados.deputados) {
+    const partido = d.partido || "Sem partido na fonte";
+    if (!porPartido.has(partido)) porPartido.set(partido, []);
+    porPartido.get(partido).push(d);
+  }
+  document.getElementById("lista-bancadas").innerHTML =
+    [...porPartido.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
+      .map(([partido, membros]) => `<article class="area-item bancada-item">
+        <div class="area-nome">${esc(partido)} <span class="contagem">${membros.length}</span></div>
+        <p class="bancada-nomes">${membros.map((d) =>
+          `${nomeClicavel(d)}${d.situacao === "licenciado" ? ' <span class="selo licenciado">Licenciado</span>'
+            : d.situacao.startsWith("suplente") ? ' <span class="selo assumindo">Suplente em exercício</span>' : ""}`
+        ).join(" · ")}</p>
+      </article>`).join("");
 }
 
 function abrirComissao(slug) {
@@ -316,17 +385,18 @@ fetch("data/dados.json")
       `Dados conferidos na fonte oficial em ${new Date(d.conferido_em).toLocaleString("pt-BR")} · ` +
       `${d.deputados.length} deputados acompanhados`;
     const aviso = document.getElementById("aviso");
-    if (r.cadeiras_titular_licenciado || r.pessoas_provisorias_em_comissoes) {
+    if (r.cadeiras_titular_licenciado || r.pessoas_suplentes_em_exercicio_em_comissoes) {
       aviso.innerHTML =
         `<strong>Atenção às substituições:</strong> ` +
         `${r.cadeiras_titular_licenciado ?? 0} cadeiras de comissão estão com o titular licenciado e ` +
-        `${r.pessoas_provisorias_em_comissoes ?? 0} suplentes assumindo. ` +
+        `${r.pessoas_suplentes_em_exercicio_em_comissoes ?? 0} suplentes assumindo. ` +
         `<a href="#licenciados">Ver quem são</a>`;
       aviso.classList.remove("oculto");
     }
     document.getElementById("fonte").textContent =
       `Fonte: ${d.fonte} · conferido em ${new Date(d.conferido_em).toLocaleString("pt-BR")}`;
     document.getElementById("limites").textContent = (d.limites || []).join(" ");
+    renderGrupos();
     renderAreas();
     render();
   })

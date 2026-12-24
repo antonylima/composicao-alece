@@ -7,9 +7,12 @@ Site simples, de utilidade pública, para a população acompanhar em cards:
   e-mail, telefone e dia/hora da reunião ordinária);
 - a **lista de deputados em exercício**, incluindo suplentes em exercício
   e titulares licenciados, marcados como tais;
-- e, cruzando as duas listas, a **situação real de cada cadeira**: titular
-  licenciado com o suplente assumindo provisoriamente, e quem está na
-  comissão provisoriamente por ser suplente em exercício na Assembleia.
+- a **Mesa Diretora**, os **presidentes das comissões**, os **órgãos da
+  Casa** (Corregedoria, Ouvidoria, Conselho de Ética, Prerrogativas) e as
+  **bancadas por partido** — quem é quem na Assembleia num lugar só;
+- e, cruzando as listas, a **situação real de cada cadeira**: titular
+  licenciado com o **suplente assumindo**, e quem está na comissão como
+  suplente em exercício na Assembleia.
   O site da ALECE espalha cada comissão numa página; aqui é uma tela só,
   com busca, filtro por situação e clique no deputado para ver em quais
   comissões ele está e em que condição.
@@ -24,6 +27,12 @@ Tudo vem da fonte oficial, [al.ce.gov.br](https://www.al.ce.gov.br):
 - cada comissão: `https://www.al.ce.gov.br/comissoes-permanentes/<slug>`
   e a composição em `.../<slug>/composicao`
 - deputados: `https://www.al.ce.gov.br/deputados`
+- Mesa Diretora e órgãos: a ALECE não publica página de composição viva
+  desses grupos; os cargos vêm das notícias oficiais de posse/anúncio
+  (URL registrada em cada grupo no JSON) e são cruzados a cada coleta
+  com foto, partido e situação atuais da lista de deputados. Se um nome
+  sair da lista, a coleta falha alto. Lideranças de bancada não entram:
+  a fonte oficial só traz a indicação do início do biênio, já vencida.
 
 A lista de comissões é **descoberta** no índice a cada coleta, nunca fixa
 no código: se uma comissão entrar ou sair do índice, isso aparece como
@@ -40,9 +49,9 @@ mudança registrada.
   DOALECE (Diário Oficial da ALECE), que serve de conferência cruzada.
 - A fonte **não diz quem cada suplente em exercício substitui** na
   Assembleia (nem na lista de deputados, nem na página individual).
-  Nenhum vínculo desse tipo é afirmado aqui: o selo "provisório" diz só
+  Nenhum vínculo desse tipo é afirmado aqui: o selo "suplente assumindo" diz só
   o que a fonte sustenta.
-- "Titular licenciado, suplente assume provisoriamente" é leitura do
+- "Titular licenciado, suplente assumindo" é leitura do
   pareamento oficial titular/suplente da composição cruzado com a
   situação na lista de deputados.
 - Comissões temporárias e CPIs ainda não entram: não há página índice
@@ -57,8 +66,7 @@ mudança registrada.
   menos, ele **falha alto e não sobrescreve** o dado anterior: nunca
   publica vazio.
 - `index.html` + `style.css` + `app.js` — site estático, sem framework,
-  mobile primeiro: busca, filtro por situação (provisórios, titular
-  licenciado, suplentes em exercício, licenciados), card de comissão com
+  mobile primeiro: busca, atalhos para Mesa/presidentes/órgãos/licenciados/suplentes assumindo/bancadas, card de comissão com
   alertas e composição real expansível, clique no deputado abre as
   comissões dele com a condição em cada uma.
 - `data/mudancas.md` — registro legível de cada divergência detectada

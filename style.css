@@ -98,7 +98,7 @@ main { padding-top:1.4rem; padding-bottom:1rem; }
   padding:.2rem .65rem; border-radius:2rem; background:var(--verde-claro); color:var(--verde-800);
   border:1px solid #c4ddd0; white-space:nowrap; }
 .selo.licenciado { background:var(--vermelho-fundo); color:var(--vermelho); border-color:var(--vermelho-borda); }
-.selo.provisorio { background:var(--ambar-fundo); color:var(--ambar); border-color:var(--ambar-borda); }
+.selo.assumindo { background:var(--ambar-fundo); color:var(--ambar); border-color:var(--ambar-borda); }
 
 .ver-todos { margin-top:1rem; width:100%; border:1.5px solid var(--verde); background:#fff;
   color:var(--verde-800); font-weight:750; padding:.68rem; border-radius:.65rem; cursor:pointer;
@@ -129,10 +129,10 @@ main { padding-top:1.4rem; padding-bottom:1rem; }
 @media (prefers-reduced-motion:reduce) { .painel { animation:none; } html { scroll-behavior:auto; } }
 .substituicao { margin-top:1rem; border-radius:.8rem; padding:.8rem 1rem; border:1px solid transparent; }
 .substituicao.licenciado { background:var(--vermelho-fundo); border-color:var(--vermelho-borda); }
-.substituicao.provisorio { background:var(--ambar-fundo); border-color:var(--ambar-borda); }
+.substituicao.assumindo { background:var(--ambar-fundo); border-color:var(--ambar-borda); }
 .substituicao h3 { margin:0 0 .45rem; font-size:.98rem; }
 .substituicao.licenciado h3 { color:var(--vermelho); }
-.substituicao.provisorio h3 { color:var(--ambar); }
+.substituicao.assumindo h3 { color:var(--ambar); }
 .substituicao ul { margin:0; padding-left:1.1rem; display:grid; gap:.4rem; }
 .substituicao p { margin:0; }
 .nota-fonte { margin-top:.7rem; }
@@ -151,21 +151,21 @@ main { padding-top:1.4rem; padding-bottom:1rem; }
   padding:.42rem .95rem; cursor:pointer; font-weight:700; color:var(--suave); }
 .fechar:hover { border-color:var(--vermelho); color:var(--vermelho); }
 
-/* ---------- Áreas: licenciados e provisórios ---------- */
+/* ---------- Áreas: licenciados e suplentes assumindo ---------- */
 .area { margin-top:2.6rem; scroll-margin-top:6.5rem; }
 .area-cabeca { border-bottom:3px solid var(--verde-800); padding-bottom:.6rem; margin-bottom:1.1rem; }
 .area h2 { margin:0; font-size:1.65rem; color:var(--verde-800); display:flex; align-items:center; gap:.6rem; flex-wrap:wrap; }
 .contagem { font-family:system-ui,sans-serif; font-size:.85rem; font-weight:800; background:var(--verde-800);
   color:#fff; border-radius:2rem; padding:.15rem .7rem; }
 .area-sub { margin:.3rem 0 0; color:var(--suave); }
-.area-grade, #lista-provisorios .area-grade { display:grid; grid-template-columns:1fr; gap:.9rem; align-items:start; }
+.area-grade, #lista-assumindo .area-grade { display:grid; grid-template-columns:1fr; gap:.9rem; align-items:start; }
 @media (min-width:820px) { .area-grade { grid-template-columns:1fr 1fr; } }
 .area-grupo { margin:1.4rem 0 .7rem; font-size:1.02rem; color:var(--verde-800); }
 .area-item { background:var(--cartao); border:1px solid var(--borda); border-left:.45rem solid var(--borda);
   border-radius:.85rem; padding:1rem 1.15rem; margin-bottom:.9rem; box-shadow:var(--sombra); }
 .area-grade .area-item { margin-bottom:0; }
 .area-item.licenciado { border-left-color:var(--vermelho); }
-.area-item.provisorio { border-left-color:var(--ouro); }
+.area-item.assumindo { border-left-color:var(--ouro); }
 .area-nome { display:flex; flex-wrap:wrap; align-items:center; gap:.3rem .6rem; font-size:1.05rem; }
 .area-item ul { margin:.55rem 0 0; padding-left:1.1rem; display:grid; gap:.4rem; }
 .area-item .meta { margin-top:.45rem; }
@@ -188,3 +188,19 @@ footer { margin-top:2.8rem; background:linear-gradient(160deg, var(--verde-900),
 footer p { margin:0 0 .6rem; font-size:.94rem; max-width:38rem; }
 footer a { color:var(--ouro-claro); font-weight:700; }
 .assinatura { color:#fff; }
+
+/* ---------- Quem é quem: Mesa, presidentes, órgãos, bancadas ---------- */
+.mesa-grade { display:grid; grid-template-columns:1fr; gap:.9rem; }
+.grupo-pessoa { display:flex; gap:.8rem; align-items:center; background:#fff; border:1px solid var(--borda); border-left:4px solid var(--verde); border-radius:10px; padding:.7rem .9rem; box-shadow:0 1px 3px rgba(6,63,46,.07); }
+.grupo-pessoa img { width:52px; height:52px; object-fit:cover; border-radius:50%; flex:none; }
+.grupo-cargo { display:block; font-size:.78rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--verde); }
+.grupo-pessoa .selo { margin-left:.4rem; }
+.pres-linha { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem .5rem; margin-top:.35rem; }
+.pres-assumindo { font-size:.88rem; color:var(--ambar); font-weight:600; }
+.bancada-nomes { line-height:1.9; }
+@media (min-width:760px) {
+  .mesa-grade { grid-template-columns:1fr 1fr; }
+  .grupo-pessoa:first-child { grid-column:1 / -1; border-left-width:6px; }
+  .grupo-pessoa:first-child img { width:72px; height:72px; }
+}
+.atalhos { display:flex; flex-wrap:wrap; gap:.4rem; }
