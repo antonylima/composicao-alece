@@ -558,7 +558,7 @@ function render() {
     : ambiente === "deputados" ? deputados.length > 0 : true);
 }
 
-fetch("data/dados.json")
+fetch("data/dados.json", { cache: "no-cache" })
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((d) => {
     dados = d;
