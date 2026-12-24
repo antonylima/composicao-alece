@@ -208,3 +208,14 @@ footer a { color:var(--ouro-claro); font-weight:700; }
 .bancada-barra { height:8px; background:var(--verde-claro); border-radius:99px; overflow:hidden; margin:.45rem 0; }
 .bancada-barra span { display:block; height:100%; background:linear-gradient(90deg,var(--verde),var(--ouro)); border-radius:99px; }
 .bancada-numeros { font-size:.9rem; color:#3c4a44; margin:.2rem 0 .4rem; }
+
+/* ---------- Estrutura administrativa ---------- */
+.estrutura-busca { margin-bottom:1.1rem; max-width:34rem; }
+#busca-estrutura { flex:1; min-width:0; border:0; outline:0; padding:.8rem 0; font-size:1rem; background:transparent; color:var(--texto); }
+.unidade-item { border-left-color:var(--verde); }
+.unidade-item.sem-gestor { border-left-color:var(--borda); opacity:.85; }
+.unidade-topo { display:flex; gap:.9rem; align-items:flex-start; }
+.unidade-topo img { width:56px; height:56px; object-fit:cover; border-radius:50%; flex:none; border:3px solid var(--verde-claro); }
+.unidade-gestor { margin:.35rem 0 0; font-size:1.02rem; }
+.unidade-gestor .meta { display:block; margin-top:.05rem; }
+.abas button { font-size:.92rem; }

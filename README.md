@@ -3,19 +3,23 @@
 Site simples, de utilidade pública, para a população acompanhar em cards:
 
 - a composição das **comissões técnicas permanentes** da Assembleia
-  Legislativa do Ceará (presidente, vice, titulares e suplentes, partido,
+  Legislativa do Ceará (presidente, vice, titulares e suplentes, partido, secretário(a),
   e-mail, telefone e dia/hora da reunião ordinária);
 - a **lista de deputados em exercício**, incluindo suplentes em exercício
   e titulares licenciados, marcados como tais;
-- a **Mesa Diretora**, os **presidentes das comissões**, os **órgãos da
+- a **Mesa Diretora**, os **presidentes das comissões técnicas
+  permanentes**, os **órgãos da
   Casa** (Corregedoria, Ouvidoria, Conselho de Ética, Prerrogativas) e as
-  **bancadas por partido** — quem é quem na Assembleia num lugar só;
+  **bancadas por partido** e a **estrutura administrativa** (quem dirige
+  cada departamento, diretoria, secretaria e coordenadoria, com e-mail
+  institucional) — quem é quem na Assembleia num lugar só, útil pra
+  população e pros próprios funcionários;
 - e, cruzando as listas, a **situação real de cada cadeira**: titular
   licenciado com o **suplente assumindo**, e quem está na comissão como
   suplente em exercício na Assembleia.
   O site da ALECE espalha cada comissão numa página; aqui é uma tela só,
   com busca, filtro por situação e clique no deputado para ver em quais
-  comissões ele está e em que condição.
+  comissões técnicas permanentes ele está e em que condição.
 
 Projeto independente. Não é site oficial da Assembleia.
 
@@ -23,8 +27,8 @@ Projeto independente. Não é site oficial da Assembleia.
 
 Tudo vem da fonte oficial, [al.ce.gov.br](https://www.al.ce.gov.br):
 
-- índice de comissões: `https://www.al.ce.gov.br/paginas/comissoes?menu=142`
-- cada comissão: `https://www.al.ce.gov.br/comissoes-permanentes/<slug>`
+- índice das comissões técnicas permanentes: `https://www.al.ce.gov.br/paginas/comissoes?menu=142`
+- cada comissão técnica permanente: `https://www.al.ce.gov.br/comissoes-permanentes/<slug>`
   e a composição em `.../<slug>/composicao`
 - deputados: `https://www.al.ce.gov.br/deputados`
 - Mesa Diretora e órgãos: a ALECE não publica página de composição viva
@@ -34,8 +38,15 @@ Tudo vem da fonte oficial, [al.ce.gov.br](https://www.al.ce.gov.br):
   sair da lista, a coleta falha alto. Lideranças de bancada não entram:
   a fonte oficial só traz a indicação do início do biênio, já vencida.
 
-A lista de comissões é **descoberta** no índice a cada coleta, nunca fixa
-no código: se uma comissão entrar ou sair do índice, isso aparece como
+- estrutura administrativa: página oficial
+  `https://www.al.ce.gov.br/paginas/59-estrutura-istrativa` (gestores
+  nomeados, cargo e e-mail) e páginas oficiais da Central de
+  Contratações, do Departamento de Plenário e da Unipace; a hierarquia
+  segue a resolução de estrutura organizacional. Unidade cujo gestor
+  as páginas coletadas não nomeiam aparece sem nome — nunca inventado.
+
+A lista de comissões técnicas permanentes é **descoberta** no índice a cada coleta, nunca fixa
+no código: se uma comissão técnica permanente entrar ou sair do índice, isso aparece como
 mudança registrada.
 
 ### Limites da fonte
@@ -60,17 +71,17 @@ mudança registrada.
 ## Como funciona
 
 - `coletor.py` — lê a fonte oficial (só biblioteca padrão do Python),
-  cruza deputados × comissões (situação real de cada cadeira, alertas e
+  cruza deputados × comissões técnicas permanentes (situação real de cada cadeira, alertas e
   resumo em `resumo`/`limites` do JSON), normaliza e grava
   `data/dados.json`. Se o layout mudar ou vier dado de
   menos, ele **falha alto e não sobrescreve** o dado anterior: nunca
   publica vazio.
 - `index.html` + `style.css` + `app.js` — site estático, sem framework,
-  mobile primeiro: busca, atalhos para Mesa/presidentes/órgãos/licenciados/suplentes assumindo/bancadas, card de comissão com
+  mobile primeiro: busca, atalhos para Mesa/presidentes/órgãos/licenciados/suplentes assumindo/bancadas/estrutura administrativa, card de comissão técnica permanente com
   alertas e composição real expansível, clique no deputado abre as
-  comissões dele com a condição em cada uma.
+  comissões técnicas permanentes dele com a condição em cada uma.
 - `data/mudancas.md` — registro legível de cada divergência detectada
-  ("saiu X, entrou Y na comissão Z"). Nada é sobrescrito em silêncio:
+  ("saiu X, entrou Y na comissão técnica permanente Z"). Nada é sobrescrito em silêncio:
   a comparação é por hash do conteúdo normalizado, sem o carimbo de data.
 
 ## Como atualizar
@@ -95,4 +106,4 @@ estático (por exemplo, GitHub Pages apontando para a branch `main`).
 ## Roteiro
 
 Piloto na ALECE. Depois, o mesmo desenho para a Câmara Municipal de
-Fortaleza: comissões e vereadores em exercício, sempre da fonte oficial.
+Fortaleza: comissões técnicas permanentes e vereadores em exercício, sempre da fonte oficial.

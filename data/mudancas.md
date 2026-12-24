@@ -19,3 +19,7 @@ Cada conferência que encontra divergência registra aqui o que mudou. Nada é s
 - Mesa Diretora incluída no acompanhamento.
 - Resumo cadeiras_com_suplente_assumindo: None -> 38
 - Resumo pessoas_suplentes_em_exercicio_em_comissoes: None -> 3
+
+## 2026-12-23T22:57:42-03:00
+
+- Estrutura administrativa incluída no acompanhamento.

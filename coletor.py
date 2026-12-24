@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Coletor da composição da ALECE — fonte oficial al.ce.gov.br.
 
-Lê o índice de comissões, a página e a composição de cada comissão e a
+Lê o índice das comissões técnicas permanentes, a página e a composição de cada comissão técnica permanente e a
 página de deputados. Normaliza e grava data/dados.json.
 
 Regras de segurança:
@@ -28,6 +28,10 @@ from pathlib import Path
 BASE = "https://www.al.ce.gov.br"
 INDICE_COMISSOES = f"{BASE}/paginas/comissoes?menu=142"
 PAGINA_DEPUTADOS = f"{BASE}/deputados"
+PAGINA_ESTRUTURA = f"{BASE}/paginas/59-estrutura-istrativa"
+PAGINA_CENTRAL_CONTRATACOES = f"{BASE}/paginas/central-de-contratacoes"
+PAGINA_PLENARIO = f"{BASE}/paginas/departamento-de-plenario"
+PAGINA_UNIPACE = f"{BASE}/paginas/escola-superior-do-parlamento-cearense-unipace"
 UA = "composicao-alece/1.0 (+https://github.com/antonylima/composicao-alece)"
 RAIZ = Path(__file__).resolve().parent
 ARQ_DADOS = RAIZ / "data" / "dados.json"
@@ -177,7 +181,7 @@ def chave_nome(nome: str) -> str:
 
 
 def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
-    """Cruza a situação do deputado com cada cadeira de comissão.
+    """Cruza a situação do deputado com cada cadeira de comissão técnica permanente.
 
     Situação real de cada cadeira, só com o que a fonte sustenta:
     - titular licenciado: a cadeira está com o titular afastado; o
@@ -252,7 +256,7 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
                     ocupante = suplente["nome"]
                     suplente["suplente_assumindo"] = True
                     nota = (f"{titular['nome']} está de licença; "
-                            f"{suplente['nome']}, suplente da comissão, "
+                            f"{suplente['nome']}, suplente da comissão técnica permanente, "
                             "assume a cadeira.")
                 alertas.append({"tipo": "titular_licenciado", "nota": nota})
             elif titular["suplente_em_exercicio"]:
@@ -403,6 +407,152 @@ def montar_grupos(deputados: list[dict]) -> tuple[dict, list[dict]]:
     return mesa, orgaos
 
 
+
+# Estrutura administrativa: gestores nomeados na página oficial
+# "Estrutura Administrativa" + páginas oficiais de unidades que ela
+# não lista. A hierarquia (unidade superior) segue a Resolução de
+# estrutura organizacional (art. 3º e composições das diretorias).
+# Unidade sem gestor nomeado nas páginas coletadas entra sem nome —
+# nunca inventado.
+HIERARQUIA = [
+    ("Subordinados à Mesa Diretora", [
+        "Diretoria-Geral", "Secretaria Executiva da Mesa Diretora",
+        "Controladoria", "Procuradoria-Geral",
+        "Coordenadoria de Tecnologia da Informação",
+        "Coordenadoria do Sistema de Previdência Parlamentar",
+        "Coordenadoria de Desenvolvimento Institucional",
+        "Procon Alece",
+        "Escritório de Direitos Humanos e Assessoria Jurídica Popular Frei Tito de Alencar",
+        "Comitê de Prevenção e Combate à Violência",
+        "Centro de Estudos e Atividades Estratégicas (CEAE)",
+        "Instituto de Estudos e Pesquisas sobre o Desenvolvimento do Estado do Ceará (Inesp)",
+        "Escola Superior do Parlamento Cearense (Unipace)",
+        "Memorial Deputado Pontes Neto (Malce)",
+    ]),
+    ("Subordinados à Presidência", [
+        "Gabinete da Presidência",
+        "Coordenadoria de Comunicação Legislativa",
+        "Coordenadoria do Sistema Alece de Comunicação",
+        "Coordenadoria de Eventos e Cerimonial",
+        "Coordenadoria de Polícia",
+        "Centro Inclusivo para Atendimento e Desenvolvimento Infantil",
+        "Comitê de Responsabilidade Social",
+        "Centro de Mediação e Conciliação da Alece",
+    ]),
+    ("Subordinados à Diretoria-Geral", [
+        "Diretoria Administrativa e Financeira", "Diretoria Legislativa",
+        "Departamento de Documentação e Informação",
+    ]),
+    ("Diretoria Administrativa e Financeira", [
+        "Central de Contratações", "Departamento de Administração",
+        "Departamento de Finanças, Orçamento e Contabilidade",
+        "Departamento de Gestão de Pessoas",
+        "Departamento de Saúde e Assistência Social",
+    ]),
+    ("Diretoria Legislativa", [
+        "Departamento de Plenário", "Departamento Legislativo",
+        "Coordenadoria de Comissões Técnicas Permanentes",
+        "Escritório de Desenvolvimento Institucional do Legislativo (EDIL)",
+        "Consultoria Legislativa",
+    ]),
+]
+
+# Cargo como a fonte escreve -> unidade na hierarquia.
+CARGO_UNIDADE = {
+    "Diretor Geral": "Diretoria-Geral",
+    "Diretora Administrativo e Financeiro": "Diretoria Administrativa e Financeira",
+    "Controladora": "Controladoria",
+    "Coordenador do Sistema Alece de Comunicação": "Coordenadoria do Sistema Alece de Comunicação",
+    "Coordenador de Comunicação Legislativa": "Coordenadoria de Comunicação Legislativa",
+    "Coordenador de Tecnologia da Informação": "Coordenadoria de Tecnologia da Informação",
+    "Procurador-Geral": "Procuradoria-Geral",
+    "Diretor Legislativo": "Diretoria Legislativa",
+    "Diretora do Departamento de Documentação e Informação": "Departamento de Documentação e Informação",
+    "Coordenador de Eventos e Cerimonial": "Coordenadoria de Eventos e Cerimonial",
+    "Diretor do Departamento Legislativo": "Departamento Legislativo",
+    "Diretor do Departamento de Saúde e Assistência Social": "Departamento de Saúde e Assistência Social",
+    "Diretor do Departamento de Administração": "Departamento de Administração",
+    "Diretora do Departamento de Gestão de Pessoas": "Departamento de Gestão de Pessoas",
+    "Diretora do Departamento de Finanças, Orçamento e Contabilidade": "Departamento de Finanças, Orçamento e Contabilidade",
+    "Coordenador de Polícia": "Coordenadoria de Polícia",
+    "Chefe de Gabinete da Presidência": "Gabinete da Presidência",
+    "Coordenadora de Desenvolvimento Institucional": "Coordenadoria de Desenvolvimento Institucional",
+    "Secretária Executiva da Mesa Diretora": "Secretaria Executiva da Mesa Diretora",
+}
+
+
+def coletar_estrutura() -> dict:
+    pagina = buscar(PAGINA_ESTRUTURA)
+    gestores = {}
+    fotos = [f for f in re.findall(r'<img[^>]+src="([^"]+)"', pagina)
+             if "/userfiles/" in f or "www3.al.ce.gov.br" in f]
+    achados = re.findall(
+        r'<strong>(.*?)</strong>(.*?)<a href="mailto:([^"]+)"', pagina, re.S)
+    for i, (nome_html, cargo_html, email) in enumerate(achados):
+        nome, cargo = texto(nome_html), texto(cargo_html)
+        unidade = CARGO_UNIDADE.get(cargo)
+        if not unidade:
+            continue
+        foto = fotos[i] if i < len(fotos) else None
+        if foto and foto.startswith("/"):
+            foto = BASE + foto
+        gestores[unidade] = {"unidade": unidade, "cargo": cargo, "nome": nome,
+                             "email": email, "foto": foto,
+                             "fonte_url": PAGINA_ESTRUTURA}
+    if len(gestores) < 15:
+        raise SystemExit(
+            f"FALHA: página de estrutura trouxe só {len(gestores)} gestores "
+            "reconhecidos (mínimo 15). Layout pode ter mudado; nada gravado.")
+
+    # Unidades com página oficial própria que a página de estrutura não lista.
+    central = texto(buscar(PAGINA_CENTRAL_CONTRATACOES))
+    m = re.search(r"EQUIPE:\s*Diretor\s+(.+?)\s+Secretário", central)
+    if m:
+        gestores["Central de Contratações"] = {
+            "unidade": "Central de Contratações", "cargo": "Diretor",
+            "nome": m.group(1).strip(), "email": None, "foto": None,
+            "fonte_url": PAGINA_CENTRAL_CONTRATACOES}
+    plenario = texto(buscar(PAGINA_PLENARIO))
+    m = re.search(r"Diretor do Departamento de Plenário\s+(.+?)\s+Chefe da Célula",
+                  plenario)
+    if m:
+        tel = re.search(r"Telefone:\s*([\d()\s/-]+?)\.", plenario)
+        gestores["Departamento de Plenário"] = {
+            "unidade": "Departamento de Plenário",
+            "cargo": "Diretor do Departamento de Plenário",
+            "nome": m.group(1).strip(),
+            "email": "dlegis@al.ce.gov.br" if "dlegis@al.ce.gov.br" in plenario else None,
+            "telefone": tel.group(1).strip() if tel else None,
+            "foto": None, "fonte_url": PAGINA_PLENARIO}
+    unipace = texto(buscar(PAGINA_UNIPACE))
+    m = re.search(r"EQUIPE:\s*Presidente\s+(?:Deputado\s+)?(.+?)\s+Vice-presidente\s+(?:Deputado\s+)?(.+?)\s+FUNCIONAMENTO",
+                  unipace)
+    if m:
+        gestores["Escola Superior do Parlamento Cearense (Unipace)"] = {
+            "unidade": "Escola Superior do Parlamento Cearense (Unipace)",
+            "cargo": "Presidente",
+            "nome": m.group(1).strip(),
+            "vice": m.group(2).strip(),
+            "email": None, "telefone": "(85) 3277-2600 / 3277-2599 (Diretoria)",
+            "foto": None, "fonte_url": PAGINA_UNIPACE}
+
+    atualizada = re.search(r"Última atualização:\s*([\d/]+ às [\d:]+)",
+                           texto(pagina))
+    grupos = []
+    for grupo, unidades in HIERARQUIA:
+        grupos.append({"grupo": grupo, "unidades": [
+            gestores.get(u, {"unidade": u, "cargo": None, "nome": None,
+                             "email": None, "foto": None, "fonte_url": None})
+            for u in unidades]})
+    return {
+        "fonte_url": PAGINA_ESTRUTURA,
+        "fonte_atualizada_em": atualizada.group(1) if atualizada else None,
+        "gestores_nomeados": sum(1 for g in grupos for u in g["unidades"] if u["nome"]),
+        "unidades": sum(len(g["unidades"]) for g in grupos),
+        "grupos": grupos,
+    }
+
+
 def hash_conteudo(dados: dict) -> str:
     copia = {k: v for k, v in dados.items() if k not in ("conferido_em", "hash")}
     bruto = json.dumps(copia, ensure_ascii=False, sort_keys=True)
@@ -455,6 +605,17 @@ def diff_legivel(anterior: dict, novo: dict) -> list[str]:
                 linhas.append(f"Mesa Diretora, {cargo}: saiu {ma.get(cargo)}, entrou {mb.get(cargo)}")
     elif mb and not ma:
         linhas.append("Mesa Diretora incluída no acompanhamento.")
+    def indice_estrutura(d):
+        e = d.get("estrutura_administrativa") or {}
+        return {u["unidade"]: u.get("nome") for g in e.get("grupos", [])
+                for u in g["unidades"]}
+    ea, eb = indice_estrutura(anterior), indice_estrutura(novo)
+    if eb and not ea:
+        linhas.append("Estrutura administrativa incluída no acompanhamento.")
+    elif ea != eb:
+        for unidade in sorted(set(ea) | set(eb)):
+            if ea.get(unidade) != eb.get(unidade):
+                linhas.append(f"Estrutura, {unidade}: saiu {ea.get(unidade)}, entrou {eb.get(unidade)}")
     ra, rb = anterior.get("resumo"), novo.get("resumo")
     if rb and ra != rb:
         if not ra:
@@ -477,6 +638,7 @@ def main() -> int:
     deputados = coletar_deputados()
     resumo = cruzar(comissoes, deputados)
     mesa_diretora, orgaos = montar_grupos(deputados)
+    estrutura = coletar_estrutura()
     agora = datetime.now(timezone(timedelta(hours=-3))).isoformat(timespec="seconds")
     novo = {
         "fonte": "Assembleia Legislativa do Ceará (al.ce.gov.br)",
@@ -485,6 +647,7 @@ def main() -> int:
         "deputados": deputados,
         "mesa_diretora": mesa_diretora,
         "orgaos": orgaos,
+        "estrutura_administrativa": estrutura,
         "resumo": resumo,
         "limites": [
             "A fonte oficial não diz, nas páginas coletadas, quem cada "
@@ -494,6 +657,9 @@ def main() -> int:
             "é leitura do pareamento oficial titular/suplente cruzado "
             "com a situação na lista de deputados; o ato formal sai no "
             "DOALECE.",
+            "Diretores e coordenadores vêm da página oficial de Estrutura "
+            "Administrativa e das páginas oficiais das unidades; unidade "
+            "sem nome é unidade cujo gestor a fonte coletada não nomeia.",
             "Afastamentos e substituições só aparecem depois que a "
             "própria Assembleia atualiza as páginas oficiais.",
         ],

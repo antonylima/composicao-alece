@@ -83,12 +83,13 @@ function cardComissao(c) {
   const presidente = c.membros.find((m) => m.cargo === "presidente");
   const vice = c.membros.find((m) => m.cargo === "vice_presidente");
   const meta = [
+    c.secretario ? `Secretário(a): ${esc(c.secretario)}` : "",
     c.reuniao_ordinaria ? `Reunião ordinária: ${esc(c.reuniao_ordinaria)}` : "",
     c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : "",
     c.telefone ? esc(c.telefone) : "",
   ].filter(Boolean).join(" · ");
   return `<article class="card" data-slug="${esc(c.slug)}">
-    <h2>${esc(c.nome)}${linkOficial(c.url, `Página da comissão ${c.nome}`)}</h2>
+    <h2>${esc(c.nome)}${linkOficial(c.url, `Página da comissão técnica permanente ${c.nome}`)}</h2>
     <div class="chefia">${chefiaHTML(presidente)}${chefiaHTML(vice)}</div>
     <p class="card-resumo">${fraseResumo(c)}</p>
     <button type="button" class="ver-todos" data-comissao="${esc(c.slug)}" aria-expanded="${aberta}">
@@ -111,7 +112,7 @@ function seloSituacao(d) {
 
 function fraseDeputado(d) {
   const lista = d.comissoes || [];
-  if (!lista.length) return "Não consta em nenhuma comissão permanente.";
+  if (!lista.length) return "Não consta em nenhuma comissão técnica permanente.";
   const titulares = lista.filter((c) => c.papel === "titular").length;
   const suplentes = lista.length - titulares;
   const partes = [`${lista.length} comiss${lista.length > 1 ? "ões" : "ão"}`];
@@ -134,7 +135,7 @@ function cardDeputado(d) {
   </article>`;
 }
 
-/* Substituições identificáveis pelo pareamento oficial da comissão
+/* Substituições identificáveis pelo pareamento oficial da comissão técnica permanente
    cruzado com a situação na lista de deputados. A fonte não declara
    quem cada suplente em exercício substitui na Assembleia — esse
    vínculo não é afirmado. */
@@ -162,7 +163,7 @@ function substituicoesHTML(d) {
   if (substituido.length) {
     blocos.push(`<div class="substituicao licenciado">
       <h3>Licenciado — quem assume as cadeiras</h3>
-      <ul>${substituido.map((s) => `<li>Na comissão
+      <ul>${substituido.map((s) => `<li>Na comissão técnica permanente
         <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
         (${esc(rotuloCargo(s.cargo).toLowerCase())}), quem assume é ${nomeClicavel(s.outro)}.</li>`).join("")}
       </ul></div>`);
@@ -170,7 +171,7 @@ function substituicoesHTML(d) {
   if (assume.length) {
     blocos.push(`<div class="substituicao assumindo">
       <h3>Suplente assumindo</h3>
-      <ul>${assume.map((s) => `<li>Na comissão
+      <ul>${assume.map((s) => `<li>Na comissão técnica permanente
         <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
         (${esc(rotuloCargo(s.cargo).toLowerCase())}), ocupa a cadeira de ${nomeClicavel(s.outro)}, que está licenciado.</li>`).join("")}
       </ul></div>`);
@@ -185,12 +186,12 @@ function substituicoesHTML(d) {
   if (d.situacao === "licenciado" && !substituido.length) {
     blocos.push(`<div class="substituicao licenciado">
       <h3>Licenciado</h3>
-      <p>Está afastado do mandato e não consta como titular de nenhuma comissão permanente na fonte oficial.</p>
+      <p>Está afastado do mandato e não consta como titular de nenhuma comissão técnica permanente na fonte oficial.</p>
     </div>`);
   }
   if (!blocos.length) return "";
   return blocos.join("") +
-    `<p class="meta nota-fonte">Leitura do pareamento oficial titular/suplente de cada comissão
+    `<p class="meta nota-fonte">Leitura do pareamento oficial titular/suplente de cada comissão técnica permanente
      cruzado com a situação na lista de deputados; o ato formal de substituição sai no DOALECE.</p>`;
 }
 
@@ -212,7 +213,7 @@ function mostrarDeputado(nome) {
       </div>
     </div>
     ${substituicoesHTML(d)}
-    ${linhas ? `<h3 class="painel-subtitulo">Comissões</h3><ul class="painel-lista">${linhas}</ul>` : ""}`;
+    ${linhas ? `<h3 class="painel-subtitulo">Comissões técnicas permanentes</h3><ul class="painel-lista">${linhas}</ul>` : ""}`;
   painel.classList.remove("oculto");
   painel.scrollTop = 0;
 }
@@ -225,11 +226,11 @@ function renderAreas() {
   document.getElementById("lista-licenciados").innerHTML = licenciados.map((d) => {
     const { substituido } = substituicoes(d.nome);
     const corpo = substituido.length
-      ? `<ul>${substituido.map((s) => `<li>Na comissão
+      ? `<ul>${substituido.map((s) => `<li>Na comissão técnica permanente
           <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
           (${esc(rotuloCargo(s.cargo).toLowerCase())}), assume ${nomeClicavel(s.outro)}.</li>`).join("")}
         </ul>`
-      : `<p class="meta">Não consta como titular de nenhuma comissão permanente na fonte oficial.
+      : `<p class="meta">Não consta como titular de nenhuma comissão técnica permanente na fonte oficial.
          A fonte não diz quem ocupa a cadeira do mandato durante a licença.</p>`;
     return `<article class="area-item licenciado">
       <div class="area-nome">${nomeClicavel(d)} ${seloSituacao(d)}</div>${corpo}
@@ -248,7 +249,7 @@ function renderAreas() {
   const nasComissoes = [...assumindo.values()].map(({ pessoa, cadeiras }) =>
     `<article class="area-item assumindo">
       <div class="area-nome">${nomeClicavel(pessoa)} <span class="selo assumindo">Suplente assumindo</span></div>
-      <ul>${cadeiras.map((s) => `<li>Na comissão
+      <ul>${cadeiras.map((s) => `<li>Na comissão técnica permanente
         <button type="button" class="link-comissao" data-comissao="${esc(s.slug)}">${esc(s.comissao)}</button>
         (${esc(rotuloCargo(s.cargo).toLowerCase())}), no lugar de ${nomeClicavel(s.outro)}, em licença.</li>`).join("")}
       </ul>
@@ -263,8 +264,8 @@ function renderAreas() {
     </article>`).join("");
 
   document.getElementById("lista-assumindo").innerHTML =
-    `<h3 class="area-grupo">Nas comissões, no lugar do titular licenciado</h3>
-     <div class="area-grade">${nasComissoes || `<p class="meta">Nenhum suplente assumindo cadeira de comissão.</p>`}</div>
+    `<h3 class="area-grupo">Nas comissões técnicas permanentes, no lugar do titular licenciado</h3>
+     <div class="area-grade">${nasComissoes || `<p class="meta">Nenhum suplente assumindo cadeira de comissão técnica permanente.</p>`}</div>
      <h3 class="area-grupo">Suplentes em exercício na Assembleia</h3>
      <div class="area-grade">${naAssembleia || `<p class="meta">Nenhum suplente em exercício na fonte oficial.</p>`}</div>`;
   document.getElementById("conta-licenciados").textContent = licenciados.length;
@@ -272,7 +273,7 @@ function renderAreas() {
 }
 
 
-/* ---------- Quem é quem: Mesa, presidentes, órgãos, bancadas ---------- */
+/* ---------- Quem é quem: Mesa, presidentes, órgãos, bancadas, estrutura ---------- */
 function pessoaGrupoHTML(m) {
   const d = dados.deputados.find((x) => x.nome === m.nome) || m;
   return `<article class="grupo-pessoa">
@@ -306,7 +307,7 @@ function renderGrupos() {
           ? `<span class="pres-assumindo">suplente assumindo: ${nomeClicavel(m.suplente)}</span>` : ""}
       </div>` : "";
     return `<article class="area-item presidente-item">
-      <div class="area-nome"><button type="button" class="link-comissao" data-comissao="${esc(c.slug)}">${esc(c.nome)}</button>${linkOficial(c.url, `Página da comissão ${c.nome}`)}</div>
+      <div class="area-nome"><button type="button" class="link-comissao" data-comissao="${esc(c.slug)}">${esc(c.nome)}</button>${linkOficial(c.url, `Página da comissão técnica permanente ${c.nome}`)}</div>
       ${linha(pres, "Presidente")}${linha(vice, "Vice-presidente")}
     </article>`;
   }).join("");
@@ -370,9 +371,9 @@ function renderGrupos() {
       `<strong>${emExercicio}</strong> em exercício (${pct}% da Casa)`,
       b.licenciados ? `<strong>${b.licenciados}</strong> licenciado${b.licenciados > 1 ? "s" : ""}` : "",
       b.suplentesExercicio ? `<strong>${b.suplentesExercicio}</strong> suplente${b.suplentesExercicio > 1 ? "s" : ""} em exercício` : "",
-      b.suplentesAssumindo.size ? `<strong>${b.suplentesAssumindo.size}</strong> suplente${b.suplentesAssumindo.size > 1 ? "s" : ""} assumindo em comissões` : "",
-      `<strong>${b.cadeirasTitular}</strong> cadeiras de titular em comissões`,
-      b.presidencias ? `<strong>${b.presidencias}</strong> presidência${b.presidencias > 1 ? "s" : ""} de comissão` : "",
+      b.suplentesAssumindo.size ? `<strong>${b.suplentesAssumindo.size}</strong> suplente${b.suplentesAssumindo.size > 1 ? "s" : ""} assumindo em comissões técnicas permanentes` : "",
+      `<strong>${b.cadeirasTitular}</strong> cadeiras de titular em comissões técnicas permanentes`,
+      b.presidencias ? `<strong>${b.presidencias}</strong> presidência${b.presidencias > 1 ? "s" : ""} de comissão técnica permanente` : "",
       b.vicePresidencias ? `<strong>${b.vicePresidencias}</strong> vice-presidência${b.vicePresidencias > 1 ? "s" : ""}` : "",
       b.naMesa ? `<strong>${b.naMesa}</strong> na Mesa Diretora` : "",
     ].filter(Boolean).join(" · ");
@@ -388,6 +389,46 @@ function renderGrupos() {
       ).join(" · ")}</p>
     </article>`;
   }).join("");
+}
+
+
+/* Estrutura administrativa: quem dirige cada unidade, por hierarquia. */
+function renderEstrutura() {
+  const e = dados.estrutura_administrativa;
+  if (!e) return;
+  const termo = normalizar(document.getElementById("busca-estrutura").value.trim());
+  document.getElementById("conta-estrutura").textContent =
+    `${e.gestores_nomeados} gestores nomeados · ${e.unidades} unidades`;
+  document.getElementById("lista-estrutura").innerHTML = e.grupos.map((g) => {
+    const unidades = g.unidades.filter((u) => !termo ||
+      normalizar([u.unidade, u.nome, u.cargo, u.email].join(" ")).includes(termo));
+    if (!unidades.length) return "";
+    return `<h3 class="area-grupo">${esc(g.grupo)}</h3>
+    <div class="area-grade">${unidades.map((u) => `
+      <article class="area-item unidade-item${u.nome ? "" : " sem-gestor"}">
+        <div class="unidade-topo">
+          ${u.foto ? `<img src="${esc(u.foto)}" alt="Foto de ${esc(u.nome)}" loading="lazy">` : ""}
+          <div>
+            <div class="area-nome">${esc(u.unidade)}</div>
+            ${u.nome
+              ? `<p class="unidade-gestor"><strong>${esc(u.nome)}</strong>
+                 <span class="meta">${esc(u.cargo || "")}</span></p>
+                 ${u.vice ? `<p class="meta">Vice-presidente: ${esc(u.vice)}</p>` : ""}
+                 <p class="meta">${[
+                   u.email ? `<a href="mailto:${esc(u.email)}">${esc(u.email)}</a>` : "",
+                   u.telefone ? esc(u.telefone) : "",
+                 ].filter(Boolean).join(" · ")}</p>`
+              : `<p class="meta">Gestor não nomeado nas páginas oficiais coletadas.</p>`}
+          </div>
+        </div>
+        ${u.fonte_url ? `<p class="meta"><a href="${esc(u.fonte_url)}" target="_blank" rel="noopener">Fonte oficial ↗</a></p>` : ""}
+      </article>`).join("")}</div>`;
+  }).join("") || `<p class="meta">Nada encontrado para essa busca na estrutura.</p>`;
+  document.getElementById("estrutura-fonte").innerHTML =
+    `Gestores da página oficial de Estrutura Administrativa` +
+    (e.fonte_atualizada_em ? ` (atualizada pela ALECE em ${esc(e.fonte_atualizada_em)})` : "") +
+    ` e das páginas oficiais das unidades; hierarquia da resolução de estrutura organizacional. ` +
+    `<a href="${esc(e.fonte_url)}" target="_blank" rel="noopener">Fonte oficial ↗</a>`;
 }
 
 function abrirComissao(slug) {
@@ -407,7 +448,7 @@ function render() {
 
   const comissoes = dados.comissoes.filter((c) => !termo ||
     normalizar(c.nome + " " + c.membros.map((m) =>
-      m.titular.nome + " " + m.suplente.nome + " " +
+      (c.secretario || "") + " " + m.titular.nome + " " + m.suplente.nome + " " +
       (m.titular.partido || "") + " " + (m.suplente.partido || "")).join(" ")).includes(termo));
   const deputados = dados.deputados.filter((d) => !termo ||
     normalizar(d.nome + " " + (d.partido || "") + " " + d.situacao).includes(termo));
@@ -438,7 +479,7 @@ fetch("data/dados.json")
     if (r.cadeiras_titular_licenciado || r.pessoas_suplentes_em_exercicio_em_comissoes) {
       aviso.innerHTML =
         `<strong>Atenção às substituições:</strong> ` +
-        `${r.cadeiras_titular_licenciado ?? 0} cadeiras de comissão estão com o titular licenciado e ` +
+        `${r.cadeiras_titular_licenciado ?? 0} cadeiras de comissão técnica permanente estão com o titular licenciado e ` +
         `${r.pessoas_suplentes_em_exercicio_em_comissoes ?? 0} suplentes assumindo. ` +
         `<a href="#licenciados">Ver quem são</a>`;
       aviso.classList.remove("oculto");
@@ -447,6 +488,7 @@ fetch("data/dados.json")
       `Fonte: ${d.fonte} · conferido em ${new Date(d.conferido_em).toLocaleString("pt-BR")}`;
     document.getElementById("limites").textContent = (d.limites || []).join(" ");
     renderGrupos();
+    renderEstrutura();
     renderAreas();
     render();
   })
@@ -459,6 +501,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") document.getElementById("painel").classList.add("oculto");
 });
 document.getElementById("busca").addEventListener("input", render);
+document.getElementById("busca-estrutura").addEventListener("input", renderEstrutura);
 document.getElementById("aba-comissoes").addEventListener("click", () => { aba = "comissoes"; render(); });
 document.getElementById("aba-deputados").addEventListener("click", () => { aba = "deputados"; render(); });
 document.body.addEventListener("click", (e) => {

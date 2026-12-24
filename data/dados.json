@@ -1,6 +1,6 @@
 {
   "fonte": "Assembleia Legislativa do Ceará (al.ce.gov.br)",
-  "conferido_em": "2026-12-23T22:51:39-03:00",
+  "conferido_em": "2026-12-23T22:57:42-03:00",
   "comissoes": [
     {
       "slug": "agropecuaria",
@@ -802,7 +802,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Júlio César Filho",
-          "nota": "Juliana Lucena está de licença; Júlio César Filho, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Júlio César Filho, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "membros",
@@ -860,7 +860,7 @@
         },
         {
           "tipo": "titular_licenciado",
-          "nota": "Juliana Lucena está de licença; Júlio César Filho, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Júlio César Filho, suplente da comissão técnica permanente, assume a cadeira."
         }
       ],
       "resumo": {
@@ -934,7 +934,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Luana Régia",
-          "nota": "Guilherme Landim está de licença; Luana Régia, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Luana Régia, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "membros",
@@ -1060,7 +1060,7 @@
       "alertas": [
         {
           "tipo": "titular_licenciado",
-          "nota": "Guilherme Landim está de licença; Luana Régia, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Luana Régia, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "tipo": "suplente_assumindo",
@@ -1190,7 +1190,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Marta Gonçalves",
-          "nota": "Juliana Lucena está de licença; Marta Gonçalves, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Marta Gonçalves, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "membros",
@@ -1220,7 +1220,7 @@
       "alertas": [
         {
           "tipo": "titular_licenciado",
-          "nota": "Juliana Lucena está de licença; Marta Gonçalves, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Marta Gonçalves, suplente da comissão técnica permanente, assume a cadeira."
         }
       ],
       "resumo": {
@@ -1847,7 +1847,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Moisés Braz",
-          "nota": "Juliana Lucena está de licença; Moisés Braz, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Moisés Braz, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "membros",
@@ -1885,7 +1885,7 @@
         },
         {
           "tipo": "titular_licenciado",
-          "nota": "Juliana Lucena está de licença; Moisés Braz, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Moisés Braz, suplente da comissão técnica permanente, assume a cadeira."
         }
       ],
       "resumo": {
@@ -2393,7 +2393,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Jô Farias",
-          "nota": "Juliana Lucena está de licença; Jô Farias, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Jô Farias, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "membros",
@@ -2447,7 +2447,7 @@
       "alertas": [
         {
           "tipo": "titular_licenciado",
-          "nota": "Juliana Lucena está de licença; Jô Farias, suplente da comissão, assume a cadeira."
+          "nota": "Juliana Lucena está de licença; Jô Farias, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "tipo": "suplente_assumindo",
@@ -2935,7 +2935,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Marcos Sobreira",
-          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "membros",
@@ -3061,7 +3061,7 @@
       "alertas": [
         {
           "tipo": "titular_licenciado",
-          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "tipo": "suplente_assumindo",
@@ -3115,7 +3115,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Marcos Sobreira",
-          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "vice_presidente",
@@ -3217,7 +3217,7 @@
       "alertas": [
         {
           "tipo": "titular_licenciado",
-          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Marcos Sobreira, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "tipo": "suplente_assumindo",
@@ -3295,7 +3295,7 @@
           },
           "estado_cadeira": "titular licenciado, suplente assumindo",
           "ocupante_atual": "Sérgio Aguiar",
-          "nota": "Guilherme Landim está de licença; Sérgio Aguiar, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Sérgio Aguiar, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "cargo": "membros",
@@ -3421,7 +3421,7 @@
       "alertas": [
         {
           "tipo": "titular_licenciado",
-          "nota": "Guilherme Landim está de licença; Sérgio Aguiar, suplente da comissão, assume a cadeira."
+          "nota": "Guilherme Landim está de licença; Sérgio Aguiar, suplente da comissão técnica permanente, assume a cadeira."
         },
         {
           "tipo": "suplente_assumindo",
@@ -6413,6 +6413,322 @@
       ]
     }
   ],
+  "estrutura_administrativa": {
+    "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa",
+    "fonte_atualizada_em": "21/05/2026 às 08:26",
+    "gestores_nomeados": 22,
+    "unidades": 35,
+    "grupos": [
+      {
+        "grupo": "Subordinados à Mesa Diretora",
+        "unidades": [
+          {
+            "unidade": "Diretoria-Geral",
+            "cargo": "Diretor Geral",
+            "nome": "Paulo Ferreira Rolim",
+            "email": "paulo.rolim@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(1)(2).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Secretaria Executiva da Mesa Diretora",
+            "cargo": "Secretária Executiva da Mesa Diretora",
+            "nome": "Luciana Carneiro de Oliveira",
+            "email": "luciana.oliveira@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(22).jpg",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Controladoria",
+            "cargo": "Controladora",
+            "nome": "Ticiane Maria de Araújo Bezerra",
+            "email": "ticiane.bezerra@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(2)(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Procuradoria-Geral",
+            "cargo": "Procurador-Geral",
+            "nome": "Rodrigo Martiniano Ayres Lins",
+            "email": "rodrigo.martiniano@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(24).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Coordenadoria de Tecnologia da Informação",
+            "cargo": "Coordenador de Tecnologia da Informação",
+            "nome": "Fabio Máximo",
+            "email": "fabio.maximo@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(9).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Coordenadoria do Sistema de Previdência Parlamentar",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Coordenadoria de Desenvolvimento Institucional",
+            "cargo": "Coordenadora de Desenvolvimento Institucional",
+            "nome": "Heline Joyce Barbosa Monteiro",
+            "email": "heline.monteiro@al.ce.gov.br",
+            "foto": "https://www3.al.ce.gov.br/images/diretoria/heline.jpg",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Procon Alece",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Escritório de Direitos Humanos e Assessoria Jurídica Popular Frei Tito de Alencar",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Comitê de Prevenção e Combate à Violência",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Centro de Estudos e Atividades Estratégicas (CEAE)",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Instituto de Estudos e Pesquisas sobre o Desenvolvimento do Estado do Ceará (Inesp)",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Escola Superior do Parlamento Cearense (Unipace)",
+            "cargo": "Presidente",
+            "nome": "Simão Pedro",
+            "vice": "Salmito",
+            "email": null,
+            "telefone": "(85) 3277-2600 / 3277-2599 (Diretoria)",
+            "foto": null,
+            "fonte_url": "https://www.al.ce.gov.br/paginas/escola-superior-do-parlamento-cearense-unipace"
+          },
+          {
+            "unidade": "Memorial Deputado Pontes Neto (Malce)",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          }
+        ]
+      },
+      {
+        "grupo": "Subordinados à Presidência",
+        "unidades": [
+          {
+            "unidade": "Gabinete da Presidência",
+            "cargo": "Chefe de Gabinete da Presidência",
+            "nome": "Thiago Frota Lira Gomes",
+            "email": "thiago.gomes@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/images/Design%20sem%20nome%20(7)%20(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Coordenadoria de Comunicação Legislativa",
+            "cargo": "Coordenador de Comunicação Legislativa",
+            "nome": "Fabrício Melo Machado",
+            "email": "fabricio.machado@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Coordenadoria do Sistema Alece de Comunicação",
+            "cargo": "Coordenador do Sistema Alece de Comunicação",
+            "nome": "Ilo Santiago Jr.",
+            "email": "lidia.dutra@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(1)(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Coordenadoria de Eventos e Cerimonial",
+            "cargo": "Coordenador de Eventos e Cerimonial",
+            "nome": "Edson Santos Junior",
+            "email": "edson.junior@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(3)(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Coordenadoria de Polícia",
+            "cargo": "Coordenador de Polícia",
+            "nome": "Coronel QOPM Clayton Campos Fernandes",
+            "email": "coordenadoriadepolicia@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/WhatsApp%20Image%202023-10-26%20at%2015_49_30%20(1).jpeg",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Centro Inclusivo para Atendimento e Desenvolvimento Infantil",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Comitê de Responsabilidade Social",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Centro de Mediação e Conciliação da Alece",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          }
+        ]
+      },
+      {
+        "grupo": "Subordinados à Diretoria-Geral",
+        "unidades": [
+          {
+            "unidade": "Diretoria Administrativa e Financeira",
+            "cargo": "Diretora Administrativo e Financeiro",
+            "nome": "Raquel Rocha de Sousa",
+            "email": "rachel.rocha@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(7)(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Diretoria Legislativa",
+            "cargo": "Diretor Legislativo",
+            "nome": "Carlos Martins",
+            "email": "carlos.bezerra@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file(1).jpg",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Departamento de Documentação e Informação",
+            "cargo": "Diretora do Departamento de Documentação e Informação",
+            "nome": "Joseana Lima dos Santos Soares",
+            "email": "joseana.soares@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Design%20sem%20nome%20(2)%20(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          }
+        ]
+      },
+      {
+        "grupo": "Diretoria Administrativa e Financeira",
+        "unidades": [
+          {
+            "unidade": "Central de Contratações",
+            "cargo": "Diretor",
+            "nome": "Otávio César Lima de Melo",
+            "email": null,
+            "foto": null,
+            "fonte_url": "https://www.al.ce.gov.br/paginas/central-de-contratacoes"
+          },
+          {
+            "unidade": "Departamento de Administração",
+            "cargo": "Diretor do Departamento de Administração",
+            "nome": "Manuel José Brito Jucá",
+            "email": "manuel.juca@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(5).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Departamento de Finanças, Orçamento e Contabilidade",
+            "cargo": "Diretora do Departamento de Finanças, Orçamento e Contabilidade",
+            "nome": "Sirlei Maria de Souza Nunes",
+            "email": "sirlei.nunes@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(13).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Departamento de Gestão de Pessoas",
+            "cargo": "Diretora do Departamento de Gestão de Pessoas",
+            "nome": "Maria Elenice Ferreira Lima",
+            "email": "elenice@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(19).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Departamento de Saúde e Assistência Social",
+            "cargo": "Diretor do Departamento de Saúde e Assistência Social",
+            "nome": "Luis Edson Corrêa Sales",
+            "email": "ledson@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/Adobe%20Express%20-%20file%20(5)(1).png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          }
+        ]
+      },
+      {
+        "grupo": "Diretoria Legislativa",
+        "unidades": [
+          {
+            "unidade": "Departamento de Plenário",
+            "cargo": "Diretor do Departamento de Plenário",
+            "nome": "Carlos Alberto de Aragão Oliveira",
+            "email": "dlegis@al.ce.gov.br",
+            "telefone": "(85) 3277-2717/3277-2738/3277-6576/3277-2923",
+            "foto": null,
+            "fonte_url": "https://www.al.ce.gov.br/paginas/departamento-de-plenario"
+          },
+          {
+            "unidade": "Departamento Legislativo",
+            "cargo": "Diretor do Departamento Legislativo",
+            "nome": "Carlos Alberto Aragão de Oliveira",
+            "email": "aragao@al.ce.gov.br",
+            "foto": "https://www.al.ce.gov.br/userfiles/files/IMG_20250211_191551.png",
+            "fonte_url": "https://www.al.ce.gov.br/paginas/59-estrutura-istrativa"
+          },
+          {
+            "unidade": "Coordenadoria de Comissões Técnicas Permanentes",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Escritório de Desenvolvimento Institucional do Legislativo (EDIL)",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          },
+          {
+            "unidade": "Consultoria Legislativa",
+            "cargo": null,
+            "nome": null,
+            "email": null,
+            "foto": null,
+            "fonte_url": null
+          }
+        ]
+      }
+    ]
+  },
   "resumo": {
     "cadeiras": 125,
     "cadeiras_titular_licenciado": 8,
@@ -6425,7 +6741,8 @@
   "limites": [
     "A fonte oficial não diz, nas páginas coletadas, quem cada suplente em exercício substitui na Assembleia; nenhum vínculo desse tipo é afirmado aqui.",
     "Titular licenciado com suplente assumindo é leitura do pareamento oficial titular/suplente cruzado com a situação na lista de deputados; o ato formal sai no DOALECE.",
+    "Diretores e coordenadores vêm da página oficial de Estrutura Administrativa e das páginas oficiais das unidades; unidade sem nome é unidade cujo gestor a fonte coletada não nomeia.",
     "Afastamentos e substituições só aparecem depois que a própria Assembleia atualiza as páginas oficiais."
   ],
-  "hash": "5fb27340b33c4a3f9e31667c381c6eba5a596e893d8df4e0cf80c60577e7ae2c"
+  "hash": "e9fb028fe981cbb4d741f5d1e96c7869a2cd21a2bb8bb4868a0a711b06109ca4"
 }

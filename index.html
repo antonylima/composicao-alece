@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Composição da ALECE — quem está de fato em cada comissão</title>
-<meta name="description" content="Comissões técnicas e deputados da Assembleia Legislativa do Ceará numa tela só, com a situação real de cada cadeira: titular, licenciado e o suplente assumindo, conferidos na fonte oficial.">
+<title>Composição da ALECE — quem está de fato em cada comissão técnica permanente</title>
+<meta name="description" content="Comissões técnicas permanentes, deputados e estrutura administrativa da Assembleia Legislativa do Ceará numa tela só, com a situação real de cada cadeira: titular, licenciado e o suplente assumindo, conferidos na fonte oficial.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23063f2e'/%3E%3Cpath d='M14 44h36M18 44V28m9 16V28m10 16V28m9 16V28M12 24l20-11 20 11z' stroke='%23e8c766' stroke-width='4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,10 +14,10 @@
   <div class="miolo">
     <p class="selo-topo">Assembleia Legislativa do Ceará · Utilidade pública</p>
     <h1>Composição da ALECE</h1>
-    <p class="sub">Quem está <strong>de fato</strong> em cada comissão — titular, licenciado e o suplente assumindo, numa tela só, conferido na fonte oficial.</p>
+    <p class="sub">Quem está <strong>de fato</strong> em cada comissão técnica permanente — titular, licenciado e o suplente assumindo, numa tela só, conferido na fonte oficial.</p>
 
     <div class="numeros" id="numeros" aria-label="Números-chave">
-      <div class="numero"><strong id="n-comissoes">—</strong><span>comissões permanentes</span></div>
+      <div class="numero"><strong id="n-comissoes">—</strong><span>comissões técnicas permanentes</span></div>
       <div class="numero"><strong id="n-exercicio">—</strong><span>deputados em exercício</span></div>
       <div class="numero alerta"><strong id="n-licenciados">—</strong><span>deputados licenciados</span></div>
       <div class="numero atencao"><strong id="n-suplentes">—</strong><span>suplentes em exercício</span></div>
@@ -30,13 +30,13 @@
   <div class="miolo barra-miolo">
     <label class="busca-caixa">
       <span class="busca-icone" aria-hidden="true">⌕</span>
-      <input id="busca" type="search" placeholder="Buscar comissão, deputado ou partido…" aria-label="Buscar comissão, deputado ou partido">
+      <input id="busca" type="search" placeholder="Buscar comissão técnica permanente, deputado ou partido…" aria-label="Buscar comissão técnica permanente, deputado ou partido">
     </label>
-    <nav class="abas" role="tablist" aria-label="Comissões ou deputados">
-      <button id="aba-comissoes" class="ativa" role="tab">Comissões</button>
+    <nav class="abas" role="tablist" aria-label="Comissões técnicas permanentes ou deputados">
+      <button id="aba-comissoes" class="ativa" role="tab">Comissões técnicas permanentes</button>
       <button id="aba-deputados" role="tab">Deputados</button>
     </nav>
-    <p class="atalhos"><a href="#mesa">Mesa Diretora</a><a href="#presidentes">Presidentes</a><a href="#orgaos">Órgãos</a><a href="#licenciados">Licenciados</a><a href="#assumindo">Suplentes assumindo</a><a href="#bancadas">Bancadas</a></p>
+    <p class="atalhos"><a href="#mesa">Mesa Diretora</a><a href="#presidentes">Presidentes</a><a href="#orgaos">Órgãos</a><a href="#licenciados">Licenciados</a><a href="#assumindo">Suplentes assumindo</a><a href="#bancadas">Bancadas</a><a href="#estrutura">Estrutura administrativa</a></p>
   </div>
 </div>
 
@@ -61,8 +61,8 @@
 
   <section class="area" id="presidentes">
     <div class="area-cabeca">
-      <h2>Presidentes das comissões <span class="contagem" id="conta-presidentes"></span></h2>
-      <p class="area-sub">Quem preside cada comissão permanente — e, se o presidente estiver licenciado, qual suplente está assumindo.</p>
+      <h2>Presidentes das comissões técnicas permanentes <span class="contagem" id="conta-presidentes"></span></h2>
+      <p class="area-sub">Quem preside cada comissão técnica permanente — e, se o presidente estiver licenciado, qual suplente está assumindo.</p>
     </div>
     <div id="lista-presidentes" class="area-grade"></div>
   </section>
@@ -78,7 +78,7 @@
   <section class="area" id="licenciados">
     <div class="area-cabeca">
       <h2>Deputados licenciados <span class="contagem" id="conta-licenciados"></span></h2>
-      <p class="area-sub">Quem está afastado e quem assume as cadeiras de cada um nas comissões.</p>
+      <p class="area-sub">Quem está afastado e quem assume as cadeiras de cada um nas comissões técnicas permanentes.</p>
     </div>
     <div id="lista-licenciados" class="area-grade"></div>
   </section>
@@ -86,7 +86,7 @@
   <section class="area" id="assumindo">
     <div class="area-cabeca">
       <h2>Suplentes assumindo <span class="contagem" id="conta-assumindo"></span></h2>
-      <p class="area-sub">Quem está ocupando cadeira no lugar de outro, nas comissões e na Assembleia.</p>
+      <p class="area-sub">Quem está ocupando cadeira no lugar de outro, nas comissões técnicas permanentes e na Assembleia.</p>
     </div>
     <div id="lista-assumindo"></div>
   </section>
@@ -95,18 +95,31 @@
   <section class="area" id="bancadas">
     <div class="area-cabeca">
       <h2>Bancadas por partido <span class="contagem" id="conta-bancadas"></span></h2>
-      <p class="area-sub" id="bancadas-resumo">Tamanho de cada bancada, licenciados, suplentes assumindo e o peso do partido nas comissões e na Mesa.</p>
+      <p class="area-sub" id="bancadas-resumo">Tamanho de cada bancada, licenciados, suplentes assumindo e o peso do partido nas comissões técnicas permanentes e na Mesa.</p>
     </div>
     <div id="lista-bancadas" class="area-grade"></div>
   </section>
 
+  <section class="area" id="estrutura">
+    <div class="area-cabeca">
+      <h2>Estrutura administrativa <span class="contagem" id="conta-estrutura"></span></h2>
+      <p class="area-sub">Quem dirige cada departamento, diretoria, secretaria e coordenadoria da Assembleia — útil pra população e pros próprios funcionários.</p>
+    </div>
+    <label class="busca-caixa estrutura-busca">
+      <span class="busca-icone" aria-hidden="true">⌕</span>
+      <input id="busca-estrutura" type="search" placeholder="Buscar departamento, diretor ou e-mail…" aria-label="Buscar na estrutura administrativa">
+    </label>
+    <div id="lista-estrutura"></div>
+    <p class="meta" id="estrutura-fonte"></p>
+  </section>
+
   <section class="legenda">
     <h2>Como ler</h2>
-    <p>Toque no nome de um deputado, na lista ou numa comissão, para ver a situação dele e quem substitui quem. O ↗ discreto ao lado do nome abre a página oficial na ALECE.</p>
+    <p>Toque no nome de um deputado, na lista ou numa comissão técnica permanente, para ver a situação dele e quem substitui quem. O ↗ discreto ao lado do nome abre a página oficial na ALECE.</p>
     <ul>
       <li><span class="selo ok">Em exercício</span> o deputado está no exercício normal do mandato.</li>
-      <li><span class="selo licenciado">Licenciado</span> o deputado está afastado do mandato. Na comissão, quem assume a cadeira dele é o suplente.</li>
-      <li><span class="selo assumindo">Suplente assumindo</span> é o suplente da comissão ocupando a cadeira do titular licenciado.</li>
+      <li><span class="selo licenciado">Licenciado</span> o deputado está afastado do mandato. Na comissão técnica permanente, quem assume a cadeira dele é o suplente.</li>
+      <li><span class="selo assumindo">Suplente assumindo</span> é o suplente da comissão técnica permanente ocupando a cadeira do titular licenciado.</li>
       <li><span class="selo assumindo">Suplente em exercício</span> não é o titular do mandato: ocupa a cadeira enquanto durar a substituição na Assembleia.</li>
     </ul>
     <p id="limites"></p>
