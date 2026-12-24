@@ -127,11 +127,11 @@ header h1 {
   font-size:1rem; background:transparent; color:var(--texto); }
 #busca::placeholder, #busca-estrutura::placeholder { color:#84938a; }
 .abas {
-  display:flex; flex:1 1 15rem; max-width:27rem; gap:.25rem; padding:.28rem;
+  display:flex; flex-wrap:wrap; flex:2 1 24rem; gap:.25rem; padding:.28rem;
   background:#e3ece5; border:1px solid #d2ded4; border-radius:.85rem;
 }
 .abas button {
-  flex:1; min-height:2.75rem; border:0; border-radius:.62rem; cursor:pointer;
+  flex:1 1 auto; min-height:2.75rem; border:0; border-radius:.62rem; cursor:pointer;
   background:transparent; color:var(--verde-800); padding:.5rem .6rem;
   font-size:.94rem; font-weight:700; line-height:1.25;
   transition:background .18s, color .18s, box-shadow .18s;
@@ -148,15 +148,34 @@ header h1 {
   -webkit-mask-image:linear-gradient(90deg, #000 92%, transparent);
 }
 .atalhos::-webkit-scrollbar { display:none; }
-.atalhos a {
-  flex:none; display:inline-flex; align-items:center; min-height:2.5rem;
+.atalhos button {
+  flex:none; display:inline-flex; align-items:center; min-height:2.5rem; cursor:pointer;
+  font-family:inherit;
   color:var(--verde-800); font-weight:700; font-size:.88rem; text-decoration:none;
   border:1.5px solid var(--borda); border-radius:2rem; padding:.45rem .95rem; background:#fff;
   transition:border-color .15s, background .15s, transform .15s;
 }
-.atalhos a:hover { border-color:var(--verde); background:var(--verde-claro); transform:translateY(-1px); }
+.atalhos button:hover { border-color:var(--verde); background:var(--verde-claro); transform:translateY(-1px); }
+.atalhos button.ativa {
+  background:linear-gradient(160deg, var(--verde-700), var(--verde-900));
+  border-color:var(--verde-900); color:#fff;
+  box-shadow:0 8px 18px -8px rgba(4,41,29,.65);
+}
+@media (max-width:819px) {
+  .barra-miolo { gap:.5rem; padding-top:.6rem; padding-bottom:.6rem; }
+  .busca-caixa { flex-basis:100%; min-height:2.75rem; }
+  .abas {
+    flex-basis:100%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none;
+    mask-image:linear-gradient(90deg, #000 92%, transparent);
+    -webkit-mask-image:linear-gradient(90deg, #000 92%, transparent);
+  }
+  .abas::-webkit-scrollbar { display:none; }
+  .abas button { flex:none; min-height:2.5rem; font-size:.88rem; padding:.4rem .7rem; }
+}
 @media (min-width:820px) {
-  .busca-caixa { flex:1 1 22rem; }
+  .busca-caixa { flex:1 1 14rem; }
+  .abas { flex:2 1 36rem; flex-wrap:nowrap; }
+  .abas button { flex:1 1 0; min-width:0; font-size:.85rem; padding:.45rem .4rem; }
   .atalhos { mask-image:none; -webkit-mask-image:none; flex-wrap:wrap; overflow:visible; }
 }
 

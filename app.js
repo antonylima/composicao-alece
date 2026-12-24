@@ -8,8 +8,82 @@ const esc = (s) =>
   }[c]));
 
 let dados = null;
-let aba = "comissoes";
 const abertas = new Set();
+
+/* Ambientes separados: cada um mostra só as suas seções e os seus
+   botões. Comissões não herda botão de Deputados, Mesa não herda
+   de ninguém — e só o ambiente/seção atual fica marcado. */
+const AMBIENTES = {
+  comissoes: [
+    { secao: "lista-comissoes", rotulo: "Comissões técnicas permanentes" },
+    { secao: "presidentes", rotulo: "Presidentes" },
+    { secao: "secretarios", rotulo: "Secretários" },
+  ],
+  deputados: [
+    { secao: "lista-deputados", rotulo: "Deputados" },
+    { secao: "licenciados", rotulo: "Licenciados" },
+    { secao: "assumindo", rotulo: "Suplentes assumindo" },
+    { secao: "bancadas", rotulo: "Bancadas" },
+  ],
+  mesa: [{ secao: "mesa", rotulo: "Mesa Diretora" }],
+  orgaos: [{ secao: "orgaos", rotulo: "Órgãos da Casa" }],
+  estrutura: [{ secao: "estrutura", rotulo: "Estrutura administrativa" }],
+};
+const AMBIENTE_DA_SECAO = {};
+for (const [amb, secoes] of Object.entries(AMBIENTES))
+  for (const s of secoes) AMBIENTE_DA_SECAO[s.secao] = amb;
+
+let ambiente = "comissoes";
+let secaoAtual = "lista-comissoes";
+
+function marcarNavegacao() {
+  document.querySelectorAll(".abas button[data-ambiente]").forEach((b) => {
+    const ativa = b.dataset.ambiente === ambiente;
+    b.classList.toggle("ativa", ativa);
+    b.setAttribute("aria-selected", ativa);
+  });
+  document.getElementById("atalhos").innerHTML =
+    AMBIENTES[ambiente].map((s) =>
+      `<button type="button" data-secao="${s.secao}"
+         class="${s.secao === secaoAtual ? "ativa" : ""}"
+         ${s.secao === secaoAtual ? 'aria-current="true"' : ""}>${s.rotulo}</button>`
+    ).join("");
+}
+
+function irPara(novoAmbiente, secao, rolar = true) {
+  ambiente = novoAmbiente;
+  secaoAtual = secao || AMBIENTES[ambiente][0].secao;
+  marcarNavegacao();
+  render();
+  history.replaceState(null, "", `#${secaoAtual}`);
+  if (rolar) {
+    const alvo = document.getElementById(secaoAtual);
+    if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  observarSecoes();
+}
+
+/* Rolando dentro do ambiente, a marcação acompanha a seção à vista. */
+let observador = null;
+let rolagemProgramada = 0;
+function observarSecoes() {
+  if (observador) observador.disconnect();
+  observador = new IntersectionObserver((entradas) => {
+    if (Date.now() < rolagemProgramada) return;
+    for (const e of entradas) {
+      if (e.isIntersecting && AMBIENTE_DA_SECAO[e.target.id] === ambiente
+          && e.target.id !== secaoAtual) {
+        secaoAtual = e.target.id;
+        marcarNavegacao();
+        history.replaceState(null, "", `#${secaoAtual}`);
+      }
+    }
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  for (const s of AMBIENTES[ambiente]) {
+    const el = document.getElementById(s.secao);
+    if (el) observador.observe(el);
+  }
+}
 
 const rotuloCargo = (cargo) =>
   cargo === "presidente" ? "Presidente"
@@ -313,6 +387,25 @@ function renderGrupos() {
   }).join("");
   document.getElementById("conta-presidentes").textContent = dados.comissoes.length;
 
+  document.getElementById("lista-secretarios").innerHTML = dados.comissoes.map((c) => {
+    const meta = [
+      c.reuniao_ordinaria ? `Reunião ordinária: ${esc(c.reuniao_ordinaria)}` : "",
+      c.email ? `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : "",
+      c.telefone ? esc(c.telefone) : "",
+    ].filter(Boolean).join(" · ");
+    return `<article class="area-item secretario-item">
+      <div class="area-nome"><button type="button" class="link-comissao" data-comissao="${esc(c.slug)}">${esc(c.nome)}</button>${linkOficial(c.url, `Página da comissão técnica permanente ${c.nome}`)}</div>
+      <div class="pres-linha">
+        <span class="papel">Secretário(a)</span>
+        <span class="nome-linha">${c.secretario ? esc(c.secretario)
+          : "Não nomeado na fonte oficial"}</span>
+      </div>
+      ${meta ? `<p class="meta">${meta}</p>` : ""}
+    </article>`;
+  }).join("");
+  document.getElementById("conta-secretarios").textContent =
+    dados.comissoes.filter((c) => c.secretario).length;
+
   document.getElementById("lista-orgaos").innerHTML = (dados.orgaos || []).map((o) =>
     `<article class="area-item orgao-item">
       <div class="area-nome">${esc(o.nome)}</div>
@@ -434,17 +527,22 @@ function renderEstrutura() {
 function abrirComissao(slug) {
   document.getElementById("painel").classList.add("oculto");
   abertas.add(slug);
-  aba = "comissoes";
-  render();
+  rolagemProgramada = Date.now() + 1200;
+  irPara("comissoes", "lista-comissoes", false);
   const card = document.querySelector(`[data-slug="${CSS.escape(slug)}"]`);
   if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function render() {
+  marcarNavegacao();
+  /* Só as seções do ambiente atual aparecem; as dos outros somem. */
+  document.querySelectorAll("main section[data-ambiente]").forEach((s) =>
+    s.classList.toggle("oculto", s.dataset.ambiente !== ambiente));
+  const aviso = document.getElementById("aviso");
+  aviso.classList.toggle("oculto",
+    !(ambiente === "comissoes" || ambiente === "deputados") || !aviso.dataset.pronto);
   if (!dados) return;
   const termo = normalizar(document.getElementById("busca").value.trim());
-  document.getElementById("aba-comissoes").classList.toggle("ativa", aba === "comissoes");
-  document.getElementById("aba-deputados").classList.toggle("ativa", aba === "deputados");
 
   const comissoes = dados.comissoes.filter((c) => !termo ||
     normalizar(c.nome + " " + c.membros.map((m) =>
@@ -455,10 +553,9 @@ function render() {
 
   document.getElementById("lista-comissoes").innerHTML = comissoes.map(cardComissao).join("");
   document.getElementById("lista-deputados").innerHTML = deputados.map(cardDeputado).join("");
-  document.getElementById("lista-comissoes").classList.toggle("oculto", aba !== "comissoes");
-  document.getElementById("lista-deputados").classList.toggle("oculto", aba !== "deputados");
   document.getElementById("vazio").classList.toggle("oculto",
-    (aba === "comissoes" ? comissoes : deputados).length > 0);
+    ambiente === "comissoes" ? comissoes.length > 0
+    : ambiente === "deputados" ? deputados.length > 0 : true);
 }
 
 fetch("data/dados.json")
@@ -482,7 +579,7 @@ fetch("data/dados.json")
         `${r.cadeiras_titular_licenciado ?? 0} cadeiras de comissão técnica permanente estão com o titular licenciado e ` +
         `${r.pessoas_suplentes_em_exercicio_em_comissoes ?? 0} suplentes assumindo. ` +
         `<a href="#licenciados">Ver quem são</a>`;
-      aviso.classList.remove("oculto");
+      aviso.dataset.pronto = "1";
     }
     document.getElementById("fonte").textContent =
       `Fonte: ${d.fonte} · conferido em ${new Date(d.conferido_em).toLocaleString("pt-BR")}`;
@@ -490,7 +587,14 @@ fetch("data/dados.json")
     renderGrupos();
     renderEstrutura();
     renderAreas();
-    render();
+    const secaoInicial = location.hash.replace("#", "");
+    if (AMBIENTE_DA_SECAO[secaoInicial]) {
+      rolagemProgramada = Date.now() + 1200;
+      irPara(AMBIENTE_DA_SECAO[secaoInicial], secaoInicial);
+    } else {
+      render();
+      observarSecoes();
+    }
   })
   .catch(() => {
     document.getElementById("resumo").textContent =
@@ -500,11 +604,43 @@ fetch("data/dados.json")
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") document.getElementById("painel").classList.add("oculto");
 });
-document.getElementById("busca").addEventListener("input", render);
+document.getElementById("busca").addEventListener("input", () => {
+  /* A busca é de comissões/deputados: fora desses ambientes, ela
+     leva pra Comissões em vez de filtrar uma lista invisível. */
+  if (ambiente !== "comissoes" && ambiente !== "deputados")
+    irPara("comissoes", "lista-comissoes", false);
+  else render();
+});
 document.getElementById("busca-estrutura").addEventListener("input", renderEstrutura);
-document.getElementById("aba-comissoes").addEventListener("click", () => { aba = "comissoes"; render(); });
-document.getElementById("aba-deputados").addEventListener("click", () => { aba = "deputados"; render(); });
+document.querySelectorAll(".abas button[data-ambiente]").forEach((b) =>
+  b.addEventListener("click", () => {
+    rolagemProgramada = Date.now() + 1200;
+    irPara(b.dataset.ambiente);
+  }));
+document.getElementById("atalhos").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-secao]");
+  if (!b) return;
+  rolagemProgramada = Date.now() + 1200;
+  irPara(ambiente, b.dataset.secao);
+});
+window.addEventListener("hashchange", () => {
+  const secao = location.hash.replace("#", "");
+  if (AMBIENTE_DA_SECAO[secao] && secao !== secaoAtual) {
+    rolagemProgramada = Date.now() + 1200;
+    irPara(AMBIENTE_DA_SECAO[secao], secao);
+  }
+});
 document.body.addEventListener("click", (e) => {
+  const ancora = e.target.closest('a[href^="#"]');
+  if (ancora) {
+    const secao = ancora.getAttribute("href").slice(1);
+    if (AMBIENTE_DA_SECAO[secao]) {
+      e.preventDefault();
+      rolagemProgramada = Date.now() + 1200;
+      irPara(AMBIENTE_DA_SECAO[secao], secao);
+      return;
+    }
+  }
   if (e.target.closest("[data-fechar]")) {
     document.getElementById("painel").classList.add("oculto");
     return;
