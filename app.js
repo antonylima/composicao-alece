@@ -323,21 +323,71 @@ function renderGrupos() {
       <p class="meta"><a href="${esc(o.fonte_url)}" target="_blank" rel="noopener">Fonte oficial ↗</a></p>
     </article>`).join("");
 
+  /* Bancadas: tamanho, situação e peso de cada partido, só do que a
+     fonte coletada sustenta (lista de deputados + comissões + Mesa). */
   const porPartido = new Map();
+  const bancada = (partido) => {
+    if (!porPartido.has(partido)) porPartido.set(partido, {
+      partido, membros: [], licenciados: 0, suplentesExercicio: 0,
+      cadeirasTitular: 0, cadeirasSuplente: 0, presidencias: 0,
+      vicePresidencias: 0, suplentesAssumindo: new Set(), naMesa: 0,
+    });
+    return porPartido.get(partido);
+  };
   for (const d of dados.deputados) {
-    const partido = d.partido || "Sem partido na fonte";
-    if (!porPartido.has(partido)) porPartido.set(partido, []);
-    porPartido.get(partido).push(d);
+    const b = bancada(d.partido || "Sem partido na fonte");
+    b.membros.push(d);
+    if (d.situacao === "licenciado") b.licenciados++;
+    if (d.situacao.startsWith("suplente")) b.suplentesExercicio++;
   }
-  document.getElementById("lista-bancadas").innerHTML =
-    [...porPartido.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
-      .map(([partido, membros]) => `<article class="area-item bancada-item">
-        <div class="area-nome">${esc(partido)} <span class="contagem">${membros.length}</span></div>
-        <p class="bancada-nomes">${membros.map((d) =>
-          `${nomeClicavel(d)}${d.situacao === "licenciado" ? ' <span class="selo licenciado">Licenciado</span>'
-            : d.situacao.startsWith("suplente") ? ' <span class="selo assumindo">Suplente em exercício</span>' : ""}`
-        ).join(" · ")}</p>
-      </article>`).join("");
+  for (const c of dados.comissoes) {
+    for (const m of c.membros) {
+      const bt = bancada(m.titular.partido || "Sem partido na fonte");
+      const bs = bancada(m.suplente.partido || "Sem partido na fonte");
+      bt.cadeirasTitular++; bs.cadeirasSuplente++;
+      if (m.cargo === "presidente") bt.presidencias++;
+      if (m.cargo === "vice_presidente") bt.vicePresidencias++;
+      if (m.titular.situacao_deputado === "licenciado")
+        bs.suplentesAssumindo.add(m.suplente.nome);
+    }
+  }
+  for (const m of (dados.mesa_diretora?.membros || []))
+    bancada(m.partido || "Sem partido na fonte").naMesa++;
+
+  const bancadas = [...porPartido.values()]
+    .sort((a, b) => b.membros.length - a.membros.length || a.partido.localeCompare(b.partido));
+  const totalExercicio = dados.deputados.filter((d) => d.situacao !== "licenciado").length;
+  document.getElementById("bancadas-resumo").textContent =
+    `${bancadas.length} partidos · ${totalExercicio} deputados em exercício · ` +
+    `maior bancada: ${bancadas[0].partido} (${bancadas[0].membros.length})`;
+  document.getElementById("conta-bancadas").textContent = bancadas.length;
+
+  document.getElementById("lista-bancadas").innerHTML = bancadas.map((b) => {
+    const emExercicio = b.membros.length - b.licenciados;
+    const pct = Math.round((emExercicio / totalExercicio) * 100);
+    const numeros = [
+      `<strong>${b.membros.length}</strong> na lista oficial`,
+      `<strong>${emExercicio}</strong> em exercício (${pct}% da Casa)`,
+      b.licenciados ? `<strong>${b.licenciados}</strong> licenciado${b.licenciados > 1 ? "s" : ""}` : "",
+      b.suplentesExercicio ? `<strong>${b.suplentesExercicio}</strong> suplente${b.suplentesExercicio > 1 ? "s" : ""} em exercício` : "",
+      b.suplentesAssumindo.size ? `<strong>${b.suplentesAssumindo.size}</strong> suplente${b.suplentesAssumindo.size > 1 ? "s" : ""} assumindo em comissões` : "",
+      `<strong>${b.cadeirasTitular}</strong> cadeiras de titular em comissões`,
+      b.presidencias ? `<strong>${b.presidencias}</strong> presidência${b.presidencias > 1 ? "s" : ""} de comissão` : "",
+      b.vicePresidencias ? `<strong>${b.vicePresidencias}</strong> vice-presidência${b.vicePresidencias > 1 ? "s" : ""}` : "",
+      b.naMesa ? `<strong>${b.naMesa}</strong> na Mesa Diretora` : "",
+    ].filter(Boolean).join(" · ");
+    return `<article class="area-item bancada-item">
+      <div class="area-nome">${esc(b.partido)} <span class="contagem">${b.membros.length}</span></div>
+      <div class="bancada-barra" role="img" aria-label="${esc(b.partido)}: ${emExercicio} de ${totalExercicio} deputados em exercício">
+        <span style="width:${pct}%"></span>
+      </div>
+      <p class="bancada-numeros">${numeros}</p>
+      <p class="bancada-nomes">${b.membros.map((d) =>
+        `${nomeClicavel(d)}${d.situacao === "licenciado" ? ' <span class="selo licenciado">Licenciado</span>'
+          : d.situacao.startsWith("suplente") ? ' <span class="selo assumindo">Suplente em exercício</span>' : ""}`
+      ).join(" · ")}</p>
+    </article>`;
+  }).join("");
 }
 
 function abrirComissao(slug) {
