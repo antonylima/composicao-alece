@@ -254,14 +254,14 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
                     suplente["assume_provisoriamente"] = True
                     nota = (f"{titular['nome']} está de licença; "
                             f"{suplente['nome']}, suplente da comissão, "
-                            "assume a cadeira provisoriamente.")
+                            "assume a cadeira.")
                 alertas.append({"tipo": "titular_licenciado", "nota": nota})
             elif titular["provisorio"]:
                 estado = "titular provisório (suplente em exercício)"
                 ocupante = titular["nome"]
                 nota = (f"{titular['nome']} ocupa a cadeira como titular, "
                         "mas é suplente em exercício na Assembleia: "
-                        "está na comissão provisoriamente.")
+                        "está assumindo na comissão.")
                 alertas.append({"tipo": "provisorio", "nota": nota})
             else:
                 estado = "titular em exercício"
@@ -280,7 +280,7 @@ def cruzar(comissoes: list[dict], deputados: list[dict]) -> dict:
                     "tipo": "provisorio",
                     "nota": (f"{suplente['nome']} é suplente da cadeira e "
                              "suplente em exercício na Assembleia: "
-                             "provisório também na comissão."),
+                             "assumindo também na comissão."),
                 })
             membro["estado_cadeira"] = estado
             membro["ocupante_atual"] = ocupante
@@ -397,7 +397,7 @@ def main() -> int:
             "A fonte oficial não diz, nas páginas coletadas, quem cada "
             "suplente em exercício substitui na Assembleia; nenhum "
             "vínculo desse tipo é afirmado aqui.",
-            "Titular licenciado com suplente assumindo provisoriamente "
+            "Titular licenciado com suplente assumindo "
             "é leitura do pareamento oficial titular/suplente cruzado "
             "com a situação na lista de deputados; o ato formal sai no "
             "DOALECE.",

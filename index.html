@@ -4,40 +4,64 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Composição da ALECE — quem está de fato em cada comissão</title>
-<meta name="description" content="Comissões técnicas e deputados da Assembleia Legislativa do Ceará numa tela só, com a situação real de cada cadeira: titular, licenciado e provisório, conferidos na fonte oficial.">
+<meta name="description" content="Comissões técnicas e deputados da Assembleia Legislativa do Ceará numa tela só, com a situação real de cada cadeira: titular, licenciado e quem está assumindo, conferidos na fonte oficial.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23063f2e'/%3E%3Cpath d='M14 44h36M18 44V28m9 16V28m10 16V28m9 16V28M12 24l20-11 20 11z' stroke='%23e8c766' stroke-width='4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
+  <div class="faixa" aria-hidden="true"></div>
   <div class="miolo">
+    <p class="selo-topo">Assembleia Legislativa do Ceará · Utilidade pública</p>
     <h1>Composição da ALECE</h1>
-    <p class="sub">Quem está <strong>de fato</strong> em cada comissão da Assembleia Legislativa do Ceará — titular, licenciado e provisório, numa tela só.</p>
-    <p class="resumo" id="resumo">Carregando…</p>
-    <input id="busca" type="search" placeholder="Buscar comissão, deputado ou partido…" aria-label="Buscar">
+    <p class="sub">Quem está <strong>de fato</strong> em cada comissão — titular, licenciado e quem está assumindo, numa tela só, conferido na fonte oficial.</p>
+
+    <div class="numeros" id="numeros" aria-label="Números-chave">
+      <div class="numero"><strong id="n-comissoes">—</strong><span>comissões permanentes</span></div>
+      <div class="numero"><strong id="n-exercicio">—</strong><span>deputados em exercício</span></div>
+      <div class="numero alerta"><strong id="n-licenciados">—</strong><span>deputados licenciados</span></div>
+      <div class="numero atencao"><strong id="n-suplentes">—</strong><span>suplentes em exercício</span></div>
+    </div>
+    <p class="atualizado" id="resumo">Carregando os dados oficiais…</p>
+  </div>
+</header>
+
+<div class="barra">
+  <div class="miolo barra-miolo">
+    <label class="busca-caixa">
+      <span class="busca-icone" aria-hidden="true">⌕</span>
+      <input id="busca" type="search" placeholder="Buscar comissão, deputado ou partido…" aria-label="Buscar comissão, deputado ou partido">
+    </label>
     <nav class="abas" role="tablist" aria-label="Comissões ou deputados">
       <button id="aba-comissoes" class="ativa" role="tab">Comissões</button>
       <button id="aba-deputados" role="tab">Deputados</button>
     </nav>
-    <p class="atalhos"><a href="#licenciados">Deputados licenciados</a> · <a href="#provisorios">Assumindo provisoriamente</a></p>
+    <p class="atalhos"><a href="#licenciados">Licenciados</a><a href="#provisorios">Assumindo</a></p>
   </div>
-</header>
+</div>
 
 <section class="painel oculto" id="painel" aria-live="polite"></section>
 
 <main>
+  <p class="aviso oculto" id="aviso"></p>
+
   <section id="lista-comissoes"></section>
   <section id="lista-deputados" class="oculto"></section>
   <p id="vazio" class="oculto">Nada encontrado para essa busca.</p>
 
   <section class="area" id="licenciados">
-    <h2>Deputados licenciados</h2>
-    <p class="area-sub">Quem está afastado e quem assume as cadeiras de cada um nas comissões.</p>
-    <div id="lista-licenciados"></div>
+    <div class="area-cabeca">
+      <h2>Deputados licenciados <span class="contagem" id="conta-licenciados"></span></h2>
+      <p class="area-sub">Quem está afastado e quem assume as cadeiras de cada um nas comissões.</p>
+    </div>
+    <div id="lista-licenciados" class="area-grade"></div>
   </section>
 
   <section class="area" id="provisorios">
-    <h2>Assumindo provisoriamente</h2>
-    <p class="area-sub">Quem está ocupando cadeira no lugar de outro, nas comissões e na Assembleia.</p>
+    <div class="area-cabeca">
+      <h2>Suplentes assumindo <span class="contagem" id="conta-provisorios"></span></h2>
+      <p class="area-sub">Quem está ocupando cadeira no lugar de outro, nas comissões e na Assembleia.</p>
+    </div>
     <div id="lista-provisorios"></div>
   </section>
 
@@ -45,18 +69,28 @@
     <h2>Como ler</h2>
     <p>Toque no nome de um deputado, na lista ou numa comissão, para ver a situação dele e quem substitui quem. O ↗ discreto ao lado do nome abre a página oficial na ALECE.</p>
     <ul>
-      <li><span class="selo licenciado">Licenciado</span> o deputado está afastado do mandato. Na comissão, quem assume a cadeira dele é o suplente, provisoriamente.</li>
-      <li><span class="selo provisorio">Assume provisoriamente</span> é o suplente da comissão ocupando a cadeira do titular licenciado.</li>
+      <li><span class="selo ok">Em exercício</span> o deputado está no exercício normal do mandato.</li>
+      <li><span class="selo licenciado">Licenciado</span> o deputado está afastado do mandato. Na comissão, quem assume a cadeira dele é o suplente.</li>
+      <li><span class="selo provisorio">Suplente assumindo</span> é o suplente da comissão ocupando a cadeira do titular licenciado.</li>
       <li><span class="selo provisorio">Suplente em exercício</span> não é o titular do mandato: ocupa a cadeira enquanto durar a substituição na Assembleia.</li>
     </ul>
     <p id="limites"></p>
     <p class="fonte" id="fonte"></p>
   </section>
 </main>
+
 <footer>
-  <p>Projeto independente de utilidade pública. Não é site oficial da Assembleia.
-  Os dados vêm da fonte oficial e podem estar desatualizados nela — cada conferência fica registrada no repositório.</p>
-  <p><a href="https://github.com/antonylima/composicao-alece">Código e histórico de mudanças no GitHub</a></p>
+  <div class="miolo rodape">
+    <div>
+      <p class="rodape-titulo">Composição da ALECE</p>
+      <p>Projeto independente de utilidade pública. Não é site oficial da Assembleia.
+      Os dados vêm da fonte oficial e podem estar desatualizados nela — cada conferência fica registrada no repositório.</p>
+    </div>
+    <div class="rodape-lado">
+      <p><a href="https://github.com/antonylima/composicao-alece">Código e histórico de mudanças no GitHub</a></p>
+      <p class="assinatura">Feito por <strong>Sulivando Lima</strong> · Fortaleza, Ceará</p>
+    </div>
+  </div>
 </footer>
 <script src="app.js"></script>
 </body>
